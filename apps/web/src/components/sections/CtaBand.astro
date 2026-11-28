@@ -1,0 +1,41 @@
+---
+import type { BookingReasonSlug, Phone as PhoneT } from '@wanderup/content/types'
+import { CalendarCheck, Phone } from 'lucide-react'
+import { buttonVariants } from '@/components/ui/button'
+import { cn } from '@/lib/utils'
+
+interface Props {
+  title?: string
+  text?: string
+  reason?: BookingReasonSlug
+  phone: PhoneT
+}
+const {
+  title = 'Wir nehmen uns Zeit für Ihre Fragen',
+  text = 'Buchen Sie Ihren Termin online oder rufen Sie uns an – wir beraten Sie gern persönlich.',
+  reason,
+  phone,
+} = Astro.props
+---
+
+<section class="on-dark bg-kittel text-papier" aria-labelledby="cta-title">
+  <div class="container-page flex flex-col gap-8 py-12 lg:flex-row lg:items-center lg:justify-between lg:py-14">
+    <div class="max-w-2xl">
+      <h2 id="cta-title" class="text-xl text-papier sm:text-2xl">{title}</h2>
+      <p class="mt-3 text-papier/85">{text}</p>
+    </div>
+    <div class="flex flex-col gap-3 sm:flex-row">
+      <a
+        href={reason ? `/termin?anliegen=${reason}` : '/termin'}
+        class={cn(buttonVariants({ variant: 'inverse', size: 'lg' }), 'no-underline')}
+      >
+        <CalendarCheck aria-hidden="true" />
+        Termin online buchen
+      </a>
+      <a href={`tel:${phone.e164}`} class={cn(buttonVariants({ variant: 'inverse-outline', size: 'lg' }), 'no-underline')}>
+        <Phone aria-hidden="true" />
+        {phone.display}
+      </a>
+    </div>
+  </div>
+</section>

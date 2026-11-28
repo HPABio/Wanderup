@@ -1,0 +1,121 @@
+---
+import '@/styles/global.css'
+import type { ContentBundle } from '@wanderup/content/types'
+import Header from '@/components/site/Header.astro'
+import Footer from '@/components/site/Footer.astro'
+import { dentistJsonLd } from '@/lib/seo'
+import { CalendarCheck, Phone } from 'lucide-react'
+
+interface Props {
+  content: ContentBundle
+  title: string
+  description?: string
+  image?: string
+  /** extra JSON-LD objects */
+  jsonLd?: Record<string, unknown>[]
+  noindex?: boolean
+}
+const { content, title, description, image, jsonLd = [], noindex = false } = Astro.props
+const { practice, announcement } = content.site
+const siteUrl = (Astro.site?.toString() ?? 'https://www.zahnarzt-wanderup.de/').replace(/\/$/, '')
+const canonical = new URL(Astro.url.pathname, siteUrl).toString()
+const fullTitle = title === practice.name ? title : `${title} – ${practice.shortName}, Zahnarzt in ${practice.address.city}`
+const metaDescription = description ?? content.site.home.heroText
+const ogImage = new URL(image ?? content.site.home.heroImage?.src ?? '/favicon.svg', siteUrl).toString()
+
+const today = new Date().toISOString().slice(0, 10)
+const showAnnouncement =
+  announcement.enabled &&
+  (!announcement.showFrom || announcement.showFrom <= today) &&
+  (!announcement.showUntil || announcement.showUntil >= today)
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#3d4852" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content={practice.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="format-detection" content="telephone=no" />
+    <script is:inline>
+      // the tooth mark draws itself only on the first page view of a session
+      try {
+        if (sessionStorage.getItem('tooth-drawn')) document.documentElement.dataset.toothDrawn = '1'
+        else sessionStorage.setItem('tooth-drawn', '1')
+      } catch (e) {}
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify([dentistJsonLd(content, siteUrl), ...jsonLd])} />
+  </head>
+  <body class="min-h-dvh pb-[4.75rem] sm:pb-0">
+    <a
+      href="#inhalt"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-kittel focus:px-4 focus:py-3 focus:font-semibold focus:text-papier"
+      >Zum Inhalt springen</a
+    >
+    {
+      showAnnouncement && (
+        <div
+          class:list={[
+            'text-sm',
+            announcement.tone === 'wichtig' ? 'bg-leuchtfeuer text-papier on-dark' : 'bg-duene text-tiefsee',
+          ]}
+          role="region"
+          aria-label="Hinweis"
+        >
+          <p class="container-page py-2.5">
+            {announcement.text}{' '}
+            {announcement.link && (
+              <a href={announcement.link.href} class="font-semibold underline underline-offset-4">
+                {announcement.link.label}
+              </a>
+            )}
+          </p>
+        </div>
+      )
+    }
+    <Header content={content} />
+    <main id="inhalt" tabindex="-1" class="focus:outline-none">
+      <slot />
+    </main>
+    <Footer content={content} />
+
+    <!-- quick actions on phones: always one tap away -->
+    <nav
+      aria-label="Schnellzugriff"
+      class="fixed inset-x-0 bottom-0 z-30 border-t border-linie bg-papier/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 backdrop-blur sm:hidden"
+    >
+      <div class="grid grid-cols-2 gap-3">
+        <a
+          href={`tel:${practice.phone.e164}`}
+          class="inline-flex h-12 items-center justify-center gap-2 rounded-lg border border-kittel/30 font-semibold text-kittel no-underline"
+        >
+          <Phone className="size-5" aria-hidden="true" /> Anrufen
+        </a>
+        <a
+          href="/termin"
+          class="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-kittel font-semibold text-papier no-underline"
+        >
+          <CalendarCheck className="size-5" aria-hidden="true" /> Termin
+        </a>
+      </div>
+    </nav>
+  </body>
+</html>
+
+<style is:global>
+  :root[data-tooth-drawn] .tooth-draw .tooth-draw-mask path {
+    animation: none !important;
+  }
+</style>

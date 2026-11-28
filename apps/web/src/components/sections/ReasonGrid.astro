@@ -1,0 +1,53 @@
+---
+/**
+ * Entry points into the Termin-Assistent, phrased the way patients would say them.
+ * Works without JavaScript: every tile is a link to /termin?anliegen=<slug>.
+ */
+import type { BookingReason } from '@wanderup/content/types'
+import { iconFor } from '@/lib/icons'
+import { cn } from '@/lib/utils'
+
+interface Props {
+  reasons: BookingReason[]
+  class?: string
+}
+const { reasons, class: className } = Astro.props
+const sorted = [...reasons].sort((a, b) => a.order - b.order)
+---
+
+<ul class={cn('grid gap-3 sm:grid-cols-2 lg:grid-cols-3', className)}>
+  {
+    sorted.map((r) => {
+      const Icon = iconFor(r.icon)
+      return (
+        <li>
+          <a
+            href={`/termin?anliegen=${r.slug}`}
+            class={cn(
+              'group flex h-full items-start gap-4 rounded-xl border p-5 no-underline transition-colors duration-150',
+              r.urgent
+                ? 'border-leuchtfeuer/35 bg-leuchtfeuer-hell hover:border-leuchtfeuer'
+                : 'border-linie bg-papier hover:border-kittel/50 hover:bg-nebel',
+            )}
+          >
+            <span
+              class={cn(
+                'inline-flex size-11 shrink-0 items-center justify-center rounded-full',
+                r.urgent ? 'bg-papier text-leuchtfeuer' : 'bg-duene text-kittel',
+              )}
+              aria-hidden="true"
+            >
+              <Icon className="size-5" />
+            </span>
+            <span class="flex flex-col gap-1">
+              <span class="font-display text-lg font-semibold leading-snug text-tiefsee group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
+                {r.label}
+              </span>
+              <span class="text-sm text-watt">{r.description}</span>
+            </span>
+          </a>
+        </li>
+      )
+    })
+  }
+</ul>

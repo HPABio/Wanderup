@@ -1,0 +1,118 @@
+---
+import type { ContentBundle } from '@wanderup/content/types'
+import { compactHours } from '@wanderup/content/hours'
+import { Mail, Phone, Printer } from 'lucide-react'
+import ToothMark from './ToothMark.astro'
+
+interface Props {
+  content: ContentBundle
+}
+const { content } = Astro.props
+const { practice, hours, navigation, emergency } = content.site
+const year = new Date().getFullYear()
+const social = {
+  facebook: 'M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z',
+  instagram:
+    'M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm4.9-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM20.9 8.2c-.1-1.5-.4-2.8-1.5-3.9S17 2.9 15.5 2.8C14 2.7 10 2.7 8.5 2.8 7 2.9 5.7 3.2 4.6 4.3S3.1 6.7 3.1 8.2C3 9.7 3 14.3 3.1 15.8c.1 1.5.4 2.8 1.5 3.9s2.4 1.4 3.9 1.5c1.5.1 5.5.1 7 0 1.5-.1 2.8-.4 3.9-1.5s1.4-2.4 1.5-3.9c.1-1.5.1-6.1 0-7.6zm-2 9.2a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.2.4s-4 .1-5.2-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.2s-.1-4 .4-5.2a3 3 0 0 1 1.7-1.7c1.2-.5 4-.4 5.2-.4s4-.1 5.2.4a3 3 0 0 1 1.7 1.7c.5 1.2.4 4 .4 5.2s.1 4-.4 5.2z',
+}
+---
+
+<footer class="on-dark bg-schiefer text-papier">
+  <div class="container-page grid gap-12 py-14 sm:grid-cols-2 lg:grid-cols-[1.5fr_1.1fr_1fr_1fr_1fr] lg:gap-10 lg:py-16">
+    <div class="flex flex-col gap-5">
+      <a href="/" class="flex items-center gap-3 text-papier no-underline">
+        <ToothMark class="h-12 w-auto text-papier" />
+        <span class="flex flex-col leading-tight">
+          <span class="font-display text-lg font-semibold">{practice.shortName}</span>
+          <span class="text-sm text-papier/80">Zahnheilkunde seit {practice.foundedYear}</span>
+        </span>
+      </a>
+      <address class="not-italic text-papier/90">
+        {practice.legalName}<br />
+        {practice.address.street}<br />
+        {practice.address.postalCode} {practice.address.city}
+      </address>
+      <ul class="flex flex-col gap-2 text-papier/90">
+        <li>
+          <a href={`tel:${practice.phone.e164}`} class="inline-flex items-center gap-2 text-papier no-underline hover:underline">
+            <Phone className="size-4" aria-hidden="true" />
+            {practice.phone.display}
+          </a>
+        </li>
+        {
+          practice.fax && (
+            <li class="inline-flex items-center gap-2">
+              <Printer className="size-4" aria-hidden="true" />
+              <span>Fax {practice.fax.display}</span>
+            </li>
+          )
+        }
+        <li>
+          <a href={`mailto:${practice.email}`} class="inline-flex items-center gap-2 text-papier no-underline hover:underline">
+            <Mail className="size-4" aria-hidden="true" />
+            {practice.email}
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="font-display text-base font-semibold text-papier">Sprechzeiten</h2>
+      <dl class="mt-3 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-papier/90 tabular">
+        {
+          compactHours(hours).map((row) => (
+            <>
+              <dt class="font-semibold text-papier">{row.days}</dt>
+              <dd>{row.label}</dd>
+            </>
+          ))
+        }
+      </dl>
+      <p class="mt-5 text-sm text-papier/80">
+        Notdienst am Wochenende und an Feiertagen:<br />
+        <a href={`tel:${emergency.phone.e164}`} class="font-semibold text-duene">{emergency.phone.display}</a>
+      </p>
+    </div>
+
+    {
+      navigation.footer.map((group) => (
+        <nav aria-label={group.title}>
+          <h2 class="font-display text-base font-semibold text-papier">{group.title}</h2>
+          <ul class="mt-3 flex flex-col gap-2">
+            {group.links.map((l) => (
+              <li>
+                <a href={l.href} class="text-papier/90 no-underline hover:text-papier hover:underline">
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      ))
+    }
+  </div>
+  <div class="border-t border-papier/15">
+    <div class="container-page flex flex-col gap-4 py-6 text-sm text-papier/75 sm:flex-row sm:items-center sm:justify-between">
+      <p>© {year} {practice.legalName}</p>
+      <ul class="flex items-center gap-2">
+        {
+          practice.social.map((s) => (
+            <li>
+              <a
+                href={s.url}
+                rel="noopener"
+                target="_blank"
+                class="inline-flex size-11 items-center justify-center rounded-lg text-papier hover:bg-papier/10"
+                aria-label={`${s.network === 'facebook' ? 'Facebook' : 'Instagram'} (öffnet in neuem Fenster)`}
+              >
+                <svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true">
+                  <path d={social[s.network]} />
+                </svg>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </div>
+</footer>

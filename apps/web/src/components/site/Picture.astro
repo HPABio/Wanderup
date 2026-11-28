@@ -1,0 +1,32 @@
+---
+import type { Img } from '@wanderup/content/types'
+
+interface Props {
+  img?: Img
+  sizes?: string
+  class?: string
+  loading?: 'lazy' | 'eager'
+  priority?: boolean
+}
+const { img, sizes = '100vw', class: className, loading, priority = false } = Astro.props
+const position =
+  img?.focalX !== undefined || img?.focalY !== undefined ? `${img?.focalX ?? 50}% ${img?.focalY ?? 50}%` : undefined
+---
+
+{
+  img && (
+    <img
+      src={img.src}
+      srcset={img.srcSet}
+      sizes={img.srcSet ? sizes : undefined}
+      alt={img.alt}
+      width={img.width}
+      height={img.height}
+      loading={priority ? 'eager' : (loading ?? 'lazy')}
+      decoding={priority ? 'sync' : 'async'}
+      fetchpriority={priority ? 'high' : undefined}
+      class={className}
+      style={position ? `object-position:${position}` : undefined}
+    />
+  )
+}

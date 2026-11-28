@@ -1,0 +1,262 @@
+---
+import Base from '@/layouts/Base.astro'
+import Picture from '@/components/site/Picture.astro'
+import ReasonGrid from '@/components/sections/ReasonGrid.astro'
+import ServiceDirectory from '@/components/sections/ServiceDirectory.astro'
+import VisitSection from '@/components/sections/VisitSection.astro'
+import { buttonVariants } from '@/components/ui/button'
+import { getContent, currentPosts, formatDate } from '@/lib/content'
+import { cn } from '@/lib/utils'
+import { compactHours } from '@wanderup/content/hours'
+import { CalendarCheck, Phone, Clock, ArrowRight } from 'lucide-react'
+
+const content = await getContent()
+const { practice, home, hours } = content.site
+const dentists = content.team.filter((m) => m.group === 'zahnaerzte').sort((a, b) => a.order - b.order)
+const posts = currentPosts(content.posts).slice(0, 3)
+const longestServing = content.team.filter((m) => m.since && m.group !== 'zahnaerzte').sort((a, b) => a.since! - b.since!)[0]
+---
+
+<Base content={content} title={practice.name} description={home.heroText}>
+  <!-- Hero -->
+  <section class="relative overflow-hidden" aria-labelledby="hero-title">
+    <div class="container-page grid items-center gap-10 pb-12 pt-8 lg:grid-cols-12 lg:gap-14 lg:pb-20 lg:pt-14">
+      <div class="lg:col-span-6">
+        <h1 id="hero-title" class="text-[2.35rem] leading-[1.05] sm:text-4xl lg:text-[3.4rem]">
+          {home.heroTitle.replace(' – ', ' – ')}
+        </h1>
+        <p class="mt-6 max-w-[34rem] text-lg text-watt">{home.heroText}</p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href="/termin" class={cn(buttonVariants({ size: 'lg' }), 'no-underline')}>
+            <CalendarCheck aria-hidden="true" />
+            Termin online buchen
+          </a>
+          <a href={`tel:${practice.phone.e164}`} class={cn(buttonVariants({ variant: 'outline', size: 'lg' }), 'no-underline')}>
+            <Phone aria-hidden="true" />
+            {practice.phone.display}
+          </a>
+        </div>
+        <dl class="mt-8 flex flex-wrap gap-x-8 gap-y-2 text-sm text-watt">
+          {
+            compactHours(hours).map((h) => (
+              <div class="flex items-center gap-2">
+                <Clock className="size-4 text-kittel" aria-hidden="true" />
+                <dt class="font-semibold text-tiefsee">{h.days}</dt>
+                <dd>{h.label}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </div>
+      <figure class="relative lg:col-span-6">
+        <Picture
+          img={home.heroImage}
+          sizes="(min-width: 1024px) 58vw, 100vw"
+          class="aspect-[4/3] w-full rounded-2xl object-cover sm:aspect-[16/11]"
+          priority
+        />
+        <figcaption
+          class="mt-3 text-sm text-watt lg:absolute lg:-bottom-5 lg:left-6 lg:mt-0 lg:max-w-xs lg:rounded-xl lg:border lg:border-linie lg:bg-papier lg:px-4 lg:py-3 lg:shadow-[0_16px_32px_-20px_rgba(21,34,53,0.35)]"
+        >
+          <span class="font-semibold text-tiefsee">Ihre Zahnärzte</span>
+          <span class="block">{dentists.map((d) => d.name).join(', ').replace(/, ([^,]*)$/, ' und $1')}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Reasons → Termin-Assistent -->
+  <section class="border-y border-linie bg-nebel section-y" aria-labelledby="anliegen-titel">
+    <div class="container-page">
+      <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+        <div>
+          <h2 id="anliegen-titel" class="text-2xl sm:text-3xl">{home.reasonsTitle}</h2>
+          <p class="mt-3 max-w-prose text-watt">
+            Wählen Sie Ihr Anliegen. Wir sagen Ihnen, was Sie mitbringen sollten, und führen Sie direkt zum passenden
+            Termin.
+          </p>
+        </div>
+        <p class="text-sm text-watt">
+          Lieber persönlich?{' '}
+          <a href={`tel:${practice.phone.e164}`} class="font-semibold text-kittel">{practice.phone.display}</a>
+        </p>
+      </div>
+      <ReasonGrid reasons={content.bookingReasons} class="mt-8" />
+    </div>
+  </section>
+
+  <!-- Tooth chart teaser (the chart itself is an island on /ratgeber/zahnschema and below) -->
+  <section class="on-dark bg-schiefer text-papier section-y" aria-labelledby="zahnschema-titel" id="zahnschema">
+    <div class="container-page grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
+      <div>
+        <h2 id="zahnschema-titel" class="text-2xl text-papier sm:text-3xl">Wo tut’s weh?</h2>
+        <p class="mt-4 max-w-prose text-papier/85">
+          Tippen Sie auf die Stelle, die Ihnen Beschwerden macht. Sie sehen häufige Ursachen, erfahren, wie dringend es
+          ist, und gelangen direkt zur passenden Behandlung oder zum Termin.
+        </p>
+        <p class="mt-4 max-w-prose text-sm text-papier/70">
+          Das Zahnschema ersetzt keine Untersuchung. Ihre Auswahl bleibt in Ihrem Browser und wird nicht gespeichert.
+        </p>
+        <slot name="toothchart-cta" />
+        <a href="/ratgeber/zahnschema" class={cn(buttonVariants({ variant: 'inverse', size: 'lg' }), 'mt-8 no-underline')}>
+          Zahnschema öffnen
+        </a>
+      </div>
+      <div data-toothchart-slot class="min-h-80"></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section-y" aria-labelledby="leistungen-titel">
+    <div class="container-page">
+      <div class="max-w-3xl">
+        <h2 id="leistungen-titel" class="text-2xl sm:text-3xl">{home.servicesTitle}</h2>
+        <p class="mt-4 text-lg text-watt">{home.servicesIntro}</p>
+      </div>
+      <div class="mt-12">
+        <ServiceDirectory services={content.services} />
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights -->
+  <section class="border-y border-linie" aria-label="Das zeichnet uns aus">
+    <ul class="container-page grid divide-y divide-linie sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+      {
+        home.highlights.map((h) => (
+          <li class="py-7 sm:px-6 sm:first:pl-0 lg:py-9">
+            <p class="font-display text-lg font-semibold text-tiefsee">{h.title}</p>
+            <p class="mt-1.5 text-sm text-watt">{h.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <!-- Family story -->
+  <section class="bg-duene section-y" aria-labelledby="geschichte-titel">
+    <div class="container-page grid gap-12 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
+      <div class="lg:sticky lg:top-28 lg:self-start">
+        <h2 id="geschichte-titel" class="text-2xl sm:text-3xl">{home.storyTitle}</h2>
+        <p class="mt-5 max-w-prose text-lg text-tiefsee/85">{home.storyText}</p>
+        <Picture
+          img={home.storyImage}
+          sizes="(min-width: 1024px) 40vw, 100vw"
+          class="mt-8 aspect-[3/2] w-full rounded-2xl object-cover"
+        />
+        <a href="/praxis#geschichte" class="mt-6 inline-flex items-center gap-2 font-semibold text-kittel">
+          Die ganze Geschichte lesen
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </a>
+      </div>
+      <ol class="relative border-l-2 border-kittel/20 pl-8" aria-label="Zeitleiste der Praxisgeschichte">
+        {
+          home.timeline.map((t) => (
+            <li class="relative pb-10 last:pb-0">
+              <span
+                class="absolute -left-[calc(2rem+7px)] top-2 size-3 rounded-full border-2 border-kittel bg-duene"
+                aria-hidden="true"
+              />
+              <p class="font-display text-3xl font-semibold leading-none text-kittel tabular">{t.year}</p>
+              <h3 class="mt-2 text-lg">{t.title}</h3>
+              <p class="mt-1 text-tiefsee/80">{t.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <!-- Dentists -->
+  <section class="section-y" aria-labelledby="zahnaerzte-titel">
+    <div class="container-page">
+      <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+        <h2 id="zahnaerzte-titel" class="text-2xl sm:text-3xl">Ihre Zahnärzte</h2>
+        <a href="/team" class="font-semibold text-kittel">Das ganze Team kennenlernen</a>
+      </div>
+      <ul class="mt-10 grid gap-8 sm:grid-cols-3">
+        {
+          dentists.map((d) => (
+            <li>
+              <a href={`/team#${d.slug}`} class="group block no-underline">
+                <Picture
+                  img={d.photo}
+                  sizes="(min-width: 640px) 30vw, 100vw"
+                  class="aspect-[4/5] w-full rounded-2xl object-cover object-top"
+                />
+                <p class="mt-4 font-display text-xl font-semibold text-tiefsee group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">
+                  {d.name}
+                </p>
+                <p class="text-watt">{d.role}</p>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <!-- Team + Lab -->
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="team-titel">
+    <div class="container-page grid gap-12 lg:grid-cols-2">
+      <div>
+        <Picture img={home.teamImage} sizes="(min-width: 1024px) 45vw, 100vw" class="aspect-[16/9] w-full rounded-2xl object-cover" />
+        <h2 id="team-titel" class="mt-8 text-xl sm:text-2xl">{home.teamTitle}</h2>
+        <p class="mt-3 max-w-prose text-watt">
+          {home.teamText}
+          {
+            longestServing && (
+              <>
+                {' '}
+                {longestServing.name.split(' ')[0]} ist zum Beispiel seit {longestServing.since} bei uns.
+              </>
+            )
+          }
+        </p>
+        <a href="/team" class="mt-4 inline-block font-semibold text-kittel">Unser Team</a>
+      </div>
+      <div>
+        <Picture img={home.labImage} sizes="(min-width: 1024px) 45vw, 100vw" class="aspect-[16/9] w-full rounded-2xl object-cover" />
+        <h2 class="mt-8 text-xl sm:text-2xl">{home.labTitle}</h2>
+        <p class="mt-3 max-w-prose text-watt">{home.labText}</p>
+        <a href="/labor" class="mt-4 inline-block font-semibold text-kittel">Unser Labor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  {
+    posts.length > 0 && (
+      <section class="section-y" aria-labelledby="aktuelles-titel">
+        <div class="container-page">
+          <div class="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+            <h2 id="aktuelles-titel" class="text-2xl sm:text-3xl">
+              Aktuelles aus der Praxis
+            </h2>
+            <a href="/aktuelles" class="font-semibold text-kittel">
+              Alle Beiträge
+            </a>
+          </div>
+          <ul class="mt-10 grid gap-10 md:grid-cols-3">
+            {posts.map((p) => (
+              <li>
+                <a href={`/aktuelles/${p.slug}`} class="group block no-underline">
+                  <Picture img={p.cover} sizes="(min-width: 768px) 30vw, 100vw" class="aspect-[3/2] w-full rounded-xl object-cover" />
+                  <p class="mt-4 text-sm text-watt">
+                    <time datetime={p.date}>{formatDate(p.date)}</time>
+                  </p>
+                  <h3 class="mt-1 text-lg group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">{p.title}</h3>
+                  <p class="mt-2 line-clamp-3 text-sm text-watt">{p.excerpt}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <div class="border-t border-linie">
+    <VisitSection content={content} />
+  </div>
+</Base>

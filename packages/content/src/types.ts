@@ -412,3 +412,20 @@ export interface SiteData {
   announcement: Announcement
   navigation: Navigation
 }
+
+/** Everything the website renders – produced by the CMS adapter or the bundled seed. */
+export interface ContentBundle {
+  site: SiteData
+  services: Service[]
+  posts: Post[]
+  pages: Page[]
+  team: TeamMember[]
+  bookingReasons: BookingReason[]
+  toothRegions: ToothRegion[]
+  urgencyRules: UrgencyRule[]
+  festzuschuss: FestzuschussSettings
+  documents: Document[]
+  patientServices: PatientService[]
+  roomGallery: Img[]
+  labGallery: Img[]
+}

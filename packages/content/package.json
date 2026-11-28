@@ -9,7 +9,8 @@
     "./hours": "./src/hours.ts",
     "./festzuschuss": "./src/festzuschuss.ts",
     "./teeth": "./src/teeth.ts",
-    "./seed": "./src/seed/index.ts"
+    "./seed": "./src/seed/index.ts",
+    "./data": "./generated/site-data.json"
   },
   "scripts": {
     "build": "bun run scripts/build.ts",

@@ -5,6 +5,19 @@
 @import '@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css';
 
 /*
+ * Atkinson Hyperlegible draws a slashed zero. In a practice a few kilometres from the Danish border,
+ * "Ø" is a letter, so "Ø4606" misreads. Digits come from Familjen Grotesk (plain zero) instead.
+ */
+@font-face {
+  font-family: 'Wanderup Ziffern';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url('/fonts/familjen-digits.woff2') format('woff2-variations');
+  unicode-range: U+0030-0039;
+}
+
+/*
  * Design tokens – see docs/DESIGN.md.
  * Contrast (WCAG 2.x) of the text pairs used:
  *   tiefsee/papier 16:1 · watt/papier 6.25:1 · watt/nebel 5.6:1 · watt/duene 4.98:1
@@ -104,7 +117,7 @@
   --radius-xl: 0.875rem;
   --radius-2xl: 1.25rem;
 
-  --font-sans: 'Atkinson Hyperlegible Next Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Wanderup Ziffern', 'Atkinson Hyperlegible Next Variable', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Familjen Grotesk Variable', 'Atkinson Hyperlegible Next Variable', ui-sans-serif, sans-serif;
 
   /* type scale (major third, 18px body) */

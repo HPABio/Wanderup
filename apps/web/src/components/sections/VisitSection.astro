@@ -1,0 +1,196 @@
+---
+import type { ContentBundle } from '@wanderup/content/types'
+import { weekRows, upcomingExceptions, formatIsoDate } from '@wanderup/content/hours'
+import { Car, MapPin, Navigation, Phone, Mail, Accessibility } from 'lucide-react'
+import OpenStatus from '@/islands/OpenStatus'
+
+interface Props {
+  content: ContentBundle
+  headingLevel?: 'h2' | 'h1'
+  title?: string
+}
+const { content, headingLevel = 'h2', title = 'So finden Sie uns' } = Astro.props
+const { practice, hours, emergency } = content.site
+const H = headingLevel
+const rows = weekRows(hours)
+const closures = upcomingExceptions(hours)
+const todayName = new Intl.DateTimeFormat('de-DE', { weekday: 'long', timeZone: 'Europe/Berlin' }).format(new Date())
+const address = `${practice.address.street}, ${practice.address.postalCode} ${practice.address.city}`
+const q = encodeURIComponent(`${practice.name}, ${address}`)
+const { lat, lng } = practice.geo
+const routes = [
+  { label: 'Google Maps', href: `https://www.google.com/maps/dir/?api=1&destination=${q}` },
+  { label: 'Apple Karten', href: `https://maps.apple.com/?daddr=${q}` },
+  { label: 'OpenStreetMap', href: `https://www.openstreetmap.org/directions?to=${lat}%2C${lng}#map=16/${lat}/${lng}` },
+]
+const bbox = [lng - 0.012, lat - 0.006, lng + 0.012, lat + 0.006].map((n) => n.toFixed(5)).join('%2C')
+const osmEmbed = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat}%2C${lng}`
+---
+
+<section class="section-y" aria-labelledby="besuch-titel" id="anfahrt">
+  <div class="container-page">
+    <H id="besuch-titel" class="text-2xl sm:text-3xl">{title}</H>
+    <div class="mt-10 grid gap-10 lg:grid-cols-[1fr_1fr_1.1fr]">
+      <!-- hours -->
+      <div>
+        <h3 class="text-lg">Sprechzeiten</h3>
+        <OpenStatus client:idle hours={hours} emergency={emergency} variant="panel" className="mt-4" />
+        <table class="mt-6 w-full text-left tabular">
+          <caption class="sr-only">Sprechzeiten pro Wochentag</caption>
+          <tbody>
+            {
+              rows.map((r) => (
+                <tr class:list={['border-b border-linie', r.name === todayName && 'bg-duene/60']}>
+                  <th scope="row" class="py-2.5 pl-2 pr-4 font-semibold">
+                    {r.name}
+                    {r.name === todayName && <span class="sr-only"> (heute)</span>}
+                  </th>
+                  <td class:list={['py-2.5 pr-2', !r.open && 'text-watt']}>{r.label}</td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+        {
+          closures.length > 0 && (
+            <div class="mt-5 text-sm">
+              <p class="font-semibold">Geschlossen an diesen Tagen</p>
+              <ul class="mt-1 text-watt">
+                {closures.map((c) => (
+                  <li>
+                    {formatIsoDate(c.from, true)}
+                    {c.to !== c.from ? ` bis ${formatIsoDate(c.to, true)}` : ''}: {c.label}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+        {hours.note && <p class="mt-5 text-sm text-watt">{hours.note}</p>}
+      </div>
+
+      <!-- address -->
+      <div class="flex flex-col gap-6">
+        <div>
+          <h3 class="text-lg">Adresse</h3>
+          <address class="mt-4 flex items-start gap-3 not-italic">
+            <MapPin className="mt-1 size-5 shrink-0 text-kittel" aria-hidden="true" />
+            <span>
+              {practice.legalName}
+              <br />
+              {practice.address.street}
+              <br />
+              {practice.address.postalCode} {practice.address.city}
+            </span>
+          </address>
+          <ul class="mt-4 flex flex-col gap-2">
+            <li>
+              <a href={`tel:${practice.phone.e164}`} class="inline-flex items-center gap-3 font-semibold text-kittel no-underline hover:underline">
+                <Phone className="size-5" aria-hidden="true" />
+                {practice.phone.display}
+              </a>
+            </li>
+            <li>
+              <a href={`mailto:${practice.email}`} class="inline-flex items-center gap-3 text-kittel no-underline hover:underline">
+                <Mail className="size-5" aria-hidden="true" />
+                {practice.email}
+              </a>
+            </li>
+          </ul>
+        </div>
+        {
+          practice.parking && (
+            <p class="flex items-start gap-3 text-watt">
+              <Car className="mt-1 size-5 shrink-0 text-kittel" aria-hidden="true" />
+              {practice.parking}
+            </p>
+          )
+        }
+        {
+          practice.accessibility && (
+            <p class="flex items-start gap-3 text-watt">
+              <Accessibility className="mt-1 size-5 shrink-0 text-kittel" aria-hidden="true" />
+              {practice.accessibility}
+            </p>
+          )
+        }
+        <div>
+          <p class="font-semibold">Route planen</p>
+          <ul class="mt-2 flex flex-wrap gap-2">
+            {
+              routes.map((r) => (
+                <li>
+                  <a
+                    href={r.href}
+                    target="_blank"
+                    rel="noopener"
+                    class="inline-flex h-10 items-center gap-1.5 rounded-full border border-kittel/30 px-4 text-sm font-semibold text-kittel no-underline hover:border-kittel hover:bg-nebel"
+                  >
+                    <Navigation className="size-4" aria-hidden="true" />
+                    {r.label}
+                    <span class="sr-only"> (öffnet in neuem Fenster)</span>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+
+      <!-- map (click to load) -->
+      <div class="flex flex-col gap-4">
+        <div class="relative aspect-[4/3] overflow-hidden rounded-2xl border border-linie bg-nebel" data-map>
+          <div class="absolute inset-0 flex flex-col items-center justify-center gap-4 p-6 text-center" data-map-facade>
+            <svg viewBox="0 0 120 90" class="w-40 text-kittel/25" aria-hidden="true">
+              <path d="M0 62 C 30 50, 50 70, 80 55 S 110 40, 120 44" fill="none" stroke="currentColor" stroke-width="5" />
+              <path d="M38 0 L 46 90" fill="none" stroke="currentColor" stroke-width="3" />
+              <path d="M60 30 c0-7 5-12 11-12 s11 5 11 12 c0 9-11 19-11 19 s-11-10-11-19z" class="fill-backstein" />
+              <circle cx="71" cy="30" r="4" fill="white" />
+            </svg>
+            <p class="max-w-xs text-sm text-watt">
+              Die Karte wird von OpenStreetMap geladen. Dabei wird Ihre IP-Adresse an die OpenStreetMap Foundation
+              übertragen.
+            </p>
+            <button
+              type="button"
+              class="inline-flex h-11 items-center rounded-lg bg-kittel px-5 font-semibold text-papier hover:bg-kittel-hell"
+              data-map-load
+              data-src={osmEmbed}
+            >
+              Karte laden
+            </button>
+          </div>
+        </div>
+        <p class="text-xs text-watt">
+          Kartendaten © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende
+        </p>
+        <aside class="rounded-xl border border-leuchtfeuer/30 bg-leuchtfeuer-hell p-5">
+          <p class="font-display text-lg font-semibold text-tiefsee">Notfall außerhalb der Sprechzeiten?</p>
+          <p class="mt-2 text-sm text-tiefsee">
+            {emergency.title}:{' '}
+            <a href={`tel:${emergency.phone.e164}`} class="font-semibold text-leuchtfeuer underline underline-offset-4">
+              {emergency.phone.display}
+            </a>
+          </p>
+          <a href="/notdienst" class="mt-3 inline-block text-sm font-semibold text-kittel">So funktioniert der Notdienst</a>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-map-load]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const wrap = btn.closest('[data-map]')!
+      const iframe = document.createElement('iframe')
+      iframe.src = btn.dataset.src!
+      iframe.title = 'Karte: Lage der Zahnarztpraxis am Süderweg 3 in Wanderup'
+      iframe.loading = 'lazy'
+      iframe.className = 'absolute inset-0 h-full w-full border-0'
+      wrap.querySelector('[data-map-facade]')?.remove()
+      wrap.appendChild(iframe)
+      iframe.focus()
+    })
+  })
+</script>

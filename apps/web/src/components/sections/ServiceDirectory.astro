@@ -1,0 +1,48 @@
+---
+import type { Service } from '@wanderup/content/types'
+import { ChevronRight } from 'lucide-react'
+import { servicesByCategory } from '@/lib/content'
+
+interface Props {
+  services: Service[]
+  /** heading level of the category titles */
+  level?: 'h2' | 'h3'
+}
+const { services, level = 'h3' } = Astro.props
+const groups = servicesByCategory(services)
+const H = level
+---
+
+<div class="grid gap-x-12 gap-y-14 md:grid-cols-2">
+  {
+    groups.map((g) => (
+      <section aria-labelledby={`kat-${g.key}`}>
+        <H id={`kat-${g.key}`} class="text-xl">
+          {g.label}
+        </H>
+        <p class="mt-2 max-w-prose text-watt">{g.description}</p>
+        <ul class="mt-5 border-t border-linie">
+          {g.services.map((s) => (
+            <li class="border-b border-linie">
+              <a
+                href={`/leistungen/${s.slug}`}
+                class="group grid grid-cols-[1fr_auto] items-center gap-4 py-4 no-underline"
+              >
+                <span>
+                  <span class="block font-semibold text-tiefsee group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">
+                    {s.title}
+                  </span>
+                  <span class="mt-0.5 line-clamp-2 block text-sm text-watt">{s.summary}</span>
+                </span>
+                <ChevronRight
+                  className="size-5 text-watt transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-kittel"
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+</div>

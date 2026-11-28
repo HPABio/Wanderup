@@ -18,6 +18,7 @@ export default defineConfig({
     Object.entries(legacyRedirects).map(([from, to]) => [from, { status: 301, destination: to }]),
   ),
   server: { host: true },
+  devToolbar: { enabled: false },
   vite: {
     plugins: [tailwindcss()],
     ssr: {

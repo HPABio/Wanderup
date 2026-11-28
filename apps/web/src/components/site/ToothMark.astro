@@ -1,0 +1,44 @@
+---
+/**
+ * The practice's hand-drawn tooth mark. With `animate`, it draws itself once per browser session
+ * (the single orchestrated motion moment, see docs/DESIGN.md); skipped with prefers-reduced-motion.
+ */
+import { toothFillPath, toothStrokePath, toothViewBox } from '@/assets/tooth-mark'
+
+interface Props {
+  class?: string
+  animate?: boolean
+  /** accessible name; omit for decorative use */
+  title?: string
+}
+const { class: className, animate = false, title } = Astro.props
+const maskId = `tooth-mask-${Math.random().toString(36).slice(2, 8)}`
+---
+
+<svg
+  viewBox={toothViewBox}
+  class:list={[className, animate && 'tooth-draw']}
+  role={title ? 'img' : undefined}
+  aria-label={title}
+  aria-hidden={title ? undefined : 'true'}
+  focusable="false"
+>
+  {
+    animate && (
+      <defs>
+        <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512" class="tooth-draw-mask">
+          <path
+            d={toothStrokePath}
+            pathLength="1"
+            fill="none"
+            stroke="white"
+            stroke-width="74"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </mask>
+      </defs>
+    )
+  }
+  <path d={toothFillPath} fill="currentColor" mask={animate ? `url(#${maskId})` : undefined} />
+</svg>
