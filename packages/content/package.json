@@ -1,0 +1,26 @@
+{
+  "name": "@wanderup/content",
+  "private": true,
+  "type": "module",
+  "description": "Shared domain types, seed content (curated from the crawl) and pure logic (opening status, Festzuschuss, tooth chart) used by the web app and the CMS.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./types": "./src/types.ts",
+    "./hours": "./src/hours.ts",
+    "./festzuschuss": "./src/festzuschuss.ts",
+    "./teeth": "./src/teeth.ts",
+    "./seed": "./src/seed/index.ts"
+  },
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "marked": "18.3.0",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "sharp": "0.35.4"
+  }
+}

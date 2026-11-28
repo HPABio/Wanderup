@@ -1,0 +1,2362 @@
+{
+  "generatedAt": "2026-11-28T17:08:52.896Z",
+  "site": {
+    "practice": {
+      "name": "Zahnarztpraxis Dr. Peter Hansen & Partner",
+      "shortName": "Dr. Hansen & Partner",
+      "legalName": "Praxis für Zahnheilkunde Dr. Peter Hansen & Partner",
+      "specialization": "Spezialist für Endodontologie",
+      "tagline": "Zahnheilkunde in Wanderup – seit 1973 in Familienhand",
+      "foundedYear": 1973,
+      "employees": 16,
+      "address": {
+        "street": "Süderweg 3",
+        "postalCode": "24997",
+        "city": "Wanderup",
+        "region": "Kreis Schleswig-Flensburg",
+        "country": "DE"
+      },
+      "geo": {
+        "lat": 54.6869438,
+        "lng": 9.3275684
+      },
+      "phone": {
+        "display": "04606 95200",
+        "e164": "+49460695200"
+      },
+      "fax": {
+        "display": "04606 952020",
+        "e164": "+494606952020"
+      },
+      "email": "info@zahnarzt-wanderup.de",
+      "social": [
+        {
+          "network": "facebook",
+          "url": "https://www.facebook.com/Zahnarzt-Wanderup-Dr-Hansen-Partner-330628881058649"
+        },
+        {
+          "network": "instagram",
+          "url": "https://www.instagram.com/zahnarztwanderup/"
+        }
+      ],
+      "languages": [
+        "Dänisch",
+        "Schwedisch",
+        "Norwegisch",
+        "Englisch"
+      ],
+      "certification": "Qualitätsmanagement zertifiziert nach DIN EN ISO 9001:2015",
+      "parking": "Ausreichend kostenfreie Parkplätze direkt vor der Praxis.",
+      "accessibility": "Die Praxis liegt ebenerdig in einem Bungalow. Bitte sprechen Sie uns an, wenn Sie Unterstützung brauchen.",
+      "booking": {
+        "provider": "drflex",
+        "profileUrl": "https://dr-flex.de/Zahnheilkunde/Wanderup/24997/S%C3%BCderweg/Dr._Peter_Hansen_Partner",
+        "embedScriptUrl": "",
+        "mode": "link",
+        "consentNote": "Für die Online-Terminbuchung nutzen wir Dr. Flex (Dr. Flex GmbH, Deutschland). Erst wenn Sie auf „Weiter zu Dr. Flex“ klicken, werden Daten an Dr. Flex übertragen. Sie buchen ohne Registrierung und bestätigen per SMS-Code."
+      }
+    },
+    "hours": {
+      "weekly": [
+        {
+          "day": 1,
+          "open": true,
+          "from": "08:00",
+          "to": "20:00"
+        },
+        {
+          "day": 2,
+          "open": true,
+          "from": "08:00",
+          "to": "20:00"
+        },
+        {
+          "day": 3,
+          "open": true,
+          "from": "08:00",
+          "to": "20:00"
+        },
+        {
+          "day": 4,
+          "open": true,
+          "from": "08:00",
+          "to": "20:00"
+        },
+        {
+          "day": 5,
+          "open": true,
+          "from": "08:00",
+          "to": "15:00"
+        },
+        {
+          "day": 6,
+          "open": false
+        },
+        {
+          "day": 0,
+          "open": false
+        }
+      ],
+      "exceptions": [],
+      "closedOnPublicHolidays": true,
+      "note": "Termine nach Vereinbarung. Bei Schmerzen melden Sie sich bitte möglichst früh am Tag – wir finden eine Lösung."
+    },
+    "emergency": {
+      "title": "Zahnärztlicher Notdienst Schleswig-Holstein",
+      "description": "Außerhalb unserer Sprechzeiten – an Wochenenden und Feiertagen – erreichen Sie den zahnärztlichen Notdienst unter einer landesweit einheitlichen Rufnummer. Nach Eingabe Ihrer Postleitzahl nennt Ihnen die Ansage die diensthabende Praxis in Ihrer Nähe.",
+      "phone": {
+        "display": "0431 260926 969",
+        "e164": "+49431260926969"
+      },
+      "url": "https://www.zahnaerzte-sh.de/einheitliche-notdienstrufnummer/",
+      "hint": "Wir sind gerade nicht erreichbar. Der zahnärztliche Notdienst hilft Ihnen weiter.",
+      "lifeThreatening": "Bei Atemnot, starker Schwellung im Gesicht oder Hals, hohem Fieber oder einer Blutung, die nicht stoppt, wählen Sie bitte sofort 112."
+    },
+    "announcement": {
+      "enabled": false,
+      "tone": "info",
+      "text": "Zwischen den Feiertagen gelten geänderte Sprechzeiten.",
+      "link": {
+        "label": "Mehr erfahren",
+        "href": "/aktuelles"
+      }
+    },
+    "navigation": {
+      "main": [
+        {
+          "label": "Praxis",
+          "href": "/praxis",
+          "children": [
+            {
+              "label": "Über uns & Geschichte",
+              "href": "/praxis",
+              "description": "50 Jahre Praxis, Räume und Ausstattung"
+            },
+            {
+              "label": "Zahnärzte & Team",
+              "href": "/team",
+              "description": "Die Menschen, die Sie bei uns treffen"
+            },
+            {
+              "label": "Eigenes Labor",
+              "href": "/labor",
+              "description": "Zahnersatz aus Meisterhand im Haus"
+            },
+            {
+              "label": "Patientenservice",
+              "href": "/service",
+              "description": "Formulare, Erinnerungen, Kostenberatung"
+            }
+          ]
+        },
+        {
+          "label": "Leistungen",
+          "href": "/leistungen"
+        },
+        {
+          "label": "Ratgeber",
+          "href": "/ratgeber",
+          "children": [
+            {
+              "label": "Wo tut’s weh?",
+              "href": "/ratgeber/zahnschema",
+              "description": "Interaktives Zahnschema mit Erklärungen"
+            },
+            {
+              "label": "Festzuschuss-Check",
+              "href": "/ratgeber/festzuschuss",
+              "description": "Was zahlt die Kasse beim Zahnersatz?"
+            },
+            {
+              "label": "Zahnersatz erklärt",
+              "href": "/ratgeber/zahnersatz",
+              "description": "Krone, Brücke, Implantat, Prothese"
+            },
+            {
+              "label": "Angst vor dem Zahnarzt?",
+              "href": "/ratgeber/angst-check",
+              "description": "Anonymer Selbsttest"
+            },
+            {
+              "label": "Putzuhr für Kinder",
+              "href": "/ratgeber/putzuhr",
+              "description": "Zwei Minuten mit Begleitung"
+            }
+          ]
+        },
+        {
+          "label": "Aktuelles",
+          "href": "/aktuelles"
+        },
+        {
+          "label": "Kontakt",
+          "href": "/kontakt"
+        }
+      ],
+      "footer": [
+        {
+          "title": "Praxis",
+          "links": [
+            {
+              "label": "Über uns",
+              "href": "/praxis"
+            },
+            {
+              "label": "Team",
+              "href": "/team"
+            },
+            {
+              "label": "Labor",
+              "href": "/labor"
+            },
+            {
+              "label": "Aktuelles",
+              "href": "/aktuelles"
+            }
+          ]
+        },
+        {
+          "title": "Für Patienten",
+          "links": [
+            {
+              "label": "Termin buchen",
+              "href": "/termin"
+            },
+            {
+              "label": "Notdienst",
+              "href": "/notdienst"
+            },
+            {
+              "label": "Patientenservice & Formulare",
+              "href": "/service"
+            },
+            {
+              "label": "Ratgeber",
+              "href": "/ratgeber"
+            }
+          ]
+        },
+        {
+          "title": "Rechtliches",
+          "links": [
+            {
+              "label": "Impressum",
+              "href": "/impressum"
+            },
+            {
+              "label": "Datenschutz",
+              "href": "/datenschutz"
+            },
+            {
+              "label": "Barrierefreiheit",
+              "href": "/barrierefreiheit"
+            }
+          ]
+        }
+      ]
+    },
+    "home": {
+      "heroTitle": "Ihre Zahnarztpraxis in Wanderup – seit 1973 in Familienhand.",
+      "heroText": "Drei Zahnärzte, ein eingespieltes Team und ein eigenes Dentallabor unter einem Dach. Für Familien aus Wanderup, dem Kreis Schleswig-Flensburg und darüber hinaus.",
+      "heroImage": {
+        "focalX": 52,
+        "focalY": 30,
+        "src": "/media/2026_01_Zahnarzt_Wanderup-67-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-67-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-67-1600.webp 1600w",
+        "width": 1920,
+        "height": 711,
+        "alt": "Dr. Peter Hansen, Tyark Bühring und Jesper Grünberg sitzen lachend nebeneinander auf einem braunen Ledersofa, dahinter ein Foto vom Nordseestrand."
+      },
+      "reasonsTitle": "Was führt Sie zu uns?",
+      "servicesTitle": "Was wir für Sie tun",
+      "servicesIntro": "Von der Vorsorge bis zum Zahnersatz aus dem eigenen Labor. Bevor wir beginnen, erklären wir Ihnen jeden Schritt und die Kosten.",
+      "storyTitle": "Vier Generationen Zahnmedizin",
+      "storyText": "Es ist schon etwas Besonderes, wenn eine Zahnarztpraxis seit über 50 Jahren an einem Ort in Familienhand ist. Die Geschichte der Hansens führt von Greifswald über Nordschleswig und Lappland bis an den Süderweg – und mit Jesper Grünberg ist inzwischen die vierte Generation in der Praxis.",
+      "timeline": [
+        {
+          "year": "1921",
+          "title": "Die erste Generation",
+          "text": "Dr. Niels Hansen, der Großvater von Dr. Peter Hansen, promoviert in Greifswald und praktiziert später in Toftlund in Nordschleswig."
+        },
+        {
+          "year": "1943",
+          "title": "Im selben Hörsaal",
+          "text": "Dr. Hans A. Hansen reicht seine Dissertation in Greifswald ein – im selben großen Hörsaal wie sein Vater 22 Jahre zuvor."
+        },
+        {
+          "year": "1956",
+          "title": "Zahnarzt in Lappland",
+          "text": "Die Familie wandert nach Pajala an der finnischen Grenze aus. Knapp 20 Jahre bleibt sie in Schweden; Peter Hansen wird dort geboren."
+        },
+        {
+          "year": "1973",
+          "title": "Praxisgründung in Wanderup",
+          "text": "Am 1. Juli 1973 eröffnet Dr. Hans A. Hansen die Praxis im eigens errichteten Gebäude am Süderweg."
+        },
+        {
+          "year": "1993",
+          "title": "Die nächste Generation übernimmt",
+          "text": "Nach Studium in Göteborg und Assistenzzeit in Gällivare übernimmt Dr. Peter Hansen am 1. Juli 1993 die väterliche Praxis."
+        },
+        {
+          "year": "2001",
+          "title": "Drei Hansens, ein Hörsaal",
+          "text": "Dr. Peter Hansen promoviert in Parodontologie – wie Vater und Großvater in Greifswald."
+        },
+        {
+          "year": "2008",
+          "title": "Gemeinschaftspraxis",
+          "text": "Tyark Bühring wird Partner. Seitdem führen er und Dr. Peter Hansen die Praxis gemeinsam."
+        },
+        {
+          "year": "2025",
+          "title": "Die vierte Generation",
+          "text": "Jesper Grünberg, Neffe von Dr. Peter Hansen, studierte in Kopenhagen und ist seit Oktober 2025 Partner der Praxis."
+        }
+      ],
+      "storyImage": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-60-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-60-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-60-1600.webp 1526w",
+        "width": 1526,
+        "height": 1080,
+        "alt": "Die drei Zahnärzte Dr. Peter Hansen, Tyark Bühring und Jesper Grünberg stehen in dunkelblauer Praxiskleidung nebeneinander im Flur der Praxis."
+      },
+      "teamTitle": "Ein Team, das sich kennt",
+      "teamText": "Viele aus unserem Team sind seit über 20 Jahren dabei. Manche Familien betreuen wir schon in der dritten Generation – das war beim Senior Hansen so und wird heute fortgeführt.",
+      "teamImage": {
+        "focalX": 50,
+        "focalY": 40,
+        "src": "/media/2026_03_Zahnarzt-Wanderup_Gruppenbild-1600.webp",
+        "srcSet": "/media/2026_03_Zahnarzt-Wanderup_Gruppenbild-800.webp 800w, /media/2026_03_Zahnarzt-Wanderup_Gruppenbild-1600.webp 1600w",
+        "width": 1920,
+        "height": 998,
+        "alt": "Gruppenfoto des gesamten Praxisteams: sechzehn Personen in dunkelblauer Praxiskleidung und dunklen Blazern stehen lächelnd in zwei Reihen."
+      },
+      "labTitle": "Zahntechnik im eigenen Haus",
+      "labText": "Kronen, Brücken, Veneers und Prothesen fertigen unsere Zahntechniker direkt in der Praxis. Die Zahnfarbe bestimmen wir gemeinsam mit Ihnen am Behandlungsstuhl, Reparaturen erledigen wir in der Regel noch am selben Tag.",
+      "labImage": {
+        "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-30-1600.webp",
+        "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-30-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-30-1600.webp 1600w",
+        "width": 1920,
+        "height": 1280,
+        "alt": "Zahntechniker Michael Arp arbeitet mit Lupenbrille am Labormikroskop, Zahntechnikerin Imke Hansen schaut ihm lächelnd über die Schulter."
+      },
+      "highlights": [
+        {
+          "title": "Eigenes Dentallabor",
+          "text": "Kurze Wege zwischen Behandlungsstuhl und Labor – Reparaturen meist am selben Tag."
+        },
+        {
+          "title": "Wurzelbehandlung unter dem Mikroskop",
+          "text": "Dr. Peter Hansen ist seit 2006 Spezialist für Endodontie."
+        },
+        {
+          "title": "Wir verstehen Sie auch auf Dänisch",
+          "text": "Und auf Schwedisch, Norwegisch und Englisch."
+        },
+        {
+          "title": "Zertifizierte Qualität",
+          "text": "Unser Qualitätsmanagement ist nach DIN EN ISO 9001:2015 zertifiziert."
+        }
+      ]
+    }
+  },
+  "services": [
+    {
+      "slug": "digitales-roentgen",
+      "title": "Digitales Röntgen",
+      "menuTitle": "Digitales Röntgen",
+      "category": "diagnostik",
+      "order": 1,
+      "summary": "Wir röntgen digital: mit deutlich weniger Strahlung als beim herkömmlichen Röntgenfilm, sofort verfügbaren Bildern und ohne Filmentwicklung.",
+      "intro": "Röntgenaufnahmen sind in der Zahnmedizin für Diagnose und Behandlung auch heute unverzichtbar. Dabei gilt: Je geringer die Strahlenbelastung, desto besser. Deshalb arbeiten wir mit einem digitalen Röntgengerät.",
+      "bodyHtml": "<h2>Vorteile des digitalen Röntgens</h2>\n<ul>\n<li><strong>Weniger Strahlung:</strong> Digitale Röntgengeräte sind deutlich empfindlicher als die herkömmliche Filmtechnik. Dadurch lässt sich die Strahlenbelastung deutlich verringern.</li>\n<li><strong>Seltener eine zweite Aufnahme:</strong> Digitale Bilder lassen sich nachträglich bearbeiten. Wir können Kontraste verstärken und dunkle Stellen aufhellen. Das erspart oft weitere Aufnahmen und damit zusätzliche Strahlung.</li>\n<li><strong>Sofort verfügbar:</strong> Die Bilder stehen direkt nach der Aufnahme zur Verfügung. Das Warten auf die Filmentwicklung entfällt.</li>\n<li><strong>Ressourcenschonend:</strong> Ohne Filmmaterial und Entwickler schont digitales Röntgen Ressourcen und Umwelt.</li>\n<li><strong>Einfache Weitergabe:</strong> Bei einer Überweisung an Fachkollegen senden wir die Aufnahme mit Ihrem Einverständnis per gesicherter E-Mail. Auf Wunsch geben wir Ihnen Ihre Aufnahmen auch auf einem Datenträger mit.</li>\n</ul>\n<h2>Ablauf einer Röntgenaufnahme</h2>\n<p>Im Röntgenraum bitten wir Sie zunächst, Brille und Schmuck abzulegen – auch Piercings und Ohrringe. Solche Gegenstände können die Darstellung auf dem Bild verfälschen. Anschließend legt Ihnen eine unserer Assistentinnen eine Bleischürze um. Sie schirmt Ihren Körper vor der Strahlung ab.</p>\n<p>Für eine Aufnahme beider Kiefer legen Sie Ihre Frontzähne auf ein Mundstück. Die Assistentin verlässt kurz den Raum, und nach wenigen Augenblicken ist die Aufnahme fertig.</p>\n<p>Aufnahmen einzelner Zähne machen wir direkt am Behandlungsstuhl. Dafür legen wir ein kleines Mundstück an die betreffende Stelle und richten ein kleines Röntgengerät darauf aus.</p>\n<h2>Wenn Sie schwanger sind</h2>\n<p>Bitte informieren Sie uns, wenn Sie schwanger sind oder es sein könnten. Dann wägen wir den medizinischen Nutzen sorgfältig gegen die Strahlenbelastung ab. Eine Röntgenaufnahme machen wir in diesem Fall nur in begründeten Einzelfällen.</p>\n<h2>Wofür wir Röntgenbilder brauchen</h2>\n<p>Röntgenbilder zeigen, was mit bloßem Auge nicht zu sehen ist. Sie helfen uns zum Beispiel bei der Planung einer <a href=\"/leistungen/wurzelbehandlung\">Wurzelbehandlung</a> oder eines <a href=\"/leistungen/zahnimplantat\">Zahnimplantats</a>. Haben Sie Fragen zum Röntgen in unserer Praxis? Sprechen Sie uns an – wir erklären Ihnen gern, warum eine Aufnahme sinnvoll ist.</p>",
+      "image": {
+        "src": "/media/2021_12_zahnarzt-wanderup-flensburg-digitales-roentgen-1600.webp",
+        "srcSet": "/media/2021_12_zahnarzt-wanderup-flensburg-digitales-roentgen-800.webp 800w, /media/2021_12_zahnarzt-wanderup-flensburg-digitales-roentgen-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine Hand in blauem Einmalhandschuh hält ein Tablet mit einer digitalen Röntgenaufnahme von Ober- und Unterkiefer. Im Hintergrund ist unscharf ein Behandlungsplatz zu sehen."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "kiefergelenk",
+        "wurzelbehandlung",
+        "zahnimplantat"
+      ],
+      "facts": [
+        {
+          "label": "Strahlenbelastung",
+          "value": "Deutlich geringer als beim herkömmlichen Röntgenfilm"
+        },
+        {
+          "label": "Verfügbarkeit",
+          "value": "Bilder sofort, ohne Filmentwicklung"
+        },
+        {
+          "label": "Schutz",
+          "value": "Bleischürze im Röntgenraum"
+        },
+        {
+          "label": "Weitergabe",
+          "value": "Mit Ihrem Einverständnis per gesicherter E-Mail"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie hoch ist die Strahlenbelastung beim digitalen Röntgen?",
+          "a": "<p>Digitale Röntgengeräte sind deutlich empfindlicher als der herkömmliche Röntgenfilm. Deshalb kommen wir mit deutlich weniger Strahlung aus. Weil wir die Bilder nachträglich bearbeiten können, sind außerdem seltener zusätzliche Aufnahmen nötig.</p>"
+        },
+        {
+          "q": "Ich bin schwanger – darf ich geröntgt werden?",
+          "a": "<p>Bitte sagen Sie uns vorab Bescheid, wenn Sie schwanger sind oder es sein könnten. Wir wägen dann den medizinischen Nutzen sorgfältig gegen die Strahlenbelastung ab. Eine Aufnahme machen wir in diesem Fall nur in begründeten Einzelfällen.</p>"
+        },
+        {
+          "q": "Kann ich meine Röntgenbilder bekommen?",
+          "a": "<p>Ja. Auf Wunsch geben wir Ihnen Ihre Aufnahmen auf einem Datenträger mit. Bei einer Überweisung an Fachkollegen können wir die Bilder mit Ihrem Einverständnis per gesicherter E-Mail übermitteln.</p>"
+        },
+        {
+          "q": "Warum muss ich vor dem Röntgen Schmuck und Brille ablegen?",
+          "a": "<p>Brillen, Schmuck, Piercings und Ohrringe können die Darstellung auf dem Röntgenbild verfälschen. Deshalb bitten wir Sie, diese Dinge vor der Aufnahme abzulegen.</p>"
+        }
+      ],
+      "legacyUrl": "/digitales-roentgen/",
+      "seo": {
+        "description": "Wir röntgen digital: mit deutlich weniger Strahlung als beim herkömmlichen Röntgenfilm, sofort verfügbaren Bildern und ohne Filmentwicklung."
+      }
+    },
+    {
+      "slug": "mikroskop",
+      "title": "Dentales Mikroskop",
+      "menuTitle": "Dentales Mikroskop",
+      "category": "diagnostik",
+      "order": 2,
+      "summary": "Mit dem Dentalmikroskop sehen wir sehr feine Strukturen im Zahn 23- bis 30-fach vergrößert – eine Hilfe bei Wurzelbehandlungen und Revisionen.",
+      "intro": "Bei einer Wurzelbehandlung hängt viel davon ab, wie gut wir im Zahninneren sehen. Deshalb arbeiten wir dabei mit einem Dentalmikroskop. Es zeigt uns das Behandlungsfeld stark vergrößert und gut ausgeleuchtet.",
+      "bodyHtml": "<h2>Warum ein Mikroskop?</h2>\n<p>Im Zahninneren finden wir nur selten die Verhältnisse aus dem Lehrbuch. Wurzelkanäle sind fein, oft gekrümmt und manchmal kaum zu sehen. Das Dentalmikroskop vergrößert das Behandlungsfeld 23- bis 30-fach und leuchtet es gut aus. So können wir auch sehr kleine Strukturen erkennen.</p>\n<p>Wir setzen das Mikroskop vor allem bei der <a href=\"/leistungen/wurzelbehandlung\">Wurzelbehandlung</a> ein. Dort hilft es uns bei einigen typischen Schwierigkeiten.</p>\n<h2>Besondere Herausforderungen bei der Wurzelbehandlung</h2>\n<h3>Gekrümmte und verengte Kanäle</h3>\n<p>Die Wurzelkanäle verlaufen selten gerade. Oft sind sie gekrümmt oder im unteren Teil der Wurzel abgeknickt, manche sind zudem stark verengt. Mit bloßem Auge ist dann schwer zu beurteilen, ob die Instrumente bis zur Wurzelspitze (Apex) reichen. Das Mikroskop unterstützt uns dabei.</p>\n<p>Denn nur wenn wir die Kanäle bis zur Wurzelspitze aufbereiten, hat der Zahn eine echte Chance, erhalten zu bleiben. Auch beim Füllen der Kanäle ist eine genaue Sicht wichtig. So vermeiden wir, dass die Füllung zu kurz oder zu lang wird.</p>\n<h3>Dentikel</h3>\n<p>Dentikel sind kleine Kalkknötchen, die sich in der Nähe des Zahnmarks bilden. Sie können eine Wurzelbehandlung deutlich erschweren. Oft sind sie kaum von der eigenen Zahnsubstanz zu unterscheiden. Unter dem Mikroskop können wir sie besser erkennen und entfernen. Außerdem lassen sich so die echten Wurzelkanäle von Kanälen im Dentikel unterscheiden.</p>\n<h3>Versteckte Wurzelkanäle</h3>\n<p>Frontzähne haben in der Regel einen Wurzelkanal, vordere Backenzähne bis zu zwei, hintere Backenzähne meist drei. Gerade im hinteren Bereich finden sich aber manchmal bis zu fünf Kanäle, die tief im Zahninneren liegen. Die Vergrößerung hilft uns, auch kaum sichtbare und unerwartete Kanäle zu finden.</p>\n<h2>Erneute Wurzelbehandlung (Revision)</h2>\n<p>Manche Patientinnen und Patienten haben noch Jahre nach einer Wurzelbehandlung Beschwerden. Dann kann eine Revision nötig sein: Wir öffnen den Zahn und entfernen das alte Füllmaterial. Immer häufiger stecken darin zahnfarbene Glasfaserstifte, die sich kaum von der Zahnsubstanz unterscheiden. Unter dem Mikroskop sind sie deutlich zu erkennen und lassen sich gezielt entfernen. Auch abgebrochene Instrumente sehen wir so besser.</p>\n<p>Sie haben Beschwerden an einem wurzelbehandelten Zahn oder wünschen eine zweite Meinung? Vereinbaren Sie gern einen <a href=\"/termin\">Termin</a>. Wir erklären Ihnen auch, wie wir mit dem Mikroskop arbeiten.</p>",
+      "image": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-72-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-72-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-72-1600.webp 1600w",
+        "width": 1620,
+        "height": 1080,
+        "alt": "Behandlungszimmer der Praxis mit blauem Behandlungsstuhl, Bildschirm und Instrumentenablage vor einem Fenster. Links ist an einem Schwenkarm das Dentalmikroskop zu sehen."
+      },
+      "bookingReason": "zweitmeinung",
+      "related": [
+        "wurzelbehandlung",
+        "keimreduktion",
+        "digitales-roentgen"
+      ],
+      "facts": [
+        {
+          "label": "Vergrößerung",
+          "value": "23- bis 30-fach"
+        },
+        {
+          "label": "Einsatz",
+          "value": "Vor allem bei Wurzelbehandlungen und Revisionen"
+        },
+        {
+          "label": "Wurzelkanäle pro Zahn",
+          "value": "Ein Kanal im Frontzahn, bis zu fünf im hinteren Backenzahn"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wofür braucht der Zahnarzt ein Mikroskop?",
+          "a": "<p>Wurzelkanäle sind sehr fein und oft gekrümmt. Das Mikroskop vergrößert das Behandlungsfeld 23- bis 30-fach und leuchtet es hell aus. So erkennen wir Strukturen, die mit bloßem Auge kaum zu sehen sind.</p>"
+        },
+        {
+          "q": "Wann setzen Sie das Mikroskop ein?",
+          "a": "<p>Vor allem bei Wurzelbehandlungen, zum Beispiel um alle Kanäle zu finden und bis zur Wurzelspitze zu reinigen. Auch bei Kalkknötchen im Zahn (Dentikeln) und bei der Revision älterer Wurzelfüllungen ist die Vergrößerung eine große Hilfe.</p>"
+        },
+        {
+          "q": "Wie viele Wurzelkanäle hat ein Zahn?",
+          "a": "<p>Frontzähne haben in der Regel einen Kanal, vordere Backenzähne bis zu zwei und hintere Backenzähne meist drei. Im hinteren Bereich können es aber auch bis zu fünf sein. Das Mikroskop hilft uns, auch schwer sichtbare Kanäle zu finden.</p>"
+        },
+        {
+          "q": "Ich habe Beschwerden an einem wurzelbehandelten Zahn. Was kann ich tun?",
+          "a": "<p>Dann kann eine erneute Behandlung (Revision) sinnvoll sein. Wir untersuchen den Zahn und besprechen mit Ihnen die Möglichkeiten. Gern geben wir Ihnen auch eine zweite Meinung zu einer geplanten Behandlung.</p>"
+        }
+      ],
+      "legacyUrl": "/mikroskop/",
+      "seo": {
+        "description": "Mit dem Dentalmikroskop sehen wir sehr feine Strukturen im Zahn 23- bis 30-fach vergrößert – eine Hilfe bei Wurzelbehandlungen und Revisionen."
+      }
+    },
+    {
+      "slug": "kiefergelenk",
+      "title": "Kiefergelenk & CMD",
+      "menuTitle": "Kiefergelenk & CMD",
+      "category": "diagnostik",
+      "order": 3,
+      "summary": "Knacken, Schmerzen oder eine eingeschränkte Mundöffnung? Wir untersuchen Ihren Biss mit der T-Scan-Funktionsdiagnostik und behandeln individuell.",
+      "intro": "Beschwerden in Kiefergelenk und Kaumuskulatur werden oft unter dem Begriff CMD zusammengefasst. Das steht für craniomandibuläre Dysfunktion, also eine Funktionsstörung im Zusammenspiel von Schädel und Unterkiefer. Wir suchen gemeinsam mit Ihnen nach der Ursache und behandeln Schritt für Schritt.",
+      "bodyHtml": "<h2>Typische Beschwerden</h2>\n<p>Viele Patientinnen und Patienten berichten uns von Beschwerden im Bereich des Kiefergelenks und der Kaumuskulatur. Erste Anzeichen können sein:</p>\n<ul>\n<li>eine eingeschränkte Mundöffnung</li>\n<li>Schmerzen in den Kiefergelenken</li>\n<li>ein Knacken im Kiefergelenk</li>\n</ul>\n<p>Die Beschwerden können sich ausweiten, zum Beispiel zu Ohrgeräuschen (Tinnitus) oder zu anhaltenden Schmerzen im Nacken- und Schulterbereich.</p>\n<h2>Mögliche Ursachen</h2>\n<p>Die Gründe sind vielfältig. Häufig stecken ein falscher Biss und eine Fehlbelastung des Kiefergelenks dahinter. Beim Kauen und Zubeißen wirken große Kräfte. Sie beanspruchen nicht nur den Zahnschmelz und vorhandenen Zahnersatz, sondern auch Gelenke und Muskeln.</p>\n<h2>Funktionsdiagnostik mit T-Scan</h2>\n<p>Um Erkrankungen des Kiefergelenks und ihre Ursachen zu erkennen, nutzen wir die T-Scan-Funktionsdiagnostik. Dabei beißen Sie kräftig auf eine dünne Folie. Wir zeichnen die entstehenden Kräfte auf und werten sie digital aus.</p>\n<p>So sehen wir nicht nur, wo Ihre Zähne beim Kauen und Zubeißen aufeinandertreffen, sondern auch, wie lange und wie stark. Eine dreidimensionale Darstellung zeigt uns, in welchen Bereichen Fehlbelastungen auftreten. Auch Hinweise auf eine Fehlbelastung der Kaumuskulatur lassen sich so erkennen.</p>\n<h2>Behandlung</h2>\n<h3>Aufbissschiene</h3>\n<p>Am Anfang der Therapie steht in der Regel eine Aufbissschiene, auch Zentrierungs- oder Entspannungsschiene genannt. Wir fertigen sie in unserem <a href=\"/labor\">Praxislabor</a> individuell für Ihr Beschwerdebild an. Regelmäßig getragen, kann sie die Beschwerden lindern.</p>\n<h3>Begleitende Behandlungen</h3>\n<p>Physiotherapeutische, orthopädische oder osteopathische Behandlungen können die Therapie unterstützen, denn sie entspannen die Muskulatur. Auch einige Medikamente gehören heute zum üblichen Therapiespektrum. Bei Bedarf empfehlen wir Ihnen Spezialistinnen und Spezialisten aus unserem Netzwerk.</p>\n<p>Reichen diese Maßnahmen nicht aus, können weitere Schritte sinnvoll sein, zum Beispiel eine Veränderung am <a href=\"/leistungen/zahnersatz\">Zahnersatz</a>.</p>\n<h2>Schnarchschienen</h2>\n<p>Auch beim Schnarchen kann eine Schiene helfen. Eine sogenannte Schnarchschiene (Protrusionsschiene) hält den Unterkiefer im Schlaf leicht nach vorn. Vielen, aber nicht allen Betroffenen hilft das. Wir fertigen Schnarchschienen in unserem Praxislabor an.</p>\n<p>Wenn starkes Schnarchen zur Gewohnheit wird, ist ärztlicher Rat sinnvoll. Unter bestimmten Voraussetzungen beteiligen sich die gesetzlichen Krankenkassen an den Kosten für eine Schnarchschiene. Dafür ist eine ärztliche Verordnung nötig, zum Beispiel von einer HNO-Ärztin oder einem HNO-Arzt.</p>\n<p>Sie haben Fragen zu Kiefergelenkbeschwerden oder zum Schnarchen? Vereinbaren Sie einen unverbindlichen Beratungstermin.</p>",
+      "image": {
+        "src": "/media/2021_12_Zahnarzt-Wanderup-Flensburg-Kiefergelenk-probleme2-1600.webp",
+        "srcSet": "/media/2021_12_Zahnarzt-Wanderup-Flensburg-Kiefergelenk-probleme2-800.webp 800w, /media/2021_12_Zahnarzt-Wanderup-Flensburg-Kiefergelenk-probleme2-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein Zahnarzt hält einer Patientin den Sensor der T-Scan-Funktionsdiagnostik an den Mund. Auf dem Monitor dahinter ist die farbige Verteilung der Bisskräfte auf dem Zahnbogen zu sehen."
+      },
+      "bookingReason": "schmerzen",
+      "related": [
+        "zahnersatz",
+        "digitales-roentgen"
+      ],
+      "facts": [
+        {
+          "label": "Diagnostik",
+          "value": "Digitale T-Scan-Funktionsanalyse des Bisses"
+        },
+        {
+          "label": "Therapie",
+          "value": "Individuelle Aufbissschiene aus unserem Praxislabor"
+        },
+        {
+          "label": "Begleitend",
+          "value": "Physiotherapie, Orthopädie oder Osteopathie"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Woran erkenne ich ein Kiefergelenkproblem?",
+          "a": "<p>Erste Anzeichen können eine eingeschränkte Mundöffnung, Schmerzen in den Kiefergelenken oder ein Knacken im Gelenk sein. Manche Betroffene haben auch Ohrgeräusche (Tinnitus) oder Schmerzen im Nacken- und Schulterbereich. Wenn Sie solche Beschwerden bemerken, ist eine Untersuchung sinnvoll.</p>"
+        },
+        {
+          "q": "Wie läuft die T-Scan-Untersuchung ab?",
+          "a": "<p>Sie beißen kräftig auf eine dünne Folie. Dabei zeichnen wir digital auf, wo, wie lange und wie stark Ihre Zähne aufeinandertreffen. So erkennen wir, in welchen Bereichen Fehlbelastungen entstehen.</p>"
+        },
+        {
+          "q": "Was bewirkt eine Aufbissschiene?",
+          "a": "<p>Die Schiene wird in unserem Praxislabor individuell für Ihr Beschwerdebild angefertigt. Regelmäßig getragen, kann sie Kiefergelenk und Kaumuskulatur entlasten und die Beschwerden lindern. Wann und wie lange Sie die Schiene tragen sollten, besprechen wir mit Ihnen.</p>"
+        },
+        {
+          "q": "Kann eine Schiene auch gegen Schnarchen helfen?",
+          "a": "<p>Eine Schnarchschiene (Protrusionsschiene) kann vielen Menschen helfen, die schnarchen – allerdings nicht allen. Wir fertigen solche Schienen in unserem Praxislabor. Unter bestimmten Voraussetzungen beteiligen sich die gesetzlichen Krankenkassen an den Kosten; dafür ist eine ärztliche Verordnung nötig.</p>"
+        }
+      ],
+      "legacyUrl": "/kiefergelenkproblem/",
+      "seo": {
+        "description": "Knacken, Schmerzen oder eine eingeschränkte Mundöffnung? Wir untersuchen Ihren Biss mit der T-Scan-Funktionsdiagnostik und behandeln individuell."
+      }
+    },
+    {
+      "slug": "fuellungen",
+      "title": "Füllungen",
+      "menuTitle": "Füllungen",
+      "category": "erhalt",
+      "order": 1,
+      "summary": "Zahnfarbene Kunststofffüllungen statt Amalgam: Seit 1995 arbeiten wir amalgamfrei und entfernen alte Füllungen geschützt unter Kofferdam.",
+      "intro": "Seit 1995 verzichten wir in unserer Praxis auf Amalgam. Löcher in den Zähnen versorgen wir stattdessen mit zahnfarbenen Kunststofffüllungen. Alte, defekte Amalgamfüllungen tauschen wir sorgfältig und mit Schutzmaßnahmen aus.",
+      "bodyHtml": "<h2>Warum wir auf Amalgam verzichten</h2>\n<p>Amalgam ist ein haltbares, leicht zu verarbeitendes Füllmaterial, das seit vielen Jahren verwendet wird. Es besteht aus Quecksilber, Silber, Zinn, Zink und Kupfer. Wegen seines Quecksilbergehalts steht es seit Langem in der Diskussion. Wir haben uns deshalb schon 1995 für ein amalgamfreies Behandlungskonzept entschieden.</p>\n<p>Amalgam hat noch weitere Nachteile. Es kann mit anderen Metallen im Mund reagieren. Manche Menschen spüren dann einen ziehenden Schmerz, etwa beim Kontakt mit einer Gabel. Außerdem dehnt sich Amalgam mit der Zeit minimal aus. Bei großen Füllungen kann das zu Rissen und Brüchen im Zahn führen.</p>\n<h2>Alte Amalgamfüllungen austauschen</h2>\n<p>Nicht jede alte Amalgamfüllung muss ersetzt werden. Ist eine Füllung intakt und funktioniert gut, kann es sinnvoll sein, sie zu belassen. Defekte Füllungen tauschen wir dagegen gern aus. Wir entscheiden das immer im Einzelfall und gemeinsam mit Ihnen.</p>\n<p>Beim Entfernen wird besonders viel Quecksilber frei. Deshalb arbeiten wir dabei fast immer unter Kofferdam. Das ist ein elastisches Tuch aus Gummi oder Latex, das wir über die Zähne spannen. Es fängt die Amalgamreste auf, damit Sie nichts verschlucken. An unserer Absauganlage ist zudem ein Amalgamabscheider installiert. So gelangt das Quecksilber nicht ins Abwasser.</p>\n<h2>Kunststofffüllungen in Adhäsivtechnik</h2>\n<p>Bei kleinen bis mittelgroßen Defekten ist zahnfarbener Kunststoff (Komposit) heute das Mittel der Wahl. Wir verarbeiten ihn in Adhäsivtechnik, verkleben die Füllung also fest mit dem Zahn. So gehen wir vor:</p>\n<ol>\n<li>Wenn möglich, schützen wir den Zahn mit Kofferdam vor Feuchtigkeit.</li>\n<li>Die vorbereitete Fläche behandeln wir mit einem Haftvermittler, damit der Kunststoff gut am Zahn hält.</li>\n<li>Wir bringen das Füllmaterial in vielen dünnen Schichten ein und härten jede Schicht mit Licht aus.</li>\n<li>Zum Schluss polieren wir die Füllung auf Hochglanz.</li>\n</ol>\n<p>Die Füllung wird an Ihre Zahnfarbe angepasst und ist danach meist kaum noch zu erkennen. Sorgfältig verarbeitet, sind Kunststofffüllungen sehr stabil und können ähnlich lange halten wie Amalgamfüllungen.</p>\n<p>Mit der Adhäsivtechnik ist unsere Praxis seit Langem vertraut: Dr. Peter Hansen war von 1996 bis 2003 europaweit als Referent für Vollkeramik und Adhäsivtechnik tätig. Bei größeren Defekten beraten wir Sie gern zu Keramikversorgungen, die wir mit <a href=\"/leistungen/cerec\">CEREC</a> in einer Sitzung anfertigen können.</p>\n<h2>Kosten</h2>\n<p>Welche Kosten Ihre Krankenkasse übernimmt, hängt unter anderem vom Zahn und von der Größe der Füllung ab. Wir besprechen das vor der Behandlung mit Ihnen. Für Leistungen, die Sie selbst tragen, erhalten Sie vorab einen schriftlichen Kostenplan.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Fuellungen-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Fuellungen-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Fuellungen-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine lächelnde junge Frau sitzt im Behandlungsstuhl. Hinter ihr steht ein Zahnarzt im karierten Hemd mit umgehängter Lupenbrille und lächelt ebenfalls."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "cerec",
+        "wurzelbehandlung",
+        "prophylaxe"
+      ],
+      "facts": [
+        {
+          "label": "Amalgamfrei seit",
+          "value": "1995"
+        },
+        {
+          "label": "Füllmaterial",
+          "value": "Zahnfarbener Kunststoff (Komposit) in Adhäsivtechnik"
+        },
+        {
+          "label": "Schutz beim Entfernen",
+          "value": "Kofferdam und Amalgamabscheider"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss ich meine alten Amalgamfüllungen austauschen lassen?",
+          "a": "<p>Nicht unbedingt. Intakte, gut funktionierende Füllungen können oft bleiben. Ist eine Füllung defekt oder haben Sie Beschwerden, beraten wir Sie, ob ein Austausch sinnvoll ist. Das entscheiden wir immer im Einzelfall und gemeinsam mit Ihnen.</p>"
+        },
+        {
+          "q": "Wie schützen Sie mich beim Entfernen von Amalgam?",
+          "a": "<p>Wir spannen ein Gummituch (Kofferdam) über die Zähne. Es fängt die Amalgamreste auf, sodass Sie nichts verschlucken. Ein Amalgamabscheider an der Absauganlage verhindert außerdem, dass Quecksilber ins Abwasser gelangt.</p>"
+        },
+        {
+          "q": "Wie lange hält eine Kunststofffüllung?",
+          "a": "<p>Sorgfältig gelegt, können Kunststofffüllungen ähnlich lange halten wie Amalgamfüllungen. Wichtig sind eine gute Trockenlegung, ein sauberes Verkleben und das Schichten in dünnen Lagen. Auch Ihre Zahnpflege und regelmäßige Kontrollen tragen dazu bei.</p>"
+        },
+        {
+          "q": "Sieht man eine Kunststofffüllung?",
+          "a": "<p>Wir passen den Kunststoff an Ihre Zahnfarbe an und polieren ihn zum Schluss auf Hochglanz. Danach ist die Füllung in der Regel kaum noch zu erkennen.</p>"
+        }
+      ],
+      "legacyUrl": "/fuellungen/",
+      "seo": {
+        "description": "Zahnfarbene Kunststofffüllungen statt Amalgam: Seit 1995 arbeiten wir amalgamfrei und entfernen alte Füllungen geschützt unter Kofferdam."
+      }
+    },
+    {
+      "slug": "wurzelbehandlung",
+      "title": "Wurzelbehandlung",
+      "menuTitle": "Wurzelbehandlung",
+      "category": "erhalt",
+      "order": 2,
+      "summary": "Wurzelbehandlung in Wanderup: Mit Dentalmikroskop, Kofferdam und Keimreduktion behandeln wir entzündete Zähne sorgfältig, um sie möglichst zu erhalten.",
+      "intro": "Bei einer Wurzelbehandlung (Endodontie, also der Behandlung im Zahninneren) entfernen wir entzündetes oder abgestorbenes Gewebe aus dem Zahn. Ziel ist, Ihren eigenen Zahn möglichst lange zu erhalten. Dr. Peter Hansen ist seit 2006 Spezialist für Endodontie.",
+      "bodyHtml": "<h2>Wann ist eine Wurzelbehandlung nötig?</h2>\n<p>Im Inneren jedes Zahns liegt das Zahnmark (Pulpa) mit Nerven, Blut- und Lymphgefäßen. Entzündet es sich, sprechen Fachleute von einer Pulpitis. Meist beginnt das mit Karies, über die Keime ins Zahninnere gelangen – oft zunächst ohne Schmerzen. Auch ein Zahnbruch oder eine frühere Behandlung, etwa das Beschleifen für eine Krone, kann eine Pulpitis auslösen.</p>\n<p>Eine akute Pulpitis kann sehr schmerzhaft sein. Manchmal verläuft die Entzündung aber auch fast unbemerkt. Das Zahnmark stirbt dann ab, und die Keime breiten sich in den Wurzelkanälen aus. Der Körper kann darauf mit einer Entzündung an der Wurzelspitze reagieren (Parodontitis apicalis). Die chronische Form ist im Röntgenbild oft gut zu erkennen, die akute dagegen nicht immer.</p>\n<p>Haben Sie akute Zahnschmerzen, melden Sie sich bitte möglichst bald bei uns. Außerhalb der Sprechzeiten hilft der <a href=\"/notdienst\">zahnärztliche Notdienst</a>.</p>\n<h2>Ablauf der Behandlung</h2>\n<p>Wir behandeln den Zahn unter Kofferdam. Dieses Spanngummi schirmt ihn gegen die Keime der Mundhöhle ab. Lebt der Zahnnerv noch, betäuben wir den Zahn vorher örtlich.</p>\n<ol>\n<li><strong>Reinigen:</strong> Wir öffnen den Zahn und entfernen das entzündete oder abgestorbene Gewebe. Die Wurzelkanäle bereiten wir mit rotierenden Nickel-Titan-Feilen und einer aktiven Ultraschallspülung auf, die wir mehrfach wiederholen.</li>\n<li><strong>Keime reduzieren:</strong> Sind bereits Keime eingedrungen, reinigen wir das Kanalsystem zusätzlich mit einem lichtaktivierten Verfahren (PACT).</li>\n<li><strong>Füllen:</strong> Anschließend füllen wir die Wurzelkanäle.</li>\n<li><strong>Verschließen:</strong> Eine adhäsive Aufbaufüllung, also eine fest mit dem Zahn verklebte Füllung, verschließt den Zahn möglichst dicht gegen Bakterien.</li>\n</ol>\n<p>Eine sorgfältige Wurzelbehandlung braucht Zeit und eine aufwendige technische Ausstattung. Diesen Aufwand betreiben wir gern, denn es geht um den Erhalt Ihres eigenen Zahns.</p>\n<h2>Mit Mikroskop und Keimreduktion</h2>\n<p>Wurzelkanäle sind fein, oft gekrümmt und manchmal schwer zu finden. Deshalb arbeiten wir bei der Wurzelbehandlung mit einem Dentalmikroskop. Es macht auch sehr kleine Strukturen stark vergrößert sichtbar. Wie das im Einzelnen hilft, lesen Sie unter <a href=\"/leistungen/mikroskop\">Dentales Mikroskop</a>.</p>\n<p>Ergänzend setzen wir die antibakterielle photodynamische Therapie ein. Dabei wird ein Medikament in den Kanälen mit Laserlicht aktiviert, um verbliebene Keime abzutöten. Diese Keimreduktion ist eine Privatleistung. Mehr zu Ablauf und Kosten finden Sie unter <a href=\"/leistungen/keimreduktion\">Keimreduktion</a>.</p>\n<h2>Erneute Behandlung (Revision)</h2>\n<p>Manche Patientinnen und Patienten haben noch Jahre nach einer Wurzelbehandlung Beschwerden. Dann kann eine Revision nötig sein. Wir öffnen den Zahn, entfernen das alte Füllmaterial und reinigen die Kanäle erneut. Das Mikroskop hilft uns, zahnfarbene Glasfaserstifte oder abgebrochene Instrumente zu erkennen und zu entfernen.</p>\n<h2>Kosten</h2>\n<p>Welche Kosten Ihre Krankenkasse übernimmt, hängt vom Befund und vom betroffenen Zahn ab. Wir besprechen das vor der Behandlung mit Ihnen. Für Leistungen, die Sie selbst tragen, erhalten Sie vorab einen schriftlichen Kostenplan.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-wurzelbehandlung-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-wurzelbehandlung-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-wurzelbehandlung-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein Zahnarzt mit Mundschutz zeigt einer Patientin im Behandlungsstuhl ein Röntgenbild auf einem Bildschirm. Auf der Aufnahme sind mehrere Zähne mit ihren Wurzelkanälen zu sehen."
+      },
+      "bookingReason": "schmerzen",
+      "related": [
+        "keimreduktion",
+        "mikroskop",
+        "digitales-roentgen"
+      ],
+      "facts": [
+        {
+          "label": "Spezialisierung",
+          "value": "Dr. Peter Hansen, Spezialist für Endodontie seit 2006"
+        },
+        {
+          "label": "Fachgesellschaft",
+          "value": "Mitglied der Deutschen Gesellschaft für Endodontie (DGE)"
+        },
+        {
+          "label": "Ausstattung",
+          "value": "Dentalmikroskop, Kofferdam, Nickel-Titan-Feilen"
+        },
+        {
+          "label": "Zusätzliche Reinigung",
+          "value": "Photodynamische Keimreduktion (PACT)"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tut eine Wurzelbehandlung weh?",
+          "a": "<p>Lebt der Zahnnerv noch, betäuben wir den Zahn vor der Behandlung örtlich. Sagen Sie uns jederzeit Bescheid, wenn Ihnen etwas unangenehm ist. Ziel der Behandlung ist auch, die Entzündung zu beseitigen, die Ihre Beschwerden verursacht.</p>"
+        },
+        {
+          "q": "Warum dauert eine Wurzelbehandlung manchmal länger?",
+          "a": "<p>Wurzelkanäle sind sehr fein und oft gekrümmt. Hintere Backenzähne haben meist drei, manchmal bis zu fünf Kanäle. Sie alle sorgfältig zu finden, zu reinigen und zu füllen, braucht Zeit.</p>"
+        },
+        {
+          "q": "Kann mein Zahn nach der Wurzelbehandlung erhalten bleiben?",
+          "a": "<p>Das ist das Ziel jeder Wurzelbehandlung. Wie die Aussichten sind, hängt unter anderem vom Zustand des Zahns ab. Wir sprechen vorher offen mit Ihnen über Ihre persönliche Situation.</p>"
+        },
+        {
+          "q": "Übernimmt die Krankenkasse die Kosten?",
+          "a": "<p>Das hängt vom Befund und vom betroffenen Zahn ab. Zusätzliche Verfahren wie die photodynamische Keimreduktion sind Privatleistungen. Wir besprechen die Kosten vorher mit Ihnen; für private Leistungen erhalten Sie einen schriftlichen Kostenplan.</p>"
+        }
+      ],
+      "legacyUrl": "/wurzelbehandlung/",
+      "seo": {
+        "description": "Wurzelbehandlung in Wanderup: Mit Dentalmikroskop, Kofferdam und Keimreduktion behandeln wir entzündete Zähne sorgfältig, um sie möglichst zu erhalten."
+      }
+    },
+    {
+      "slug": "keimreduktion",
+      "title": "Keimreduktion im Wurzelkanal",
+      "menuTitle": "Keimreduktion",
+      "category": "erhalt",
+      "order": 3,
+      "summary": "Photodynamische Keimreduktion: Ergänzend zur Wurzelbehandlung aktivieren wir ein Medikament mit Laserlicht, um Bakterien im Wurzelkanal abzutöten.",
+      "intro": "Entzündungen im Wurzelkanal gehen fast immer auf Bakterien zurück. Um sie möglichst gründlich zu beseitigen, setzen wir bei der Wurzelbehandlung ergänzend die antibakterielle photodynamische Therapie ein. Dabei aktiviert Licht ein Medikament, das Keime im Kanalsystem abtötet.",
+      "bodyHtml": "<h2>So funktioniert das Verfahren</h2>\n<p>Zuerst bereiten wir die Wurzelkanäle wie bei jeder <a href=\"/leistungen/wurzelbehandlung\">Wurzelbehandlung</a> auf und reinigen sie. Danach geben wir ein photodynamisches, also durch Licht aktivierbares Medikament (Toloniumchlorid) in die Kanäle. Während einer Einwirkzeit von etwa einer bis anderthalb Minuten lagert es sich an die Bakterien an.</p>\n<p>Anschließend aktivieren wir das Medikament mit einem Niedrigenergielaser. Dabei entsteht sehr reaktiver Sauerstoff, der die Keime abtötet. Ziel ist, die Zahl der Keime im Kanalsystem so weit wie möglich zu verringern.</p>\n<h2>Warum eine zusätzliche Keimreduktion?</h2>\n<p>Das Innere eines Zahns entspricht nur selten dem Lehrbuch. Die Kanäle sind oft gekrümmt und schwer zugänglich. Bei der herkömmlichen Wurzelbehandlung entfernen wir entzündetes und abgestorbenes Gewebe aus den Kanälen. Ergänzend können wir die Kanallänge messen und mit wechselnden Spüllösungen oder Ultraschall spülen.</p>\n<p>Eine vollständige Keimfreiheit lässt sich damit aber nicht sicherstellen. Die photodynamische Therapie soll auch Keime erreichen, die nach der Reinigung noch übrig sind. So möchten wir das Risiko einer erneuten Infektion verringern.</p>\n<h2>Verträglichkeit und Studienlage</h2>\n<p>Der reaktive Sauerstoff verflüchtigt sich sehr schnell. Nebenwirkungen sind deshalb in der Regel nicht zu erwarten. Das Verfahren selbst ist in der Regel nicht schmerzhaft.</p>\n<p>Wir setzen das Verfahren in unserer Praxis ergänzend zur Wurzelbehandlung ein. Große, aussagekräftige Studien zur Wirksamkeit liegen bislang allerdings noch nicht vor. Darüber sprechen wir offen mit Ihnen, bevor Sie sich entscheiden.</p>\n<h2>Auch bei einer Revision</h2>\n<p>Manche Patientinnen und Patienten haben noch Jahre nach einer Wurzelbehandlung Beschwerden. Dann kann eine erneute Behandlung (Revision) nötig sein. Wir öffnen den Zahn, entfernen das alte Füllmaterial und reinigen das Kanalsystem neu. Zahnfarbene Glasfaserstifte oder abgebrochene Instrumente machen wir dabei mit dem <a href=\"/leistungen/mikroskop\">Dentalen Mikroskop</a> sichtbar. Auch hier kann die photodynamische Keimreduktion die Reinigung ergänzen.</p>\n<h2>Kosten</h2>\n<p>Die gesetzlichen Krankenkassen übernehmen die photodynamische Keimreduktion in der Regel nicht – sie ist eine Privatleistung. Ob private Krankenversicherungen oder Beihilfestellen die Kosten erstatten, ist noch nicht abschließend geklärt. Fragen Sie am besten vorab bei Ihrer Versicherung nach.</p>\n<p>Vor der Behandlung erhalten Sie von uns einen schriftlichen Kostenplan. Gern erklären wir Ihnen das Verfahren auch in einem persönlichen Gespräch.</p>",
+      "image": {
+        "src": "/media/2022_04_zahnarzt-wanderup-flensburg-keimreduktion-mikroskop-1600.webp",
+        "srcSet": "/media/2022_04_zahnarzt-wanderup-flensburg-keimreduktion-mikroskop-800.webp 800w, /media/2022_04_zahnarzt-wanderup-flensburg-keimreduktion-mikroskop-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Durchsichtiges Kiefermodell mit weißen Zähnen. In einem Backenzahn sind die Wurzelkanäle dunkel eingefärbt, an den Wurzelspitzen sitzen rosa Markierungen."
+      },
+      "bookingReason": "schmerzen",
+      "related": [
+        "wurzelbehandlung",
+        "mikroskop"
+      ],
+      "facts": [
+        {
+          "label": "Verfahren",
+          "value": "Antibakterielle photodynamische Therapie (PACT)"
+        },
+        {
+          "label": "Einwirkzeit",
+          "value": "Etwa 1 bis 1,5 Minuten"
+        },
+        {
+          "label": "Abrechnung",
+          "value": "Privatleistung"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist die Keimreduktion schmerzhaft?",
+          "a": "<p>Das Verfahren selbst ist in der Regel nicht schmerzhaft. Das Medikament wird in die bereits gereinigten Wurzelkanäle gegeben und dort mit schwachem Laserlicht aktiviert.</p>"
+        },
+        {
+          "q": "Hat das Verfahren Nebenwirkungen?",
+          "a": "<p>Der reaktive Sauerstoff, der die Keime abtötet, entsteht nur kurz und verflüchtigt sich sehr schnell. Nebenwirkungen sind deshalb in der Regel nicht zu erwarten. Fragen zur Verträglichkeit besprechen wir gern vorab mit Ihnen.</p>"
+        },
+        {
+          "q": "Brauche ich die Keimreduktion bei jeder Wurzelbehandlung?",
+          "a": "<p>Nicht zwingend. Sie ergänzt die Reinigung der Wurzelkanäle, vor allem wenn bereits Keime ins Zahninnere eingedrungen sind. Wir besprechen mit Ihnen, ob sie in Ihrem Fall sinnvoll ist.</p>"
+        },
+        {
+          "q": "Übernimmt die Krankenkasse die Kosten?",
+          "a": "<p>Die gesetzlichen Krankenkassen übernehmen diese Leistung in der Regel nicht. Ob private Versicherungen die Kosten erstatten, ist noch nicht abschließend geklärt. Vor der Behandlung erhalten Sie von uns einen schriftlichen Kostenplan.</p>"
+        }
+      ],
+      "legacyUrl": "/keimreduktion/",
+      "seo": {
+        "description": "Photodynamische Keimreduktion: Ergänzend zur Wurzelbehandlung aktivieren wir ein Medikament mit Laserlicht, um Bakterien im Wurzelkanal abzutöten."
+      }
+    },
+    {
+      "slug": "parodontitis",
+      "title": "Parodontitis",
+      "menuTitle": "Parodontitis",
+      "category": "erhalt",
+      "order": 4,
+      "summary": "Parodontitis früh erkennen und behandeln: Wir reinigen entzündete Zahnfleischtaschen gründlich und begleiten Sie mit regelmäßiger Nachsorge.",
+      "intro": "Parodontitis ist eine Entzündung des Zahnhalteapparats, also des Gewebes, das den Zahn im Kiefer hält. Sie verläuft oft schleichend und wird darum häufig erst spät bemerkt. Unbehandelt kann sie zu Zahnverlust führen – deshalb ist es wichtig, sie früh zu erkennen.",
+      "bodyHtml": "<h2>Wie Parodontitis entsteht</h2>\n<p>„Ein sauberer Zahn wird nicht krank“ – dieser Satz trifft den Kern. Ursache der Entzündung sind fast immer Bakterien. Sie wandern entlang der Zahnwurzel immer tiefer in den Spalt zwischen Zahn und Zahnfleisch.</p>\n<p>Der Körper wehrt sich mit einer Entzündung. Dabei lockert sich das Gewebe um den Zahn, und es entstehen sogenannte Zahnfleischtaschen. Ab einer Taschentiefe von etwa 4 mm empfehlen wir eine Parodontitisbehandlung.</p>\n<p>Neben den Bakterien spielen weitere Faktoren eine Rolle. Dazu gehören zum Beispiel Diabetes, Rauchen, Hormonumstellungen oder eine Schwangerschaft.</p>\n<h2>Anzeichen einer Parodontitis</h2>\n<p>Eine Parodontitis entwickelt sich oft über lange Zeit, ohne wehzutun. Erste Anzeichen können sein:</p>\n<ul>\n<li>gerötetes oder geschwollenes Zahnfleisch</li>\n<li>gelegentliches Zahnfleischbluten beim Zähneputzen</li>\n<li>gelockerte Zähne</li>\n<li>unangenehmer Mundgeruch</li>\n<li>zurückgehendes Zahnfleisch und empfindliche Zahnhälse</li>\n</ul>\n<p>Bemerken Sie solche Anzeichen, vereinbaren Sie bitte bald einen <a href=\"/termin\">Termin</a>. Unbehandelt kann eine Parodontitis zum Verlust von Zähnen führen. Die Bakterien können außerdem über die Blutbahn in den Körper gelangen. Parodontitis wird deshalb auch mit Erkrankungen von Herz und Gefäßen in Verbindung gebracht, etwa mit Arterienverkalkung (Arteriosklerose) oder Schlaganfall.</p>\n<h2>Behandlung</h2>\n<p>Zuerst reinigen wir alle Zahnfleischtaschen gründlich mit Ultraschall- oder Pulverstrahlgeräten. Dabei entfernen wir Zahnstein und bakterielle Beläge (Biofilm). Das ist meist ohne Betäubung möglich. Nach einigen Wochen kontrollieren wir das Ergebnis und behandeln verbliebene Taschen erneut. Ob und in welchem Umfang Ihre Krankenkasse die Behandlung übernimmt, besprechen wir vorher mit Ihnen.</p>\n<p>Dr. Peter Hansen hat 2001 auf dem Gebiet der Parodontologie promoviert, also im Fachgebiet für den Zahnhalteapparat. Er ist Mitglied der Deutschen Gesellschaft für Parodontologie (DGP).</p>\n<h2>Nachsorge ist Vorsorge</h2>\n<p>Wer einmal an einer Parodontitis erkrankt war, sollte regelmäßig zur <a href=\"/leistungen/prophylaxe\">professionellen Zahnreinigung</a> kommen. Die Abstände liegen dabei zwischen drei und sechs Monaten. So lässt sich das Behandlungsergebnis langfristig besser erhalten.</p>\n<p>Erneute Entzündungen erkennen wir bei den regelmäßigen Terminen früh und können rechtzeitig handeln. Außerdem messen wir in regelmäßigen Abständen Ihre Taschentiefen und dokumentieren die Werte über Jahre hinweg.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-paradontitis-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-paradontitis-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-paradontitis-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine Patientin mit blondem Haar lehnt lächelnd im Behandlungsstuhl. Im Vordergrund hält eine behandschuhte Hand einen Mundspiegel, im Hintergrund stehen Behandlungseinheit und Speibecken."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "prophylaxe",
+        "digitales-roentgen"
+      ],
+      "facts": [
+        {
+          "label": "Behandlung empfohlen",
+          "value": "Ab einer Taschentiefe von etwa 4 mm"
+        },
+        {
+          "label": "Nachsorge",
+          "value": "Professionelle Zahnreinigung alle 3 bis 6 Monate"
+        },
+        {
+          "label": "Fachlicher Hintergrund",
+          "value": "Dr. Peter Hansen, Promotion in der Parodontologie (2001)"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ist Zahnfleischbluten ein Warnsignal?",
+          "a": "<p>Gelegentliches Bluten beim Zähneputzen kann ein erstes Anzeichen einer Zahnfleischentzündung sein. Weitere Hinweise sind gerötetes, geschwollenes oder zurückgehendes Zahnfleisch. Lassen Sie solche Anzeichen am besten bald bei uns abklären.</p>"
+        },
+        {
+          "q": "Tut die Parodontitisbehandlung weh?",
+          "a": "<p>Die Reinigung der Zahnfleischtaschen ist meist ohne Betäubung möglich. Wenn Sie empfindlich sind, sprechen Sie uns bitte an. Wir nehmen darauf Rücksicht und besprechen mit Ihnen, was Ihnen hilft.</p>"
+        },
+        {
+          "q": "Kann eine Parodontitis wiederkommen?",
+          "a": "<p>Ja, Bakterien können sich erneut in den Zahnfleischtaschen ansiedeln. Deshalb ist die Nachsorge so wichtig. Bei einer professionellen Zahnreinigung alle drei bis sechs Monate erkennen wir neue Entzündungen früh und können rechtzeitig handeln.</p>"
+        },
+        {
+          "q": "Wer hat ein erhöhtes Risiko für Parodontitis?",
+          "a": "<p>Ursache sind fast immer bakterielle Beläge. Zusätzlich können zum Beispiel Diabetes, Rauchen, Hormonumstellungen oder eine Schwangerschaft eine Parodontitis begünstigen. Sprechen Sie uns darauf an – bei den Kontrollen achten wir dann besonders auf Ihr Zahnfleisch.</p>"
+        }
+      ],
+      "legacyUrl": "/parodontitis/",
+      "seo": {
+        "description": "Parodontitis früh erkennen und behandeln: Wir reinigen entzündete Zahnfleischtaschen gründlich und begleiten Sie mit regelmäßiger Nachsorge."
+      }
+    },
+    {
+      "slug": "zahnersatz",
+      "title": "Zahnersatz",
+      "menuTitle": "Zahnersatz",
+      "category": "ersatz",
+      "order": 1,
+      "summary": "Kronen, Brücken, Veneers und Prothesen aus unserem hauseigenen Labor – passend zu Ihren Zähnen und in enger Abstimmung mit Ihnen gefertigt.",
+      "intro": "Fehlende oder stark beschädigte Zähne beeinträchtigen das Kauen, das Sprechen und oft auch das Wohlbefinden. Mit Zahnersatz stellen wir Funktion und natürliches Aussehen wieder her. Wir beraten Sie zu den Möglichkeiten und fertigen Ihren Zahnersatz in unserem eigenen Praxislabor.",
+      "bodyHtml": "<h2>Funktion und Ästhetik</h2>\n<p>Unsere Zähne stützen sich gegenseitig. Fehlt ein Zahn, müssen die übrigen Zähne beim Kauen mehr Last tragen. Ein vollständiges Gebiss stützt außerdem Wangen, Lippen und Mund. Und eine gut verteilte Kaubelastung trägt dazu bei, den Kieferknochen zu erhalten.</p>\n<p>Zahnersatz ist aber nicht nur eine Frage der Funktion. Wer sich mit seinen Zähnen wohlfühlt, lacht und spricht unbefangener. Das Wissen über Materialien, Ästhetik und Verträglichkeit hat sich in den letzten Jahren stark weiterentwickelt. Diese Erkenntnisse nutzen wir, um bei jeder Versorgung Ästhetik und Funktion zu verbinden.</p>\n<h2>Keramikveneers</h2>\n<p>Veneers sind hauchdünne Verblendschalen aus Keramik für die sichtbaren Flächen der Zähne. Sie sind in der Regel etwa einen Millimeter dünn und wirken sehr natürlich. Mit ihnen lassen sich kleine Zahnfehlstellungen, abgesplitterte Zahnkanten und verfärbte Zähne kaschieren.</p>\n<p>Dafür werden die Zähne nur minimal beschliffen. Während das Veneer im Labor entsteht, tragen Sie ein Provisorium. Fest eingesetzt gelten Veneers als ähnlich haltbar wie Kronen.</p>\n<h2>Kronen und Brücken aus Zirkonoxid</h2>\n<p>Zirkonoxid ist eine sehr haltbare und belastbare Keramik mit guten ästhetischen Eigenschaften. Aus ihr fräsen wir Gerüste oder komplette Brücken. Weil kein Kern aus Metall nötig ist, gilt das Material als sehr gut verträglich – auch für Menschen mit Allergien.</p>\n<p>Dunkle Kronenränder, wie man sie von Kronen mit Metallkern kennt, lassen sich so vermeiden. Deshalb eignet sich Zirkonoxid vor allem für die gut sichtbaren Frontzähne. Vollkeramik ist heute meist das Mittel der Wahl.</p>\n<h2>Alles aus einer Hand: unser Praxislabor</h2>\n<p>Zahnärzte und Zahntechniker arbeiten bei uns unter einem Dach. Die Zahnfarbe bestimmen wir direkt vor Ort und stimmen sie mit Ihnen ab. Reparaturen erledigen wir in der Regel noch am selben Tag. In unserer hauseigenen Zahntechnik fertigen wir unter anderem:</p>\n<ul>\n<li>Kronen, Brücken, Teilkronen und Inlays</li>\n<li>Veneers</li>\n<li>Voll-, Teil-, Teleskop- und Modellgussprothesen</li>\n<li>Übergangs- und Sofortprothesen (Interims- und Immediatprothesen)</li>\n<li><a href=\"/leistungen/gutowski-prothesen\">Gutowski-Prothesen</a></li>\n<li>implantatgetragenen Zahnersatz</li>\n</ul>\n<p>Kleinere Versorgungen fertigen wir mit <a href=\"/leistungen/cerec\">CEREC</a> oft in einer Sitzung. Fehlt ein Zahn ganz, kann ein <a href=\"/leistungen/zahnimplantat\">Zahnimplantat</a> eine Alternative zur Brücke sein. Mehr über Geräte und Abläufe erfahren Sie auf der Seite <a href=\"/labor\">Unser Labor</a>. Einen Überblick über Krone, Brücke, Implantat und Prothese gibt unser <a href=\"/ratgeber/zahnersatz\">Ratgeber Zahnersatz</a>.</p>\n<h2>Kosten und Festzuschuss</h2>\n<p>Gesetzlich Versicherte erhalten für Zahnersatz einen Festzuschuss ihrer Krankenkasse. Er richtet sich nach dem Befund. Vor Beginn der Behandlung erstellen wir einen Heil- und Kostenplan, den Sie bei Ihrer Krankenkasse einreichen. So wissen Sie vorher, mit welchen Kosten Sie rechnen können. Wie der Festzuschuss funktioniert und welche Rolle Ihr Bonusheft spielt, erklären wir im <a href=\"/ratgeber/festzuschuss\">Ratgeber Festzuschuss</a>.</p>\n<p>Sie haben Fragen zu Ihrem Zahnersatz? Sprechen Sie uns an – wir beraten Sie gern.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine Zahntechnikerin sitzt an ihrem Arbeitsplatz im Praxislabor und bearbeitet ein weißes Werkstück mit einem Handstück. Links neben ihr steht ein Stereomikroskop."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "zahnimplantat",
+        "cerec",
+        "gutowski-prothesen"
+      ],
+      "facts": [
+        {
+          "label": "Eigenes Labor",
+          "value": "Zahnersatz aus unserer hauseigenen Zahntechnik"
+        },
+        {
+          "label": "Material",
+          "value": "Vollkeramik und Zirkonoxid, ohne Metallkern"
+        },
+        {
+          "label": "Zahnfarbe",
+          "value": "Bestimmung direkt vor Ort, gemeinsam mit Ihnen"
+        },
+        {
+          "label": "Reparaturen",
+          "value": "In der Regel noch am selben Tag"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Was zahlt die Krankenkasse beim Zahnersatz?",
+          "a": "<p>Gesetzlich Versicherte erhalten von ihrer Krankenkasse einen Festzuschuss. Seine Höhe richtet sich nach dem Befund, nicht nach der gewählten Versorgung. Vor der Behandlung erstellen wir einen Heil- und Kostenplan, den Sie bei Ihrer Krankenkasse einreichen.</p>"
+        },
+        {
+          "q": "Was sind Veneers?",
+          "a": "<p>Veneers sind hauchdünne Schalen aus Keramik, in der Regel etwa einen Millimeter stark. Sie werden auf die sichtbare Vorderseite der Zähne geklebt. So lassen sich kleine Fehlstellungen, abgesplitterte Kanten oder Verfärbungen kaschieren.</p>"
+        },
+        {
+          "q": "Ist Zirkonoxid für Allergiker geeignet?",
+          "a": "<p>Zirkonoxid ist eine metallfreie Keramik und gilt als sehr gut verträglich. Für Menschen mit Allergien kann es deshalb eine gute Wahl sein. Ob es für Sie infrage kommt, besprechen wir gemeinsam.</p>"
+        },
+        {
+          "q": "Wie lange dauert die Anfertigung?",
+          "a": "<p>Weil unser Labor im Haus ist, setzen wir Absprachen und Änderungswünsche ohne Umwege um. Kleinere Versorgungen wie Inlays oder Teilkronen fertigen wir mit CEREC häufig in einer einzigen Sitzung. Wie viele Termine eine größere Arbeit braucht, besprechen wir vorab mit Ihnen.</p>"
+        }
+      ],
+      "legacyUrl": "/zahnersatz/",
+      "seo": {
+        "description": "Kronen, Brücken, Veneers und Prothesen aus unserem hauseigenen Labor – passend zu Ihren Zähnen und in enger Abstimmung mit Ihnen gefertigt."
+      }
+    },
+    {
+      "slug": "zahnimplantat",
+      "title": "Zahnimplantate",
+      "menuTitle": "Zahnimplantate",
+      "category": "ersatz",
+      "order": 2,
+      "summary": "Ein Implantat ersetzt die Zahnwurzel und trägt Krone, Brücke oder Prothese. Wir beraten Sie, ob und wie ein Implantat bei Ihnen infrage kommt.",
+      "intro": "Ein Zahnimplantat ist eine künstliche Zahnwurzel, die im Kieferknochen verankert wird. Darauf befestigen wir später den Zahnersatz. Implantate können eine einzelne Lücke schließen, einer Teilprothese Halt geben oder eine Vollprothese stabil befestigen.",
+      "bodyHtml": "<h2>Was ist ein Zahnimplantat?</h2>\n<p>Ein Implantat übernimmt die Aufgabe der natürlichen Zahnwurzel. Es wird in den Kieferknochen eingebracht und trägt anschließend eine Krone, eine Brücke oder eine Prothese. Implantate verursachen in der Regel kein Fremdkörpergefühl. Viele Menschen empfinden Zähne auf Implantaten ähnlich wie ihre eigenen.</p>\n<p>Implantate bestehen meist aus Titan oder keramischen Werkstoffen. Beide gelten als sehr gut verträglich. Sie werden in der Medizin seit Langem auch an anderer Stelle eingesetzt, etwa für künstliche Hüft- und Kniegelenke.</p>\n<h2>Bewährt seit Jahrzehnten</h2>\n<p>Implantate als Ersatz für die Zahnwurzel werden seit etwa 1960 verwendet. In Deutschland ist die Implantologie, also das Fachgebiet rund um Zahnimplantate, seit 1982 wissenschaftlich anerkannt. Weltweit sind heute viele Millionen Menschen mit Implantaten versorgt.</p>\n<h2>Wann ein Implantat helfen kann</h2>\n<h3>Ein einzelner Zahn fehlt</h3>\n<p>Früher wurde eine Lücke meist mit einer Brücke geschlossen. Dafür müssen die beiden Nachbarzähne beschliffen werden, auch wenn sie gesund sind. Das kann diese Zähne schwächen. Ein Implantat schließt die Lücke, ohne die Nachbarzähne anzutasten.</p>\n<h3>Mehrere Zähne fehlen</h3>\n<p>Für eine Teilprothese ist entscheidend, wo die verbliebenen Zähne stehen. Fehlen sie an wichtigen Stellen, hat die Prothese keinen stabilen Halt, und das Restgebiss wird ungünstig belastet. Zusätzliche Implantate – Fachleute sprechen von „Pfeilervermehrung“ – können hier eine stabile Basis schaffen. Die Kaukräfte verteilen sich dann gleichmäßiger, und oft ist ein Zahnersatz ohne Gaumenplatte möglich.</p>\n<h3>Keine eigenen Zähne mehr</h3>\n<p>Viele Menschen mit Vollprothese brauchen Haftcreme, damit die Prothese einigermaßen hält. Implantate können die Prothese wieder stabil befestigen. Das kann den Tragekomfort erhöhen, und häufig lässt sich auch hier die Gaumenplatte vermeiden. Wer keine Implantate möchte, kann sich über die <a href=\"/leistungen/gutowski-prothesen\">Gutowski-Prothese</a> informieren.</p>\n<h2>Den Kieferknochen erhalten</h2>\n<p>Fehlt ein Zahn, wird der Kieferknochen an dieser Stelle nicht mehr belastet und bildet sich mit der Zeit zurück. Bei starkem Knochenabbau kann sich auch die Kontur von Kiefer und Wangen verändern. Ein Implantat leitet die Kaukräfte ähnlich wie eine natürliche Zahnwurzel in den Knochen. So kann es dazu beitragen, Knochen und Gesichtskontur zu erhalten.</p>\n<h2>Fortbildung und eigenes Labor</h2>\n<p>Wir bilden uns regelmäßig fort und arbeiten eng mit den Zahntechnikerinnen und Zahntechnikern in unserem <a href=\"/labor\">Praxislabor</a> zusammen. So stimmen wir den Zahnersatz auf Ihrem Implantat genau auf Sie ab. Welche Versorgung grundsätzlich infrage kommt, zeigt unser <a href=\"/ratgeber/zahnersatz\">Ratgeber Zahnersatz</a>.</p>\n<h2>Kosten</h2>\n<p>Die Kosten hängen von Ihrem Befund und der gewählten Versorgung ab. Vor der Behandlung erstellen wir einen Heil- und Kostenplan. Das Implantat selbst übernehmen die gesetzlichen Krankenkassen in der Regel nicht. Für den Zahnersatz auf dem Implantat erhalten gesetzlich Versicherte meist einen Festzuschuss – mehr dazu im <a href=\"/ratgeber/festzuschuss\">Ratgeber Festzuschuss</a>.</p>\n<p>Sie möchten wissen, ob ein Implantat für Sie infrage kommt, oder wünschen eine zweite Meinung? Sprechen Sie uns an.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Zahnimplantat-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Zahnimplantat-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Zahnimplantat-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein Patient sitzt im Behandlungsstuhl und wendet sich lächelnd dem Zahnarzt zu. Daneben zeigt ein Monitor eine Röntgenaufnahme von Ober- und Unterkiefer."
+      },
+      "bookingReason": "zweitmeinung",
+      "related": [
+        "zahnersatz",
+        "gutowski-prothesen",
+        "digitales-roentgen"
+      ],
+      "facts": [
+        {
+          "label": "Material",
+          "value": "Meist Titan oder Keramik"
+        },
+        {
+          "label": "Im Einsatz",
+          "value": "Als Zahnwurzelersatz seit etwa 1960"
+        },
+        {
+          "label": "Wissenschaftlich anerkannt",
+          "value": "In Deutschland seit 1982"
+        },
+        {
+          "label": "Zahnersatz",
+          "value": "In enger Abstimmung mit unserem Praxislabor"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Vertrage ich ein Implantat?",
+          "a": "<p>Implantate bestehen meist aus Titan oder Keramik. Beide Materialien gelten als sehr gut verträglich. Sie werden in der Medizin seit Langem eingesetzt, zum Beispiel auch für künstliche Hüft- und Kniegelenke. Ob ein Implantat für Sie infrage kommt, klären wir in einem ausführlichen Beratungsgespräch.</p>"
+        },
+        {
+          "q": "Fühlt sich ein Implantat anders an als ein eigener Zahn?",
+          "a": "<p>Implantate verursachen in der Regel kein Fremdkörpergefühl. Viele Menschen empfinden Zähne auf Implantaten ähnlich wie ihre eigenen.</p>"
+        },
+        {
+          "q": "Warum ein Implantat statt einer Brücke?",
+          "a": "<p>Für eine Brücke werden die beiden Nachbarzähne beschliffen, auch wenn sie gesund sind. Ein Implantat schließt die Lücke, ohne die Nachbarzähne anzutasten. Welche Lösung für Sie sinnvoll ist, hängt von Ihrem Befund ab. Wir besprechen die Möglichkeiten gemeinsam.</p>"
+        },
+        {
+          "q": "Übernimmt die Krankenkasse die Kosten?",
+          "a": "<p>Das Implantat selbst übernehmen die gesetzlichen Krankenkassen in der Regel nicht. Für den Zahnersatz, der auf dem Implantat sitzt, erhalten gesetzlich Versicherte meist einen Festzuschuss. Vor der Behandlung erstellen wir einen Heil- und Kostenplan.</p>"
+        }
+      ],
+      "legacyUrl": "/zahnimplantat/",
+      "seo": {
+        "description": "Ein Implantat ersetzt die Zahnwurzel und trägt Krone, Brücke oder Prothese. Wir beraten Sie, ob und wie ein Implantat bei Ihnen infrage kommt."
+      }
+    },
+    {
+      "slug": "cerec",
+      "title": "CEREC – Keramik in einer Sitzung",
+      "menuTitle": "CEREC",
+      "category": "ersatz",
+      "order": 3,
+      "summary": "Mit CEREC fertigen wir Inlays, Teilkronen und Kronen aus Keramik oft in einer einzigen Sitzung – ohne Abdruckmasse und ohne Provisorium.",
+      "intro": "CEREC ist ein digitales Verfahren, mit dem wir Keramikversorgungen direkt in der Praxis planen und fertigen. Statt eines Abdrucks nehmen wir Ihren Zahn mit einer kleinen Kamera auf. Für kleinere Versorgungen brauchen Sie so meist nur einen Termin und eine Betäubung.",
+      "bodyHtml": "<h2>So läuft die Behandlung ab</h2>\n<p>Dank digitaler Technik brauchen Sie bei CEREC keinen klassischen Abdruck und kein Provisorium. Auch ein zweiter Termin mit einer zweiten Betäubung entfällt. Die Behandlung verläuft in wenigen Schritten:</p>\n<ol>\n<li>Wir bereiten den Zahn vor und nehmen ihn mit einer Kamera auf, die kaum größer ist als eine Zahnbürste.</li>\n<li>Am Bildschirm direkt neben dem Behandlungsstuhl entsteht ein dreidimensionales Modell. Darauf konstruieren wir Ihre Versorgung.</li>\n<li>Per Knopfdruck startet die Fräsmaschine in unserem Praxislabor. Sie fräst Ihre Versorgung passgenau aus einem Keramikblock, dem sogenannten Rohling.</li>\n<li>Wir arbeiten die Keramik nach, polieren sie und kleben sie fest ein.</li>\n</ol>\n<p>Der ganze Vorgang dauert selten länger als 90 Minuten. In der Regel verlassen Sie die Praxis danach mit einer fertigen Versorgung aus Keramik.</p>\n<h2>Ihre Vorteile</h2>\n<ul>\n<li>kein Abdruck mit Abformmasse</li>\n<li>kein Provisorium</li>\n<li>kein zweiter Termin und keine zweite Betäubung</li>\n<li>zahnfarbene Keramik, die sich unauffällig in Ihr Gebiss einfügt</li>\n</ul>\n<h2>Für welche Versorgungen?</h2>\n<p>CEREC eignet sich für kleinere Versorgungen: Inlays (Einlagefüllungen aus Keramik), Teilkronen, Einzelkronen, Veneers und kleinere Vollkeramikkronen. Eine Abformung mit einem großen Löffel ist dafür in der Regel nicht mehr nötig.</p>\n<p>Das Verfahren wird laufend weiterentwickelt. Dadurch sind Nacharbeiten zunehmend seltener nötig. Für umfangreicheren <a href=\"/leistungen/zahnersatz\">Zahnersatz</a> wie Brücken oder Prothesen arbeiten wir mit unserer <a href=\"/labor\">hauseigenen Zahntechnik</a> in mehreren Schritten.</p>\n<h2>Kosten</h2>\n<p>Was eine CEREC-Versorgung kostet, hängt von Ihrem Befund und der Art der Versorgung ab. Wir besprechen die Kosten vor der Behandlung mit Ihnen, und Sie erhalten vorab einen schriftlichen Kostenplan.</p>\n<p>Gern beraten wir Sie, ob eine Behandlung mit CEREC für Ihren Zahn infrage kommt.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Cerec-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Cerec-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Cerec-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine Patientin lächelt im Behandlungsstuhl, hinter ihr steht der Zahnarzt. Links zeigt ein Monitor die CEREC-Software mit einem farbigen 3D-Modell mehrerer Backenzähne."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "zahnersatz",
+        "fuellungen",
+        "zahnimplantat"
+      ],
+      "facts": [
+        {
+          "label": "Geeignet für",
+          "value": "Inlays, Teilkronen, Einzelkronen und Veneers"
+        },
+        {
+          "label": "Abdruck",
+          "value": "Digitale Aufnahme mit einer kleinen Kamera"
+        },
+        {
+          "label": "Dauer",
+          "value": "Selten länger als 90 Minuten"
+        },
+        {
+          "label": "Herstellung",
+          "value": "Gefräst aus einem Keramikblock in unserem Praxislabor"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Brauche ich einen Abdruck?",
+          "a": "<p>Nein. Wir nehmen den vorbereiteten Zahn mit einer Kamera auf, die kaum größer ist als eine Zahnbürste. Einen Abdrucklöffel mit Abformmasse brauchen Sie bei kleineren Versorgungen nicht.</p>"
+        },
+        {
+          "q": "Wie lange dauert eine CEREC-Behandlung?",
+          "a": "<p>Von der Aufnahme des Zahns bis zum Einkleben dauert es selten länger als 90 Minuten. In der Regel verlassen Sie die Praxis mit Ihrer fertigen Keramikversorgung.</p>"
+        },
+        {
+          "q": "Bekomme ich ein Provisorium?",
+          "a": "<p>In der Regel nicht. Weil Ihre Versorgung noch während desselben Termins entsteht, entfallen Provisorium und zweiter Termin – und damit auch eine zweite Betäubung.</p>"
+        },
+        {
+          "q": "Für welche Versorgungen eignet sich CEREC?",
+          "a": "<p>CEREC eignet sich für kleinere Versorgungen wie Inlays, Teilkronen, Einzelkronen und Veneers. Für umfangreicheren Zahnersatz besprechen wir mit Ihnen, welches Vorgehen sinnvoll ist.</p>"
+        }
+      ],
+      "legacyUrl": "/cerec/",
+      "seo": {
+        "description": "Mit CEREC fertigen wir Inlays, Teilkronen und Kronen aus Keramik oft in einer einzigen Sitzung – ohne Abdruckmasse und ohne Provisorium."
+      }
+    },
+    {
+      "slug": "gutowski-prothesen",
+      "title": "Gutowski-Prothesen",
+      "menuTitle": "Gutowski-Prothesen",
+      "category": "ersatz",
+      "order": 4,
+      "summary": "Vollprothesen nach Prof. Gutowski: genau vermessen und in vielen Einzelschritten angepasst – für einen möglichst sicheren Halt, auch ohne Implantate.",
+      "intro": "Bei einem zahnlosen Kiefer ist eine Vollprothese oft das Mittel der Wahl, um wieder kauen zu können. Mit der Zeit verliert sie jedoch häufig ihren Halt. Die Gutowski-Prothese ist eine besonders sorgfältig angepasste Vollprothese, die ohne Implantate auskommt.",
+      "bodyHtml": "<h2>Warum Prothesen ihren Halt verlieren</h2>\n<p>Eine Vollprothese, auch Totalprothese genannt, hält durch Unterdruck am Kieferkamm. Das ist der Teil des Kiefers, auf dem früher die Zähne standen. Ohne Zähne wird der Kieferknochen jedoch nicht mehr belastet. Wie bei einem Muskel, der nicht beansprucht wird, baut der Körper ihn Stück für Stück ab.</p>\n<p>Die Folge: Der Kieferkamm bildet sich zurück. Im Unterkiefer geht das oft besonders schnell, weil der Knochen dort deutlich schmaler ist als im Oberkiefer. Die Prothese hat keinen sicheren Halt mehr. Beim Essen und Sprechen fühlen sich viele Betroffene unsicher, und durch den schlechten Sitz entstehen oft schmerzhafte Druckstellen.</p>\n<h2>Die Prothese nach Prof. Gutowski</h2>\n<p>Um dieser Entwicklung ohne Implantate entgegenzuwirken, bieten wir Prothesen nach Prof. Alexander Gutowski an. Dabei steckt deutlich mehr Aufwand in jedem einzelnen Behandlungsschritt als bei einer einfachen Prothese.</p>\n<h3>So gehen wir vor</h3>\n<ol>\n<li>Zu Beginn vermessen wir Ihren Biss sehr genau.</li>\n<li>Wir bestimmen Ihre Bisslage, die Kau- und Belastungsverhältnisse und die Hebelwirkungen in Ihrem Mund – ganz individuell.</li>\n<li>In mehreren Einzelschritten passen wir die Prothese an Ihre Situation an. Dafür nutzen wir eine ausführliche Funktionsanalyse, verfeinerte Abformungen und ein spezielles Simulationsgerät.</li>\n</ol>\n<p>Die Prothese entsteht in unserem hauseigenen <a href=\"/labor\">Praxislabor</a>. So können Zahnarzt und Zahntechnik jeden Schritt direkt miteinander abstimmen.</p>\n<h2>Kosten</h2>\n<p>Gutowski-Prothesen sind keine Kassenleistung. Deshalb bleibt oft ein höherer Eigenanteil als bei einer einfachen Prothese. Vor Beginn erstellen wir einen Heil- und Kostenplan, damit Sie die Kosten vorher kennen. Wie Zuschüsse der Krankenkasse für Zahnersatz grundsätzlich funktionieren, erklärt unser <a href=\"/ratgeber/festzuschuss\">Ratgeber Festzuschuss</a>.</p>\n<h2>Alternativen</h2>\n<p>Wer sich für eine fest verankerte Lösung interessiert, kann sich über <a href=\"/leistungen/zahnimplantat\">Zahnimplantate</a> informieren. Sie können einer Vollprothese ebenfalls wieder stabilen Halt geben. Einen Überblick über die verschiedenen Formen von <a href=\"/leistungen/zahnersatz\">Zahnersatz</a> finden Sie in unserem <a href=\"/ratgeber/zahnersatz\">Ratgeber Zahnersatz</a>.</p>\n<p>Sie möchten wissen, ob eine Gutowski-Prothese für Sie infrage kommt? Vereinbaren Sie einen unverbindlichen Beratungstermin.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein älterer Herr mit Brille sitzt lächelnd im Behandlungsstuhl. Hinter ihm steht eine Mitarbeiterin in rotem Kasack und legt ihm die Hand auf die Schulter."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "zahnersatz",
+        "zahnimplantat"
+      ],
+      "facts": [
+        {
+          "label": "Für wen",
+          "value": "Menschen mit zahnlosem Kiefer"
+        },
+        {
+          "label": "Ohne Implantate",
+          "value": "Genaue Anpassung an Kiefer und Biss"
+        },
+        {
+          "label": "Herstellung",
+          "value": "In unserem hauseigenen Praxislabor"
+        },
+        {
+          "label": "Kassenleistung",
+          "value": "Nein, der Eigenanteil ist oft höher"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Warum sitzt meine Prothese mit der Zeit nicht mehr richtig?",
+          "a": "<p>Ohne eigene Zähne wird der Kieferknochen nicht mehr belastet und bildet sich nach und nach zurück. Im Unterkiefer geht das oft schneller, weil der Knochen dort schmaler ist. Die Prothese verliert dadurch ihren Halt, und es können Druckstellen entstehen.</p>"
+        },
+        {
+          "q": "Was unterscheidet die Gutowski-Prothese von einer herkömmlichen Vollprothese?",
+          "a": "<p>Wir vermessen Ihren Biss sehr genau und passen die Prothese in vielen Einzelschritten an. Dazu gehören eine ausführliche Funktionsanalyse, verfeinerte Abformungen und ein spezielles Simulationsgerät. Das ist deutlich aufwendiger als bei einer einfachen Prothese.</p>"
+        },
+        {
+          "q": "Brauche ich dafür Implantate?",
+          "a": "<p>Nein. Die Gutowski-Prothese ist gerade dafür gedacht, dem Halteverlust ohne Implantate entgegenzuwirken. Ob für Sie auch Implantate infrage kommen, können wir gern gemeinsam besprechen.</p>"
+        },
+        {
+          "q": "Übernimmt die Krankenkasse die Kosten?",
+          "a": "<p>Die Gutowski-Prothese ist keine Kassenleistung. Deshalb bleibt oft ein höherer Eigenanteil als bei einer einfachen Prothese. Vor der Behandlung erstellen wir einen Heil- und Kostenplan, damit Sie die Kosten vorher kennen.</p>"
+        }
+      ],
+      "legacyUrl": "/gutowski-prothesen/",
+      "seo": {
+        "description": "Vollprothesen nach Prof. Gutowski: genau vermessen und in vielen Einzelschritten angepasst – für einen möglichst sicheren Halt, auch ohne Implantate."
+      }
+    },
+    {
+      "slug": "bleaching",
+      "title": "Bleaching",
+      "menuTitle": "Bleaching",
+      "category": "ersatz",
+      "order": 5,
+      "summary": "Sanfte Zahnaufhellung in einer Sitzung: gründliche Reinigung vorab, Schutz für Ihr Zahnfleisch und eine ausführliche Beratung zu dem, was möglich ist.",
+      "intro": "Beim Bleaching hellen wir Ihre natürlichen Zähne mit einer sanften Methode in einer Sitzung auf. Eine Zahnaufhellung ist eine ästhetische Behandlung. Vorher beraten wir Sie ausführlich, auch mit Blick auf vorhandene Füllungen, Kronen oder Veneers.",
+      "bodyHtml": "<h2>Ablauf der Behandlung</h2>\n<p>Zuerst reinigen wir Ihre Zähne gründlich. Dabei entfernen wir harte und weiche Beläge sowie Verfärbungen. Solche Verfärbungen entstehen meist durch Tee, Kaffee, Rotwein, Tabak oder Fruchtsaftgetränke.</p>\n<p>Anschließend tragen wir das aufhellende Material auf. Es enthält etwa 1 Prozent Wasserstoffperoxid. Ihr Zahnfleisch ist während der Behandlung durch ein spezielles Gel geschützt. Je nach Umfang dauert die Behandlung etwa eineinhalb bis zwei Stunden.</p>\n<h2>Bleaching und vorhandener Zahnersatz</h2>\n<p>Beim Bleichen hellt sich nur der natürliche Zahn auf. <a href=\"/leistungen/fuellungen\">Füllungen</a>, Inlays, Teilkronen, Kronen und Veneers behalten ihre Farbe, denn das Bleichmaterial verändert sie nicht. Deshalb beraten wir Sie vor einer Zahnaufhellung ausführlich. So können wir gemeinsam einschätzen, was in Ihrer Situation sinnvoll ist.</p>\n<h2>Aufhellung von innen: intrakanaläres Bleichen</h2>\n<p>Zähne, die eine <a href=\"/leistungen/wurzelbehandlung\">Wurzelbehandlung</a> hatten, verändern im Laufe der Zeit häufig ihre Farbe. Hier ist eine Aufhellung aus dem Inneren des Zahns möglich, das sogenannte intrakanaläre Bleichen. Dazu schaffen wir einen Zugang zum Wurzelkanal und füllen ihn mit Bleichmaterial. So wird der Zahn schonend von innen aufgehellt und kann sich seiner natürlichen Farbe wieder annähern.</p>\n<h2>Mögliche Nebenwirkungen</h2>\n<p>Während oder kurz nach dem Bleichen können Ihre Zähne empfindlicher sein. Das merken Sie zum Beispiel bei heißen oder kalten Getränken oder bei besonders süßen oder sauren Speisen. Diese Empfindlichkeit vergeht normalerweise innerhalb von 48 Stunden von selbst. Weiche Bürstenköpfe und Zahncremes für empfindliche Zahnhälse können dem vorbeugen.</p>\n<h2>Nach dem Bleichen</h2>\n<p>Drei bis vier Tage lang ist Ihr Zahnschmelz leicht aufgeraut. In dieser Zeit nimmt er Farbstoffe aus Lebensmitteln besonders stark auf. Verzichten Sie deshalb möglichst auf Kaffee, Tee, Rotwein und andere dunkle Speisen und Getränke. Und rauchen Sie in dieser Zeit so wenig wie möglich.</p>\n<h2>Kosten</h2>\n<p>Eine Zahnaufhellung ist eine ästhetische Behandlung. Die gesetzlichen Krankenkassen übernehmen die Kosten in der Regel nicht. Auch bei Verfärbungen nach einem Unfall oder einer Wurzelbehandlung ist eine Kostenübernahme nicht sichergestellt. Die Kosten besprechen wir vor der Behandlung mit Ihnen.</p>\n<p>Sie interessieren sich für eine Zahnaufhellung? Vereinbaren Sie einen unverbindlichen Beratungstermin.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-bleaching-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-bleaching-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-bleaching-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein junger Mann mit Bart lehnt entspannt im Behandlungsstuhl und lächelt in die Kamera. Im Hintergrund steht unscharf eine Mitarbeiterin in rotem Oberteil."
+      },
+      "bookingReason": "kontrolle",
+      "related": [
+        "prophylaxe",
+        "zahnersatz",
+        "wurzelbehandlung"
+      ],
+      "facts": [
+        {
+          "label": "Sitzungen",
+          "value": "Eine Sitzung"
+        },
+        {
+          "label": "Dauer",
+          "value": "Etwa eineinhalb bis zwei Stunden, je nach Umfang"
+        },
+        {
+          "label": "Wirkstoff",
+          "value": "Aufhellungsmaterial mit etwa 1 Prozent Wasserstoffperoxid"
+        },
+        {
+          "label": "Danach",
+          "value": "Drei bis vier Tage möglichst keine stark färbenden Speisen und Getränke"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Werden auch Füllungen und Kronen heller?",
+          "a": "<p>Nein. Aufhellen lässt sich nur der natürliche Zahn. Füllungen, Inlays, Teilkronen, Kronen und Veneers behalten ihre Farbe. Deshalb beraten wir Sie vor der Behandlung ausführlich.</p>"
+        },
+        {
+          "q": "Werden meine Zähne nach dem Bleaching empfindlich?",
+          "a": "<p>Während oder kurz nach der Behandlung können die Zähne empfindlicher reagieren, etwa auf Heißes, Kaltes, Süßes oder Saures. Das vergeht normalerweise innerhalb von 48 Stunden von selbst. Weiche Bürstenköpfe und Zahncremes für empfindliche Zahnhälse können vorbeugen.</p>"
+        },
+        {
+          "q": "Was muss ich nach dem Bleichen beachten?",
+          "a": "<p>Drei bis vier Tage lang ist der Zahnschmelz leicht aufgeraut und nimmt Farbstoffe besonders stark auf. Meiden Sie in dieser Zeit möglichst Kaffee, Tee, Rotwein und andere dunkle Speisen und Getränke. Rauchen Sie so wenig wie möglich.</p>"
+        },
+        {
+          "q": "Zahlt die Krankenkasse das Bleaching?",
+          "a": "<p>In der Regel nicht, denn eine Zahnaufhellung ist eine ästhetische Behandlung. Auch bei Verfärbungen nach einem Unfall oder einer Wurzelbehandlung ist eine Kostenübernahme nicht sichergestellt. Die Kosten besprechen wir vorher mit Ihnen.</p>"
+        }
+      ],
+      "legacyUrl": "/bleaching/",
+      "seo": {
+        "description": "Sanfte Zahnaufhellung in einer Sitzung: gründliche Reinigung vorab, Schutz für Ihr Zahnfleisch und eine ausführliche Beratung zu dem, was möglich ist."
+      }
+    },
+    {
+      "slug": "prophylaxe",
+      "title": "Prophylaxe und professionelle Zahnreinigung",
+      "menuTitle": "Prophylaxe",
+      "category": "vorsorge",
+      "order": 1,
+      "summary": "Professionelle Zahnreinigung in Wanderup: Wir entfernen Beläge und Verfärbungen, polieren und fluoridieren – als Vorsorge gegen Karies und Parodontitis.",
+      "intro": "Bei der professionellen Zahnreinigung (PZR) reinigen wir gründlich und schonend die Stellen, die Sie mit Zahnbürste und Zahnseide schwer erreichen. Regelmäßig durchgeführt, kann sie helfen, Karies und Zahnfleischentzündungen vorzubeugen. Danach fühlen sich Ihre Zähne angenehm sauber und glatt an.",
+      "bodyHtml": "<h2>Ablauf der professionellen Zahnreinigung</h2>\n<p>Die professionelle Zahnreinigung übernehmen unsere geschulten Mitarbeiterinnen und Mitarbeiter. Dabei erreichen wir auch tiefer gelegene Beläge, an die Sie bei der häuslichen Pflege kaum herankommen. Die Behandlung läuft in drei Schritten ab:</p>\n<ol>\n<li><strong>Reinigung:</strong> Wir entfernen die Beläge behutsam per Hand oder mit einem Pulverstrahlgerät. Dabei reinigen wir alle Zahnzwischenräume und beseitigen Verfärbungen.</li>\n<li><strong>Politur:</strong> Anschließend polieren wir alle Zahnoberflächen. Auch Füllungen, Inlays (passgenaue Einlagefüllungen), Kronen und Brücken werden geglättet.</li>\n<li><strong>Fluoridierung:</strong> Zum Schluss tragen wir Fluorid auf. Es macht den Zahnschmelz widerstandsfähiger gegen Karies.</li>\n</ol>\n<p>Zu unserem Prophylaxe-Programm gehört auch eine ausführliche Anleitung zur Zahnpflege zu Hause. Außerdem sprechen wir mit Ihnen über Ernährung und Lebensgewohnheiten, die Ihre Zähne beeinflussen.</p>\n<p>Tragen Sie herausnehmbaren Zahnersatz? Auf Wunsch reinigen wir ihn in unserem <a href=\"/labor\">Eigenlabor</a> gründlich im Ultraschallbad.</p>\n<h2>Vorsorge gegen Parodontitis</h2>\n<p>In regelmäßigen Abständen messen wir nach der Reinigung die Tiefe Ihrer Zahnfleischtaschen. Gemeint ist der Bereich, in dem das Zahnfleisch den Zahn umschließt. Die Messwerte zeigen, wie gesund Ihr Zahnfleisch ist. Sie können auch erste Hinweise auf ein erhöhtes Risiko für eine <a href=\"/leistungen/parodontitis\">Parodontitis</a> geben.</p>\n<p>Wir dokumentieren Ihre Werte über Jahre hinweg. So erkennen wir Veränderungen früh und können rechtzeitig reagieren.</p>\n<h2>Regelmäßigkeit macht den Unterschied</h2>\n<p>Die professionelle Zahnreinigung kann vor allem dann helfen, Ihre Mundgesundheit zu erhalten, wenn sie regelmäßig stattfindet. Im Durchschnitt sind zwei Sitzungen im Jahr sinnvoll.</p>\n<p>Gern nehmen wir Sie in unser Recall-System auf. Wir erinnern Sie dann rechtzeitig an Ihren nächsten Prophylaxe-Termin. Für Kinder und Jugendliche gibt es eigene Vorsorgeangebote – mehr dazu unter <a href=\"/leistungen/kinderzahnheilkunde\">Kinderzahnheilkunde</a>.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Prohylaxe-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Prohylaxe-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Prohylaxe-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Eine junge Patientin lächelt im Behandlungsstuhl zu einer Mitarbeiterin im roten Kasack auf. Die Mitarbeiterin trägt Mundschutz und Handschuhe und hält Mundspiegel und Sonde in den Händen."
+      },
+      "bookingReason": "pzr",
+      "related": [
+        "parodontitis",
+        "kinderzahnheilkunde",
+        "fuellungen"
+      ],
+      "facts": [
+        {
+          "label": "Empfohlene Häufigkeit",
+          "value": "Im Durchschnitt zwei Sitzungen im Jahr"
+        },
+        {
+          "label": "Ablauf",
+          "value": "Reinigung, Politur und Fluoridierung"
+        },
+        {
+          "label": "Erinnerung",
+          "value": "Auf Wunsch über unser Recall-System"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie oft sollte ich zur professionellen Zahnreinigung kommen?",
+          "a": "<p>Im Durchschnitt sind zwei Sitzungen im Jahr sinnvoll. Wer bereits an Parodontitis erkrankt war, kommt meist häufiger, etwa alle drei bis sechs Monate. Wir besprechen mit Ihnen, welcher Abstand für Sie passt.</p>"
+        },
+        {
+          "q": "Werden meine Zähne durch die Reinigung heller?",
+          "a": "<p>Die Reinigung entfernt Verfärbungen, etwa durch Tee, Kaffee oder Zigaretten. Dadurch wirken Ihre Zähne oft etwas heller. Die natürliche Zahnfarbe selbst verändert sich dabei nicht – dazu beraten wir Sie gern zum Bleaching.</p>"
+        },
+        {
+          "q": "Können Sie auch meine herausnehmbare Prothese reinigen?",
+          "a": "<p>Ja, auf Wunsch reinigen wir herausnehmbaren Zahnersatz in unserem Eigenlabor. Dort wird er gründlich im Ultraschallbad gesäubert.</p>"
+        },
+        {
+          "q": "Übernimmt die Krankenkasse die Kosten?",
+          "a": "<p>Die gesetzlichen Krankenkassen übernehmen die professionelle Zahnreinigung in der Regel nicht. Manche Kassen beteiligen sich mit einem Zuschuss – fragen Sie am besten direkt bei Ihrer Krankenkasse nach. Über die Kosten in unserer Praxis informieren wir Sie vorab.</p>"
+        }
+      ],
+      "legacyUrl": "/prophylaxe/",
+      "seo": {
+        "description": "Professionelle Zahnreinigung in Wanderup: Wir entfernen Beläge und Verfärbungen, polieren und fluoridieren – als Vorsorge gegen Karies und Parodontitis."
+      }
+    },
+    {
+      "slug": "kinderzahnheilkunde",
+      "title": "Kinderzahnheilkunde",
+      "menuTitle": "Kinderzahnheilkunde",
+      "category": "vorsorge",
+      "order": 2,
+      "summary": "Zahnmedizin für Kinder in Wanderup: Früherkennung, Individualprophylaxe und schonende Behandlung, damit Zahnpflege früh zur Gewohnheit wird.",
+      "intro": "Bei Kindern legen wir besonderen Wert auf Vorsorge und auf den Erhalt der Zähne. Wir gewöhnen Ihr Kind an die richtige Putztechnik und helfen, Schäden früh zu vermeiden. Was Kinder in jungen Jahren über Zahnpflege lernen, wirkt oft lange nach.",
+      "bodyHtml": "<h2>Früherkennung beim Milchgebiss</h2>\n<p>Bis zum vollendeten 6. Lebensjahr sehen die gesetzlichen Krankenkassen regelmäßige zahnärztliche Früherkennungsuntersuchungen vor. Wir empfehlen, diese einmal im Jahr wahrzunehmen – am besten von Anfang an.</p>\n<p>Dabei untersuchen wir Zähne und Zahnfleisch auf Schäden und auf bakteriellen Befall. Sie als Eltern erhalten Hinweise zur Ernährung und zur Zahnpflege zu Hause. So lässt sich Schäden am Milchgebiss früh vorbeugen. Spätere, größere Eingriffe können dadurch oft vermieden werden.</p>\n<h2>Individualprophylaxe ab sechs Jahren</h2>\n<p>Zweimal im Jahr sollte bei Ihrem Kind eine Individualprophylaxe stattfinden. Vom 6. bis zum 18. Geburtstag übernehmen die gesetzlichen Krankenkassen diese Sitzungen in der Regel.</p>\n<p>Wir entfernen dabei sanft harte und weiche Beläge und polieren die Zahnoberflächen. Gemeinsam mit Ihrem Kind üben wir das richtige Zähneputzen. Meist führen wir dabei auch eine zahnärztliche Untersuchung durch. So unterstützen wir Sie bei der Pflege der Zähne Ihres Kindes.</p>\n<h2>Kariesrisiko bestimmen</h2>\n<p>Karies ist eine bakterielle Erkrankung. Sie entsteht, wenn Zucker und bestimmte Bakterien wie Streptococcus mutans auf dem Zahn zusammentreffen. Die Bakterien wandeln Zucker in Säuren um, die dem Zahnschmelz Mineralien entziehen.</p>\n<p>Wie hoch das Kariesrisiko Ihres Kindes ist, lässt sich heute recht gut einschätzen. Dazu dienen eine zahnärztliche Untersuchung, eine Befragung zu den Ernährungsgewohnheiten (Kostanamnese) und ein Speicheltest. Für die Kinderzahnheilkunde gibt es klare Behandlungsrichtlinien. Damit lässt sich Karies in vielen Fällen vermeiden.</p>\n<h2>Wenn doch einmal Karies entsteht</h2>\n<p>Frühe Karies ist mit bloßem Auge oft nicht zu erkennen. Deshalb sind regelmäßige Kontrollen so wichtig.</p>\n<ul>\n<li><strong>Kleine Schäden</strong> behandeln wir mit einem hochkonzentrierten Fluoridlack.</li>\n<li><strong>Größere Defekte</strong> versorgen wir mit einer <a href=\"/leistungen/fuellungen\">Füllung</a>.</li>\n<li><strong>Ist der Zahnnerv betroffen,</strong> ist auch bei Kindern eine Wurzelbehandlung möglich. Wir gehen dabei besonders schonend vor.</li>\n</ul>\n<p>Wir versuchen stets, Milchzähne zu erhalten. Sie sind wichtige Platzhalter für die bleibenden Zähne. Wenn Sie Fragen zur Zahngesundheit Ihres Kindes haben, sprechen Sie uns gern an.</p>",
+      "image": {
+        "src": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-1600.webp",
+        "srcSet": "/media/2022_04_Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-800.webp 800w, /media/2022_04_Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-1600.webp 1600w",
+        "width": 1800,
+        "height": 650,
+        "alt": "Ein Junge sitzt lachend im Behandlungsstuhl und zeigt den Daumen nach oben. Neben ihm steht eine Mitarbeiterin im roten Kasack mit einem Mundspiegel in der Hand."
+      },
+      "bookingReason": "kinder",
+      "related": [
+        "prophylaxe",
+        "fuellungen"
+      ],
+      "facts": [
+        {
+          "label": "Früherkennung",
+          "value": "Einmal im Jahr bis zum 6. Geburtstag"
+        },
+        {
+          "label": "Individualprophylaxe",
+          "value": "Zweimal im Jahr, vom 6. bis zum 18. Geburtstag"
+        },
+        {
+          "label": "Kariesrisiko",
+          "value": "Untersuchung, Ernährungsbefragung und Speicheltest"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Ab wann sollte mein Kind zum Zahnarzt?",
+          "a": "<p>Am besten von Anfang an. Die gesetzlichen Krankenkassen sehen bis zum 6. Geburtstag regelmäßige zahnärztliche Früherkennungsuntersuchungen vor. So lernt Ihr Kind die Praxis in Ruhe kennen, bevor es etwas zu behandeln gibt.</p>"
+        },
+        {
+          "q": "Müssen kariöse Milchzähne behandelt werden, obwohl sie ausfallen?",
+          "a": "<p>Ja. Milchzähne halten den Platz für die bleibenden Zähne frei. Unbehandelte Karies kann auch im Milchgebiss Schmerzen und Entzündungen verursachen. Außerdem haben Kinder mit Karies im Milchgebiss häufiger auch Karies an den bleibenden Zähnen.</p>"
+        },
+        {
+          "q": "Was passiert bei der Individualprophylaxe?",
+          "a": "<p>Wir entfernen sanft Beläge, polieren die Zähne und üben mit Ihrem Kind die richtige Putztechnik. Außerdem schätzen wir sein persönliches Kariesrisiko ein. Vom 6. bis zum 18. Geburtstag übernehmen die gesetzlichen Krankenkassen in der Regel zwei Sitzungen im Jahr.</p>"
+        },
+        {
+          "q": "Wie kann ich die Zähne meines Kindes zu Hause schützen?",
+          "a": "<p>Regelmäßiges, gründliches Zähneputzen und wenig Zucker sind wichtige Bausteine. Direkt nach sauren oder zuckerhaltigen Speisen zu putzen, kann den Zahnschmelz zusätzlich belasten. Bei den Terminen geben wir Ihnen gern Tipps, die zu Ihrem Kind passen.</p>"
+        }
+      ],
+      "legacyUrl": "/kinderzahnheilkunde/",
+      "seo": {
+        "description": "Zahnmedizin für Kinder in Wanderup: Früherkennung, Individualprophylaxe und schonende Behandlung, damit Zahnpflege früh zur Gewohnheit wird."
+      }
+    }
+  ],
+  "posts": [
+    {
+      "slug": "termine-online-buchen",
+      "title": "Termine online buchen",
+      "date": "2024-07-09",
+      "excerpt": "Ihren Termin können Sie bei uns auch online buchen – zu jeder Zeit, mit Überblick über alle freien Termine und auf Wunsch bei Ihrem bevorzugten Behandler.",
+      "cover": {
+        "src": "/media/2024_07_Termine-online-buchen-1600.webp",
+        "srcSet": "/media/2024_07_Termine-online-buchen-800.webp 800w, /media/2024_07_Termine-online-buchen-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Eine Hand hält ein Smartphone mit der geöffneten Seite „Termine online“ der Praxis-Website und dem Button „Termin online buchen“."
+      },
+      "bodyHtml": "<p>Liebe Patienten,</p>\n<p>wir freuen uns, Ihnen unser neues Terminbuchungssystem vorzustellen. Termine online buchen zu können, bedeutet für Sie vor allem eines: eine freie Zeiteinteilung ganz nach Ihren Wünschen – zu jeder Zeit. Lästige, manchmal unvermeidbare Warteschleifen am Telefon entfallen. Denn mit unserem neuen System erhalten Sie einen Überblick über alle freien Termine in unserer Praxis. So können Sie in aller Ruhe die freien Behandlungszeiten mit Ihren persönlichen Verpflichtungen abgleichen.</p>\n<p>Darüber hinaus können Sie im Buchungssystem zwischen den verfügbaren Zahnärzten und Prophylaxeassistentinnen wählen. Wenn Sie zum Beispiel für die <a href=\"/leistungen/prophylaxe\">professionelle Zahnreinigung</a> einen bestimmten Behandler bevorzugen, können Sie ihn einfach auswählen. Ist der Behandler zu Ihrem Wunschtermin nicht verfügbar, können Sie auf einen anderen Termin ausweichen, eine andere Mitarbeiterin wählen oder das Feld einfach offenlassen.</p>\n<h2>Online-Terminbuchung ganz einfach</h2>\n<p>Auf unserer Website haben wir eine eigene <a href=\"/termin\">Seite für die Terminbuchung</a> eingerichtet. Dorthin gelangen Sie über das Menü oder über die Buttons, die Sie auf jeder Seite finden. Wenn Sie dort auf „Termin online buchen“ klicken, öffnet sich ein neues Fenster mit verschiedenen Behandlungen.</p>\n<p>Nach einem Klick auf die gewünschte Behandlung sehen Sie die freien Termine. Nun können Sie auf Wunsch auch einen Behandler auswählen. Anschließend geben Sie nur noch Ihre persönlichen Daten ein. So erhalten wir Ihren Wunschtermin und senden Ihnen eine Bestätigung. Zudem erhalten Sie kurz vor Ihrem Termin eine Erinnerung.</p>\n<h2>Datenschutz</h2>\n<p>Um Ihre übermittelten Daten brauchen Sie sich keine Sorgen zu machen. Denn wir halten uns wie gewohnt ohne Wenn und Aber an den <a href=\"https://www.bfdi.bund.de/DE/Buerger/Inhalte/Allgemein/Datenschutz/GrundlagenDatenschutzrecht.html\" rel=\"noopener\" target=\"_blank\">Datenschutz</a>. Auch unser neues System unterliegt strengen Datenschutzanforderungen, die wir in allen Belangen erfüllen.</p>\n<p>Wir hoffen, dass Ihnen die Online-Terminbuchung Zeit spart und mehr Flexibilität bringt. Selbstverständlich sind wir in Notfällen oder auf Wunsch weiterhin auch telefonisch für Sie da. Wenn Sie Fragen zu unserem Buchungsservice haben, nehmen Sie gern <a href=\"/kontakt\">Kontakt</a> mit uns auf.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "praxis",
+      "outdated": false,
+      "legacyUrl": "/termine-online-buchen/"
+    },
+    {
+      "slug": "neuer-sterilisationsraum",
+      "title": "Neuer Sterilisationsraum",
+      "date": "2024-05-22",
+      "excerpt": "Wir haben unseren Sterilisationsraum komplett neu geplant und eingerichtet. Warum die Aufbereitung der Instrumente so wichtig ist – mit Bildern vom Umbau.",
+      "cover": {
+        "src": "/media/2024_05_Sterilisationsraum-Titel-1600.webp",
+        "srcSet": "/media/2024_05_Sterilisationsraum-Titel-800.webp 800w, /media/2024_05_Sterilisationsraum-Titel-1600.webp 1000w",
+        "width": 1000,
+        "height": 750,
+        "alt": "Der neue Sterilisationsraum der Praxis: helle Arbeitszeile mit roter Aufschrift „unrein“ und grüner Aufschrift „rein“, Spülbecken, eingebautem Reinigungs- und Desinfektionsgerät unter der Arbeitsfläche und einem Sterilisator rechts."
+      },
+      "bodyHtml": "<p>Sterilisationsräume in Arztpraxen sind mehr denn je von entscheidender Bedeutung. Sterile Instrumente und Geräte sind die Grundlage für sichere medizinische Eingriffe, Untersuchungen und Behandlungen. Sterilisierte Ausrüstung verringert das Risiko von Infektionen und Komplikationen nach Eingriffen. Das trägt zur Gesundheit und Sicherheit von Patienten und Mitarbeitern bei.</p>\n<p>Der Sterilisationsraum, kurz „Steri“, ist der Raum, in dem wir unsere zahnärztlichen Instrumente aufbereiten. Hier reinigen, desinfizieren und sterilisieren wir die Instrumente nach den aktuellen <a href=\"https://www.kbv.de/html/1150_64099.php\" rel=\"noopener\" target=\"_blank\">Hygienevorschriften</a> und darüber hinaus. Nicht zuletzt durch die Corona-Pandemie hat sich das Bewusstsein für dieses Thema geschärft.</p>\n<h2>Vorbeugung</h2>\n<p>In medizinischen Einrichtungen können sich trotz aller Vorsicht Keime, Bakterien und Viren verbreiten, die zu Infektionen führen. Um dem wirksam vorzubeugen, haben wir unseren Sterilisationsraum komplett neu geplant und eingerichtet. Dabei haben wir alle Geräte für den Desinfektionsprozess durch neue Geräte auf dem aktuellen Stand von Forschung und Technik ersetzt.</p>\n<p>Bei dieser Gelegenheit haben wir den Raum vollständig entkernt. Denn die neuen Geräte haben einen anderen Platzbedarf und erfordern andere Arbeitsabläufe. Während des Umbaus mussten wir die Praxis schließen. Denn ohne einen voll funktionsfähigen Sterilisationsraum hätten wir die strengen Hygienevorschriften nicht einhalten können.</p>\n<h2>Vorher und nachher</h2>\n<p>So sah der Raum während des Umbaus aus:</p>\n<p><img loading=\"lazy\" decoding=\"async\" src=\"/media/2024_05_Steri-Alt-A-1600.webp\" alt=\"Der entkernte Raum während des Umbaus: alte weiße Wandfliesen mit offenen Steckdosen, ein Handwerker arbeitet kniend an der Wand, links ein Fenster.\"></p>\n<p><img loading=\"lazy\" decoding=\"async\" src=\"/media/2024_05_Steri-Alt-B-1600.webp\" alt=\"Kahle Wand mit alten weißen Fliesen, Bohrlöchern und offenen Wasser- und Stromanschlüssen über dem Holzboden während des Umbaus.\"></p>\n<p>Und so sieht der neue Sterilisationsraum heute aus:</p>\n<p><img loading=\"lazy\" decoding=\"async\" src=\"/media/2024_05_Steri-neu-A-1600.webp\" alt=\"Der neue Sterilisationsraum mit weißen Schränken und Lichtleiste: Arbeitszeile mit den Bereichen „unrein“ (rot) und „rein“ (grün), Spülbecken, Reinigungs- und Desinfektionsgerät unter der Arbeitsfläche und einem Sterilisator rechts.\"></p>\n<p><img loading=\"lazy\" decoding=\"async\" src=\"/media/2024_05_Steri-neu-B-1600.webp\" alt=\"Weiterer Arbeitsplatz im neuen Sterilisationsraum: Arbeitsfläche mit Bildschirm an der Wand, einem Folienschweißgerät mit Rollen für Sterilgutverpackungen, einer Uhr und einer Lupenleuchte, darüber weiße Hängeschränke.\"></p>\n<h2>Was der neue Steri bringt</h2>\n<p>Nun freuen wir uns, dass wir mit dem neuen „Steri“ einen hohen Gesundheitsschutz für unsere Patienten und Kollegen bieten können. Zudem sind die neuen Geräte deutlich einfacher zu handhaben und machen unsere Arbeit effizienter. Das stärkt die Qualitätssicherung und schafft mehr Zeit für unsere Patienten.</p>\n<p>Wir bedanken uns für Ihr Verständnis für die notwendige Praxisschließung. Wenn Sie Fragen zu unserem neuen Sterilisationsraum haben, sind wir gern für Sie da. Nutzen Sie dafür einfach unseren <a href=\"/kontakt\">Kontakt</a>.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "praxis",
+      "outdated": false,
+      "legacyUrl": "/neuer-sterilisationsraum/"
+    },
+    {
+      "slug": "karies-bei-kindern",
+      "title": "Karies bei Kindern",
+      "date": "2023-12-01",
+      "excerpt": "Woran erkennt man Karies bei Kindern, und muss man kariöse Milchzähne behandeln? Wir beantworten häufige Fragen von Eltern zu Vorsorge und Behandlung.",
+      "cover": {
+        "src": "/media/2023_12_Karies-bei-Kindern-1600.webp",
+        "srcSet": "/media/2023_12_Karies-bei-Kindern-800.webp 800w, /media/2023_12_Karies-bei-Kindern-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Lachendes Kleinkind mit blauen Augen und den ersten Milchzähnen vor einem hellblau gestreiften Hintergrund."
+      },
+      "bodyHtml": "<p>Karies bei Kindern ist ein wachsendes Problem. Laut Deutschem Ärzteblatt nimmt besonders der Anteil von Kleinkindern mit Karies zu. Eltern sind oft verunsichert, wie die richtige Kariesprophylaxe (Vorbeugung) und -behandlung für Kinder aussieht. Hier beantworten wir einige Fragen rund um das Thema Karies bei Kindern.</p>\n<h2>Was ist Karies?</h2>\n<p>Karies ist eine Erkrankung der Zähne, die durch ein Zusammenspiel bestimmter Faktoren entsteht. Dabei werden die Zähne zunächst demineralisiert, also entkalkt, und schließlich löchrig. Im Anfangsstadium ist Karies bei Kindern meist nicht mit bloßem Auge zu erkennen. Sind Kariesstellen bereits sichtbar, ist das Zahngewebe schon angegriffen – unter Umständen sogar der Zahnnerv.</p>\n<p>Auslöser von Karies sind sogenannte kariogene, also kariesverursachende Bakterien. Sie sind Teil der Mundflora und wandeln Zucker aus dem Essen in Säuren um. Unter dem Einfluss dieser Säuren lösen sich Kalzium und andere Mineralien aus dem Zahnschmelz. An diesen demineralisierten Stellen entstehen in der Folge Löcher in den Zähnen.</p>\n<p>Nicht nur Zucker und zu seltenes Zähneputzen, auch falsches Zähneputzen oder eine ungünstige Ernährungsweise können Karies bei Kindern begünstigen. Ebenso kann das Zähneputzen direkt nach säure- und zuckerhaltigen Lebensmitteln den Zahnschmelz angreifen.</p>\n<h2>Nicht auf das eigene Urteil verlassen</h2>\n<p>Bei aller Eigeninitiative gehört die sichere Erkennung von Karies, gerade bei Kindern, in die Hände eines erfahrenen Zahnarztes. Wir empfehlen, von Anfang an zu den <a href=\"/leistungen/kinderzahnheilkunde\">Vorsorgeuntersuchungen</a> zu gehen.</p>\n<p>Wurde das versäumt und haben die Milchzähne bereits Karies, fragen sich manche Eltern, ob man nicht warten kann, bis die Zähne ausfallen. Die kurze Antwort lautet: Nein, auf keinen Fall. Denn unbehandelte Karies kann Schmerzen, Entzündungen und Abszesse (eitrige Entzündungen) verursachen. Zudem haben Kinder, die bereits im Milchgebiss Karies haben, häufiger auch Karies an den bleibenden Zähnen.</p>\n<h2>Wie wird Karies bei Kindern behandelt?</h2>\n<p>Grundsätzlich verläuft die Behandlung von Karies bei Kindern ähnlich wie bei Erwachsenen. Kleine Schäden versiegeln wir mit einem hochkonzentrierten Fluoridlack. Größere Schäden entfernen wir mit dem Bohrer und versorgen den Zahn anschließend mit einer <a href=\"/leistungen/fuellungen\">Füllung</a>.</p>\n<p>Ist bereits der Zahnnerv angegriffen, kann auch bei Kindern eine <a href=\"/leistungen/wurzelbehandlung\">Wurzelbehandlung</a> vorgenommen werden. Diese führen wir bei kleinen Kindern besonders schonend durch. Wir versuchen stets, die Milchzähne zu erhalten. Denn sie erfüllen als Platzhalter für die bleibenden Zähne eine wichtige Funktion.</p>\n<p>Wenn Sie weitere Fragen zur Vorsorge und Behandlung von Karies bei Kindern haben, nehmen Sie gern <a href=\"/kontakt\">Kontakt</a> mit uns auf.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/karies-bei-kindern/"
+    },
+    {
+      "slug": "aktuelle-zahnmedizinische-trends",
+      "title": "Aktuelle zahnmedizinische Trends",
+      "date": "2023-08-11",
+      "excerpt": "Ästhetik, digitale Abläufe, schonende Behandlungen, Implantate und ganzheitliche Ansätze: fünf Entwicklungen in der Zahnmedizin, die auch unsere Praxis prägen.",
+      "cover": {
+        "src": "/media/2023_08_Moderne-1600.webp",
+        "srcSet": "/media/2023_08_Moderne-800.webp 800w, /media/2023_08_Moderne-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Ein junger Mann mit Dreitagebart und weißem Hemd und eine ältere Frau mit grauen Haaren und rotem Schal stehen nebeneinander und lächeln in die Kamera."
+      },
+      "bodyHtml": "<p>Hier finden Sie aktuelle zahnmedizinische Trends, die auch in unserer Praxis im Fokus stehen.</p>\n<h2>Ästhetische Zahnheilkunde</h2>\n<p>Immer mehr Menschen legen Wert auf ein schönes Lächeln. Daher sind ästhetische Behandlungen sehr gefragt: <a href=\"/leistungen/bleaching\">Zahnaufhellung</a>, Veneers (Keramikschalen zur Verblendung der Zähne), hochwertige <a href=\"/leistungen/fuellungen\">Kunststofffüllungen</a>, Keramikinlays, vollkeramische Teilkronen und kaum sichtbare Zahnspangen (wie Invisalign).</p>\n<p>Nicht zuletzt trägt die regelmäßige <a href=\"/leistungen/prophylaxe\">professionelle Zahnreinigung</a>, die wir empfehlen, dazu bei, die Zähne in einem guten Zustand zu erhalten.</p>\n<h2>Digitale Zahnmedizin</h2>\n<p>Die Digitalisierung hat auch bei uns in den letzten zehn Jahren immer mehr an Bedeutung gewonnen. Die <a href=\"/leistungen/cerec\">CAD/CAM-Technologie</a>, also die computergestützte Planung und Fertigung, ermöglicht häufig die Herstellung von Zahnersatz wie Kronen und Brücken in nur einer Sitzung.</p>\n<p>Abdrücke gehörten in der Zahnheilkunde lange zum täglichen Brot. Bei uns sind sie nur noch selten nötig. Das intraorale Scannen, also das digitale Erfassen der Zähne direkt im Mund, hat diesen Part größtenteils übernommen. Wir filmen die beschliffenen Zähne und übertragen die Daten digital in unser eigenes Labor. Dort werden die Kronen und Brücken in großen Maschinen individuell gefräst und anschließend kunstvoll bemalt.</p>\n<h2>Minimalinvasive Behandlungen</h2>\n<p>Durch den Einsatz von Lupen oder <a href=\"/leistungen/mikroskop\">Operationsmikroskopen</a> und modernen Materialien können wir heute viele Behandlungen minimalinvasiv durchführen. Das bedeutet, dass weniger gesunde Zahnsubstanz entfernt werden muss. Die Behandlung ist dadurch in der Regel deutlich schonender.</p>\n<h2>Implantologie</h2>\n<p>Implantate, also künstliche Zahnwurzeln, sind eine immer beliebtere Lösung, um fehlende Zähne zu ersetzen. Dank kontinuierlicher Fortschritte in der Implantattechnologie und der Knochenregeneration kommen Implantate heute für viele Patienten infrage. Ob ein <a href=\"/leistungen/zahnimplantat\">Zahnimplantat</a> für Sie geeignet ist, besprechen wir gern mit Ihnen.</p>\n<h2>Ganzheitliche Zahnmedizin</h2>\n<p>Immer mehr Menschen interessieren sich für ganzheitliche Ansätze in der Zahnmedizin und Medizin. Dabei liegt der Fokus nicht nur auf den Zähnen, sondern auch auf dem allgemeinen Wohlbefinden. Dazu gehören zum Beispiel die Verwendung biokompatibler, also gut verträglicher Materialien und die Berücksichtigung von Umweltaspekten. Auch solche Gedanken haben in der Zahnarztpraxis in den letzten ein bis zwei Jahrzehnten immer mehr an Gewicht gewonnen.</p>\n<h2>Fortbildung und Netzwerk</h2>\n<p>Die Entwicklung in der Zahnmedizin schreitet – wie in anderen Bereichen auch – rasant voran. Deshalb ist es für uns selbstverständlich, unser Team intern und extern immer wieder intensiv zu schulen. Denn wir möchten, dass Ihre Behandlung in jeder Hinsicht dem aktuellen Stand der Zahnmedizin entspricht.</p>\n<p>In Fällen, in denen wir an unsere Grenzen stoßen, arbeiten wir vertrauensvoll mit Spezialisten aus unserem Netzwerk zusammen. So werden Sie als Patient möglichst gut betreut.</p>\n<p>Wenn Sie weitere Fragen zu unseren Behandlungen und den Möglichkeiten der modernen Zahnmedizin haben, nehmen Sie gern <a href=\"/kontakt\">Kontakt</a> mit uns auf. Wir freuen uns auf Ihre Nachricht.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/aktuelle-zahnmedizinische-trends/"
+    },
+    {
+      "slug": "praxiszeiten-juni-2023",
+      "title": "Geänderte Praxiszeiten im August 2023",
+      "date": "2023-05-25",
+      "excerpt": "Vom 7. bis einschließlich 25. August 2023 galten in unserer Praxis geänderte Sprechzeiten. Danach waren wir wieder zu den regulären Zeiten für Sie da.",
+      "cover": {
+        "src": "/media/2023_05_Oeffnungszeiten-Juni-2023-1600.webp",
+        "srcSet": "/media/2023_05_Oeffnungszeiten-Juni-2023-800.webp 800w, /media/2023_05_Oeffnungszeiten-Juni-2023-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Der Empfangstresen der Praxis mit rötlich schimmernder Holzverkleidung und Glasablage, darüber drei Hängeleuchten, links eine Wanduhr und ein Strauß weißer Blumen."
+      },
+      "bodyHtml": "<p>Liebe Patienten,</p>\n<p>im August 2023 sind wir zu geänderten Praxiszeiten für Sie da. Vom 07.08. bis einschließlich 25.08.2023 gelten folgende Sprechzeiten:</p>\n<ul>\n<li>Montag, Dienstag und Donnerstag: 08:00 bis 12:30 Uhr und 14:00 bis 18:00 Uhr</li>\n<li>Mittwoch und Freitag: 08:00 bis 14:00 Uhr</li>\n</ul>\n<p>Ab dem 27.08.2023 öffnet unsere Praxis wieder zu den regulären Zeiten. Für weitere Informationen sind wir gern für Sie da. Nutzen Sie dafür einfach unsere <a href=\"/kontakt\">Kontaktseite</a>.</p>\n<p>Liebe Grüße – Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "praxis",
+      "outdated": true,
+      "legacyUrl": "/praxiszeiten-juni-2023/"
+    },
+    {
+      "slug": "gesunde-mundflora",
+      "title": "Gesunde Mundflora",
+      "date": "2023-04-26",
+      "excerpt": "In unserem Mund leben über 800 Bakterienarten. Wie ihr Gleichgewicht Zähne und Zahnfleisch schützt und welche Rolle orale Probiotika dabei spielen können.",
+      "cover": {
+        "src": "/media/2023_04_Eine-gesunde-Mundflora-Zahnarzt-Dr.-Peter-Hansen-1600.webp",
+        "srcSet": "/media/2023_04_Eine-gesunde-Mundflora-Zahnarzt-Dr.-Peter-Hansen-800.webp 800w, /media/2023_04_Eine-gesunde-Mundflora-Zahnarzt-Dr.-Peter-Hansen-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Lächelnde junge Frau mit langen braunen Haaren. In einem runden Bildausschnitt rechts unten führt eine Hand eine kleine weiße Lutschtablette an lächelnde Lippen."
+      },
+      "bodyHtml": "<p>In unserem Mund ist immer viel los. Dort leben mehr als 800 unterschiedliche Bakterienarten. Diese Bakterien sind für uns enorm wichtig. Denn dieser sogenannte Biofilm hilft unserer Zahngesundheit und schützt vor Krankheiten und Infektionen.</p>\n<h2>Wenn die Mundflora aus dem Gleichgewicht gerät</h2>\n<p>Gerät der Biofilm aus dem Gleichgewicht, gewinnen die krankheitsauslösenden Keime die Oberhand. Dann kann es zu Karies, Zahnfleischentzündungen oder sogar zu <a href=\"/leistungen/parodontitis\">Parodontitis</a> kommen, einer Entzündung des Zahnhalteapparats. Ein deutliches Warnzeichen ist Zahnfleischbluten. Aber auch anhaltender Mundgeruch weist auf eine aus dem Gleichgewicht geratene Mundflora hin.</p>\n<h2>Mundspülungen aus Drogerie und Apotheke</h2>\n<p>Betroffene helfen sich oft mit alkoholhaltigen Mundspülungen aus dem Supermarkt oder der Drogerie. Diese gesundheitlich unbedenklichen Spülungen können den Mundgeruch auf Dauer jedoch nicht überdecken.</p>\n<p>Mundspülungen mit Chlorhexidin wirken anders. Sie sind nur in der Apotheke erhältlich. Allerdings töten diese Spülungen die Bakterien im Mund ohne Unterschied ab: die schädlichen ebenso wie die guten. Chlorhexidin reißt Löcher in die Zellwände und führt so längerfristig zum Zelltod. Zudem sind verschiedene Nebenwirkungen bekannt.</p>\n<h2>Probiotika – Gesundheit zum Lutschen</h2>\n<p>Probiotika sind Präparate mit lebensfähigen Mikroorganismen, die dem Menschen einen gesundheitlichen Vorteil bringen sollen. Sie erhalten und fördern die „guten“ Bakterien. Probiotische Präparate (Arzneimittel, Nahrungsmittel, Nahrungsergänzungsmittel oder Kosmetika) sind zum Beispiel als probiotischer Joghurt für den Aufbau der Darmflora schon lange bekannt und geschätzt.</p>\n<p>Neu sind dagegen orale Probiotika für eine gesunde Mundflora, wie zum Beispiel OraLactin von Cumdente aus Tübingen. Sie enthalten gesundheitsfördernde Bakterienstämme, die Karies- und Parodontitis-Bakterien hemmen können. Auch gegen Mundgeruch können sie helfen. Eine gesunde Mundflora wird zudem mit der allgemeinen Gesundheit in Verbindung gebracht, etwa mit Blick auf Bluthochdruck, Diabetes oder Gefäßverkalkungen.</p>\n<p>Regelmäßig angewendet, können orale Probiotika wie OraLactin das Gleichgewicht der Mundflora wiederherstellen und die natürlichen Abwehrkräfte unterstützen. OraLactin gibt es als Pulver, als Kaupastille und inzwischen auch als Zahncreme. Wir empfehlen die Anwendung als Kur für 15 bis 30 Tage – zur Vorbereitung, begleitend oder nach einer zahnärztlichen Behandlung.</p>\n<p>Wenn Sie mehr über Probiotika erfahren möchten, können Sie hier die <a href=\"/documents/ApaCare.pdf\">Broschüre von Cumdente</a> (PDF, ca. 15 MB) herunterladen. Für <a href=\"/kontakt\">weitere Fragen</a> sind wir selbstverständlich auch persönlich für Sie da.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/gesunde-mundflora/"
+    },
+    {
+      "slug": "nachhaltiges-zaehneputzen",
+      "title": "Nachhaltiges Zähneputzen",
+      "date": "2023-03-08",
+      "excerpt": "Die prä- und postbiotische Zahncreme OraLactin soll die „guten“ Bakterien im Mund fördern. Was in der Zahncreme steckt und warum wir sie empfehlen.",
+      "cover": {
+        "src": "/media/2023_03_Nachhaltiges-Zaehneputzen-1600.webp",
+        "srcSet": "/media/2023_03_Nachhaltiges-Zaehneputzen-800.webp 800w, /media/2023_03_Nachhaltiges-Zaehneputzen-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Lächelnde Frau in weißem T-Shirt hält eine Tube „OraLactin Pre- & postbiotische Zahncreme“ hoch, im Hintergrund ein helles, sonniges Fenster."
+      },
+      "bodyHtml": "<h2>OraLactin: prä- und postbiotische Zahncreme</h2>\n<p>Die neue Zahncreme OraLactin kann helfen, eine gesunde Mundflora täglich zu stabilisieren und wiederherzustellen. Natürliche präbiotische Substrate, also Stoffe, die die Mundflora unterstützen, fördern gezielt das Wachstum gesunder Mundbakterien. Postbiotische Zusatzstoffe – Bestandteile nützlicher Bakterien, die selbst nicht mehr lebendig sind – unterstützen die Regulation und Regeneration einer ausgewogenen Mundflora. Außerdem enthält die OraLactin-Zahncreme Natriumfluorid (1450 ppm F⁻) und medizinischen flüssigen Zahnschmelz.</p>\n<h2>Was ist flüssiger Zahnschmelz?</h2>\n<p>Flüssiger Zahnschmelz besteht aus mikrofeinem Hydroxylapatit. Dieses Mineral ist ein wichtiger Bestandteil der Knochen und der Hauptbestandteil natürlicher Zähne. Der Zahnschmelz – das härteste Gewebe unseres Körpers – besteht zu 95 Prozent aus Hydroxylapatit. Dank dieser Härte sind unsere Zähne gut gegen die täglichen Belastungen durch Nahrung und Kaubewegungen gewappnet.</p>\n<p>Hydroxylapatit kann die Zähne zudem aufhellen und zum Schutz vor Karies und Parodontitis beitragen. Fluorid und flüssiger Zahnschmelz ergänzen sich und bilden gemeinsam einen Schutzfilm auf den Zähnen.</p>\n<h2>Mehr als weiße Zähne</h2>\n<p>Nachhaltiges Zähneputzen kann also mehr bewirken als weiße Zähne. Eine tägliche Zahnpflege, die das Wachstum „gesunder“ Bakterien fördert, hilft, Karies und Zahnfleischentzündungen vorzubeugen. Eine gesunde Mundflora wird außerdem mit einem geringeren Risiko für Allgemeinerkrankungen wie Bluthochdruck, Diabetes, Schlaganfall oder Herzinfarkt in Verbindung gebracht.</p>\n<p>Deshalb empfehlen wir als Zahnärzte die OraLactin-Zahncreme von ApaCare. Sie enthält sogenannte Prä- und Postbiotika, die gezielt das Wachstum „guter“ Bakterien fördern.</p>\n<h2>Täglich die „Guten“ fördern und Krankheitserreger hemmen</h2>\n<p>Wenn Sie die Zahncreme anwenden, verschaffen Sie den „guten“ Bakterien gezielt einen Wachstumsvorteil. Sie können ungesunde Erreger nach und nach verdrängen. So kann eine gesunde und stabile Mundflora entstehen – ganz nebenbei beim täglichen Zähneputzen.</p>\n<p>Alternativ oder ergänzend können Sie die postbiotische OraLactin-Mundspülung von ApaCare nutzen. Wie die Zahncreme soll auch die Mundspülung gesunde Bakterien fördern und ungesunde Erreger hemmen. Beide Produkte gelten als gut verträglich. Übrigens sind Prä- und Postbiotika weitgehend geschmacksneutral – nachhaltiges Zähneputzen und Mundspülen also mit Präparaten, die auch noch gut schmecken.</p>\n<p>Da beide Produkte Ihre Mundgesundheit ohne zusätzlichen Aufwand unterstützen können, legen wir Ihnen die Anwendung gern ans Herz – und das nicht nur aus zahnärztlicher Sicht. Wenn Sie Fragen zu den Zahnpflegemitteln von ApaCare haben, <a href=\"/kontakt\">kontaktieren</a> Sie uns gern.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/nachhaltiges-zaehneputzen/"
+    },
+    {
+      "slug": "restauration-ohne-amalgam",
+      "title": "Restaurationen ohne Amalgam",
+      "date": "2023-01-30",
+      "excerpt": "Seit 1995 arbeiten wir ohne Amalgam. Warum wir auf zahnfarbene Kunststofffüllungen setzen und worauf es beim Entfernen alter Amalgamfüllungen ankommt.",
+      "cover": {
+        "src": "/media/2023_01_Restaurationen-ohne-Amalgam-Dr.-Hansen-1600.webp",
+        "srcSet": "/media/2023_01_Restaurationen-ohne-Amalgam-Dr.-Hansen-800.webp 800w, /media/2023_01_Restaurationen-ohne-Amalgam-Dr.-Hansen-1600.webp 800w",
+        "width": 800,
+        "height": 533,
+        "alt": "Fröhliche Frau in orangefarbenem Pullover und rotem Schal reckt in herbstlicher Natur die Arme in die Luft und lacht."
+      },
+      "bodyHtml": "<p>Obwohl Amalgam im Verdacht steht, gesundheitsschädlich zu sein, hat der Gesetzgeber es lange nicht verboten. Denn es ist ein recht haltbares und trotzdem günstiges Material. Amalgam besteht aus Quecksilber, Zinn, Silber, Zink und Kupfer – Materialien, die auch für Laien nicht wirklich gesundheitsfördernd klingen.</p>\n<p>Einige Studien bringen Amalgam zudem mit verschiedenen Beschwerden in Verbindung. Genannt werden unter anderem Allergieneigungen, Vergiftungserscheinungen, Nervenschäden, eine erhöhte Infektanfälligkeit und die Begünstigung von Multipler Sklerose.</p>\n<h2>Unser Weg: Füllungen ohne Amalgam</h2>\n<p>Daher haben wir uns schon 1995 entschieden, auf Amalgam zu verzichten. Stattdessen setzen wir in unseren Behandlungskonzepten auf moderne Kompositfüllungen (Kunststofffüllungen).</p>\n<p>Neben den möglichen gesundheitlichen Auswirkungen kennen besonders etwas ältere Patienten sicherlich noch eine weitere unangenehme Begleiterscheinung. Amalgamfüllungen reagieren mit anderen metallischen Materialien im Mund. So können zum Beispiel Löffel und Gabeln einen ziehenden Schmerz auslösen. Das Festtagsessen wird zur Mutprobe – oder der Appetit vergeht ganz.</p>\n<p>Eine Entfernung vorhandener Amalgamfüllungen ist daher nicht nur aus optischen und gesundheitlichen Gründen eine Überlegung wert. Sie kann auch die Lebensqualität steigern. Aber jede Amalgamentfernung sollte wohlüberlegt sein. Denn manchmal ist es nicht sinnvoll, gute, alte und funktionierende Amalgamfüllungen zu entfernen. Es braucht immer eine Entscheidung im Einzelfall, die wir gemeinsam mit Ihnen treffen.</p>\n<h2>Entfernung von Amalgamfüllungen</h2>\n<p>Ein weiterer Nachteil von Amalgam: Das Material quillt vom ersten Tag der Füllung an – wenn auch minimal. Bei größeren Füllungen kann es dadurch zu Frakturen, also Brüchen, der restlichen Zahnsubstanz kommen. Ein frühzeitiges Entfernen des Amalgams kann diese ärgerlichen Frakturen oft verhindern.</p>\n<p>Allerdings wird beim Entfernen und beim Verarbeiten von Amalgam das meiste Quecksilber freigesetzt. Deshalb isolieren wir den betroffenen Zahnbereich während der Amalgamentfernung mit einem Latextuch (Kofferdam). So verhindern wir, dass Sie die möglicherweise schädlichen Schleifreste verschlucken. An unserer Absauganlage ist außerdem ein Amalgamabscheider installiert, damit das Quecksilber nicht in den Abfluss und damit in die öffentliche Kanalisation gelangt.</p>\n<p>Da wir seit 1995 grundsätzlich ohne Amalgam arbeiten, haben wir auf diesem Gebiet viel Erfahrung.</p>\n<h2>Kunststofffüllungen als Alternative</h2>\n<p>In unserer Praxis ersetzen moderne, individuell angepasste Kunststoffe die metallischen Amalgamfüllungen. Mit ihnen können wir stabile und ästhetische Füllungen in Ihrer natürlichen Zahnfarbe anfertigen. Nach dem abschließenden Polieren ist die Füllung in der Regel kaum noch sichtbar.</p>\n<p>Es stimmt übrigens nicht, dass Kunststofffüllungen schlecht halten. Kunststofffüllungen können – ebenso wie Amalgamfüllungen – 20 bis 30 Jahre halten. Ihre Qualität hängt stark vom behandelnden Zahnarzt ab. Wird eine Kunststofffüllung sorgfältig nach Herstelleranleitung angefertigt – also trockengelegt, meist mit Kofferdam, gut verklebt und ordentlich geschichtet –, kann sie eine hohe Qualität und eine lange Haltbarkeit erreichen.</p>\n<p>Weitere Informationen finden Sie auf unserer Seite zu <a href=\"/leistungen/fuellungen\">Füllungen</a>. Wenn Sie eine persönliche Beratung wünschen, nutzen Sie bitte unser <a href=\"/kontakt\">Kontaktformular</a> oder rufen Sie uns an. Wir freuen uns auf Ihre Fragen.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/restauration-ohne-amalgam/"
+    },
+    {
+      "slug": "unsere-praxiszeiten",
+      "title": "Unsere Praxiszeiten zwischen den Feiertagen",
+      "date": "2022-11-30",
+      "excerpt": "Unser Rückblick auf das Jahr 2022 – mit Neuigkeiten aus dem Team und unseren Praxiszeiten zwischen Weihnachten und Neujahr 2022/23.",
+      "cover": {
+        "src": "/media/2022_11_Unsere-Praxiszeiten-1600.webp",
+        "srcSet": "/media/2022_11_Unsere-Praxiszeiten-800.webp 800w, /media/2022_11_Unsere-Praxiszeiten-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Lächelnde junge Frau mit langen dunklen Haaren in einer weißen Fellkapuze, umgeben von Schnee und gezeichneten Schneeflocken."
+      },
+      "bodyHtml": "<p>Liebe Patienten, Mitarbeiter und Freunde des Hauses Zahnarzt Dr. Peter Hansen und Partner,</p>\n<p>ein ereignisreiches Jahr 2022 neigt sich dem Ende zu. Zeit für ein kleines Resümee und einen Hinweis auf unsere Praxiszeiten zwischen den Feiertagen.</p>\n<h2>Ein kleines Resümee</h2>\n<p>Ganz besonders freuen wir uns, dass Jesper Grünberg seit diesem Jahr fest zu unserem <a href=\"/team\">Zahnärzteteam</a> gehört. So können wir unsere Erfahrungen rund um die Zahnheilkunde schon jetzt behutsam weitergeben.</p>\n<p>Daneben haben unsere Mitarbeiter wieder verschiedene Fortbildungen und Seminare absolviert. Amelie Rossen steht uns seit dem Sommer als Zahnmedizinische Fachangestellte zur Seite. Außerdem ziert nun ein Zertifikat für die Teilnahme an einem Kurs für intraorale Schnarchtherapiegeräte das Labor unseres Zahntechnikers Jan Kötzschke.</p>\n<p>Leider bestimmt das ungeliebte Virus immer noch einen Teil der Abläufe in unserer Praxis. Sowohl der Aufenthalt als auch die Behandlung verlangen von allen Beteiligten eine außerordentliche Disziplin. Klönschnack und herzliche Umarmungen sind eher noch nicht möglich.</p>\n<p>Aber wir schauen wie immer positiv in die Zukunft und freuen uns auf die kommende Normalität im Zeichen einer persönlichen Behandlung. Ohne störende Schnutenpullis und gern wieder mit einem offenen, herzlichen Lächeln.</p>\n<h2>Praxiszeiten zwischen den Feiertagen</h2>\n<p>Apropos Normalität: In diesem Jahr lassen die Feiertage quasi einen durchgehenden Praxisbetrieb zu. Nach einem hoffentlich beschaulichen Weihnachtsfest sind wir vom 27. bis zum 29. Dezember jeweils von 09:00 bis 14:00 Uhr für Sie da. Ab dem 02.01.2023 gelten dann wieder unsere üblichen Praxiszeiten. Diese finden Sie auch auf unserer <a href=\"/kontakt\">Kontaktseite</a>.</p>\n<p>Schon jetzt wünschen wir Ihnen entspannte Feiertage und einen richtig guten Rutsch ins neue Jahr. Vor allem: Bleiben Sie und Ihre Familie bitte gesund.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "praxis",
+      "outdated": true,
+      "legacyUrl": "/unsere-praxiszeiten/"
+    },
+    {
+      "slug": "schnarchen",
+      "title": "Schnarchen",
+      "date": "2022-10-17",
+      "excerpt": "Schnarchen stört oft nicht nur den eigenen Schlaf. Welche Ursachen es hat, wann ärztlicher Rat sinnvoll ist und wie eine Schnarchschiene helfen kann.",
+      "cover": {
+        "src": "/media/2022_10_Schnarchen-Schnarch-Schiene-Dr.-Peter-Hansen-1600.webp",
+        "srcSet": "/media/2022_10_Schnarchen-Schnarch-Schiene-Dr.-Peter-Hansen-800.webp 800w, /media/2022_10_Schnarchen-Schnarch-Schiene-Dr.-Peter-Hansen-1600.webp 800w",
+        "width": 800,
+        "height": 400,
+        "alt": "Junge Frau mit dunklen Haaren schläft entspannt auf der Seite in einem Bett mit heller Bettwäsche."
+      },
+      "bodyHtml": "<p>In vielen deutschen Schlafzimmern ertönen nachts knatternde Schnarchgeräusche. Laut einer Studie fühlen sich etwa 30 Prozent aller Bundesbürger vom Schnarchen ihres Partners gestört. Mit zunehmendem Alter schnarchen sogar 60 Prozent aller Männer und 40 Prozent aller Frauen. Dabei erreichen manche Schnarcher Lautstärken von bis zu 90 Dezibel – so laut wie eine stark befahrene Straße.</p>\n<p>Oft bemerken Schnarchende ihre Geräusche gar nicht selbst. Erst wenn Partner oder Angehörige sie darauf hinweisen, nehmen sie ihr Schnarchen wahr.</p>\n<h2>Ursachen des Schnarchens</h2>\n<p>Die Ursachen sind unterschiedlicher Natur. Bei etwa 20 Prozent der Betroffenen senken sich die weichen Gaumenbögen und das Zäpfchen in Richtung Zunge. Bei etwa 30 Prozent dagegen versperrt die zurückfallende Zunge die Atemwege. Bei den übrigen Betroffenen liegt eine Mischform vor.</p>\n<h2>Wann ärztlicher Rat sinnvoll ist</h2>\n<p>Wenn starkes Schnarchen zur Gewohnheit wird, sollten Sie ärztlichen Rat einholen. Schlafstörungen – die eigenen oder die des Partners – und eine verminderte Leistungsfähigkeit sind dabei noch die kleineren Folgen. Denn schwerwiegende Schnarchleiden können langfristig das Herz-Kreislauf-System beeinträchtigen und so das Risiko für Herzinfarkt oder Schlaganfall erhöhen. Auch bei schnarchenden Kindern stellen Forscher Auffälligkeiten fest: Sie haben oftmals schlechtere Schulleistungen.</p>\n<h2>Hilfe durch eine Schnarchschiene</h2>\n<p>Vielen Betroffenen kann eine sogenannte Schnarchschiene (Protrusionsschiene) helfen – allerdings nicht allen. Die Schiene wird nachts im Mund getragen und hält den Unterkiefer leicht nach vorn. Diesem Thema widmen wir uns in unserer Praxis seit Jahren.</p>\n<p>Dabei bilden sich in unserem Haus neben den behandelnden Zahnärzten auch die Mitarbeiter ständig weiter. So hat unser Zahntechniker <a href=\"/team\">Jan Kötzschke</a> zuletzt den dreamTAP-Technikkurs (Thornton Adjustable Positioner) absolviert. Der Kurs vermittelt unter anderem die Herstellung einer intraoralen, also im Mund getragenen Schnarch-Therapie-Schiene. Darüber hinaus behandelt er die gezielte Erfragung medizinisch relevanter Informationen (Anamnese) sowie vorbereitende zahnärztliche Maßnahmen wie die Bissregistrierung, also das Erfassen der Kieferstellung.</p>\n<p>Übrigens können die Krankenkassen seit Kurzem unter bestimmten Voraussetzungen die Kosten für eine Schnarchschiene weitgehend übernehmen. Dafür ist eine Verordnung durch einen HNO-Arzt nötig.</p>\n<p>Wenn Sie Fragen zu diesem Thema haben, rufen Sie uns gern an oder schreiben Sie uns über unsere <a href=\"/kontakt\">Kontaktseite</a>. In einem ersten Gespräch beraten wir Sie gern über die Möglichkeiten einer Schnarch-Therapie-Schiene. Damit erholsamer Schlaf kein Traum bleibt.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/schnarchen/"
+    },
+    {
+      "slug": "aesthetischer-zahnersatz",
+      "title": "Ästhetischer Zahnersatz",
+      "date": "2022-09-19",
+      "excerpt": "Zahnersatz sichert die Funktion Ihres Gebisses und gibt Ihnen ein vollständiges Lächeln zurück. Warum Funktion und Ästhetik beim Zahnersatz zusammengehören.",
+      "cover": {
+        "src": "/media/2022_09_Aesthetischer-Zahnersatz-Dr.-Peter-Hansen-Schleswig-Flensburg-1600.webp",
+        "srcSet": "/media/2022_09_Aesthetischer-Zahnersatz-Dr.-Peter-Hansen-Schleswig-Flensburg-800.webp 800w, /media/2022_09_Aesthetischer-Zahnersatz-Dr.-Peter-Hansen-Schleswig-Flensburg-1600.webp 800w",
+        "width": 800,
+        "height": 481,
+        "alt": "Zwei lachende junge Frauen in schwarzen Poloshirts stehen Rücken an Rücken vor einem hellen Hintergrund."
+      },
+      "bodyHtml": "<p>Ästhetischer Zahnersatz und die wissenschaftlichen Erkenntnisse zu dieser Behandlung haben sich in den letzten Jahren stark weiterentwickelt. Dabei denken die meisten Patienten beim Thema Zahnersatz zuerst an die Funktion ihrer Zähne. Und damit liegen sie auch ganz richtig – zumindest, was die rein mechanischen Aspekte betrifft.</p>\n<h2>Warum vollständige Zähne wichtig sind</h2>\n<p>Unsere Zähne sichern sich gegenseitig. Fehlende Zähne führen beim Kauen zu einer starken Belastung der verbleibenden Zähne. Denn die natürlichen, einander gegenüberliegenden Zähne stützen sich in ihrer Funktion und in ihrem Halt.</p>\n<p>Auch auf die Gesichtsweichteile wie Wangen, Mund und Lippen wirkt ein vollständiges Gebiss erhaltend. Es kann der Faltenbildung entgegenwirken und die Gesichtszüge so jünger wirken lassen. Zudem unterstützt eine gut verteilte Kaubelastung den Erhalt des Kieferknochens.</p>\n<h2>Ein schönes Lächeln stärkt das Selbstwertgefühl</h2>\n<p>Doch nicht nur die Funktion des Gebisses spielt eine wichtige Rolle. Einerseits bedeutet ein schönes Gebiss Anerkennung in der Gesellschaft. Wenn man sich einmal ehrlich hinterfragt, hinterlässt ein gepflegtes Lächeln durchaus einen sympathischen Eindruck. Das gilt nicht nur in Bewerbungsgesprächen oder im Berufsalltag, sondern auch in der Schule oder in der Freizeit.</p>\n<p>Das mag ein wenig oberflächlich klingen, entspricht aber durchaus der Natur des Menschen. Andererseits steigt das eigene Selbstwertgefühl. Denn seinen Gefühlen Ausdruck zu verleihen, liegt ebenso in unserer Natur. Wer jedoch befürchtet, beim Lachen den Blick auf ein eher unschönes Gebiss freizugeben, schränkt sich deutlich ein. So kann Zahnersatz einen erheblichen Teil zur sogenannten „breiten Brust“ beitragen.</p>\n<h2>Beratung in unserer Praxis</h2>\n<p>Damit wir Sie gut beraten und behandeln können, beschäftigt sich unser Praxisteam seit Jahren intensiv mit vielseitigen Verfahren und Materialien. Wir wissen, dass ästhetischer Zahnersatz ein Schwerpunktthema unserer Patienten ist. Deshalb finden Sie auf unserer Website eine eigene Seite zum Thema <a href=\"/leistungen/zahnersatz\">Zahnersatz</a>.</p>\n<p>Wenn Sie weitere Fragen zum Zahnersatz haben, sind wir gern persönlich für Sie da. Rufen Sie uns einfach an oder schreiben Sie uns über unsere <a href=\"/kontakt\">Kontaktseite</a>.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/aesthetischer-zahnersatz/"
+    },
+    {
+      "slug": "kinderzahnheilkunde-im-fokus",
+      "title": "Kinderzahnheilkunde im Fokus",
+      "date": "2022-07-28",
+      "excerpt": "Kinderzahnheilkunde und Prophylaxe legen den Grundstein für gesunde Zähne im späteren Leben. Welche Vorsorge die Krankenkassen vorsehen und wie wir vorbeugen.",
+      "cover": {
+        "src": "/media/2022_07_kinderzahnheilkunde-Schleswig-Flensburg-1600.webp",
+        "srcSet": "/media/2022_07_kinderzahnheilkunde-Schleswig-Flensburg-800.webp 800w, /media/2022_07_kinderzahnheilkunde-Schleswig-Flensburg-1600.webp 800w",
+        "width": 800,
+        "height": 534,
+        "alt": "Lachendes Mädchen mit geflochtenem Zopf und blau kariertem Kleid sitzt auf einer sonnigen Wiese mit Löwenzahn."
+      },
+      "bodyHtml": "<p>Kinderzahnheilkunde und Kinderprophylaxe, also die zahnärztliche Vorsorge bei Kindern, spielen eine immer wichtigere Rolle. Denn sie legen den Grundstein für eine meist sorgenfreie Zahngesundheit in der Jugend und im späteren Leben.</p>\n<h2>Früher: Zahnarzt nur bei Schmerzen</h2>\n<p>In den späten 1980er- und 1990er-Jahren gingen Kinder in Deutschland oft nur bei Schmerzen zum Zahnarzt. Beschädigte Zähne oder Zahnverluste waren ziemlich üblich. Durch fehlende Früherkennung und weil ungünstige Ernährungsgewohnheiten nicht korrigiert wurden, waren spätere Probleme vorprogrammiert. Aufwendige Eingriffe oder eine mangelhafte Zahnästhetik waren oftmals die Folge.</p>\n<h2>Heute: regelmäßige Vorsorge</h2>\n<p>Heute sehen die gesetzlichen Krankenkassen bis zum vollendeten 6. Lebensjahr regelmäßige Früherkennungsuntersuchungen des Milchgebisses vor. Vom 6. bis zum 18. Lebensjahr übernehmen sie in der Regel zweimal im Jahr eine kurze Prophylaxesitzung. Diese dient unter anderem auch als Zahnputztraining.</p>\n<p>Meist verbinden wir die Prophylaxesitzung mit einer zahnärztlichen Untersuchung. Darüber hinaus geben wir Ihnen als Eltern wertvolle Hinweise zur Ernährung und zur häuslichen Zahnpflege.</p>\n<h2>Wie Karies entsteht</h2>\n<p>Karies ist übrigens eine bakterielle Erkrankung. Sie entsteht nur dann, wenn Zuckerketten (Kohlenhydrate) und spezielle Bakterien (Streptococcus mutans) im Mund beziehungsweise auf dem Zahn aufeinandertreffen.</p>\n<p>In unserer Praxis arbeiten wir mit klaren Vorsorgeprogrammen, mit denen wir Karies bei Kindern frühzeitig vorbeugen. Denn die Kinderzahnheilkunde im Fokus zu behalten, heißt, schon früh zu handeln. Mehr dazu lesen Sie auf unserer Seite zur <a href=\"/leistungen/kinderzahnheilkunde\">Kinderzahnheilkunde</a>.</p>\n<p>Wenn Sie weitere Fragen zur Kinderzahnheilkunde haben, sind wir gern für Sie da. Rufen Sie uns an oder schreiben Sie uns über unsere <a href=\"/kontakt\">Kontaktseite</a>.</p>\n<p>Ihr Praxisteam Dr. Peter Hansen und Partner</p>",
+      "category": "ratgeber",
+      "outdated": false,
+      "legacyUrl": "/kinderzahnheilkunde-im-fokus/"
+    }
+  ],
+  "pages": [
+    {
+      "slug": "barrierefreiheit",
+      "title": "Erklärung zur Barrierefreiheit",
+      "intro": "Wir möchten, dass alle Menschen diese Website gut nutzen können – auch mit Sehbeeinträchtigung, nur mit der Tastatur oder mit einem Screenreader.",
+      "updatedAt": "2026-11-28",
+      "bodyHtml": "<h2>Unser Angebot</h2>\n<p>Auf dieser Website informieren wir über unsere Praxis und unsere Leistungen. Sie können Termine online buchen, uns eine Nachricht schicken und sich mit interaktiven Ratgebern informieren.</p>\n<h2>Wie wir Barrierefreiheit umsetzen</h2>\n<p>Die Website wurde nach den Anforderungen der WCAG 2.1 auf Stufe AA (Europäische Norm EN 301 549) gestaltet und entwickelt:</p>\n<ul>\n<li><strong>Gut lesbar:</strong> Als Grundschrift verwenden wir die Atkinson Hyperlegible Next, eine Schrift, die für Menschen mit Sehbeeinträchtigung entwickelt wurde, in 18 Pixel Größe. Alle Texte erreichen mindestens ein Kontrastverhältnis von 4,5 : 1.</li>\n<li><strong>Mit der Tastatur bedienbar:</strong> Alle Funktionen erreichen Sie mit der Tab-Taste. Ein deutlich sichtbarer Rahmen zeigt, wo Sie sich befinden. Über „Zum Inhalt springen“ gelangen Sie direkt zum Hauptinhalt.</li>\n<li><strong>Für Screenreader aufbereitet:</strong> Bilder haben beschreibende Alternativtexte, Seiten eine klare Überschriftenstruktur, Formulare verständliche Beschriftungen.</li>\n<li><strong>Zahnschema mit Alternative:</strong> Das interaktive Zahnschema lässt sich auch über eine einfache Auswahlliste bedienen.</li>\n<li><strong>Ohne Animationen:</strong> Wenn Sie in Ihrem Betriebssystem „Bewegung reduzieren“ eingestellt haben, verzichtet die Website auf Animationen.</li>\n<li><strong>Vergrößerbar:</strong> Die Darstellung funktioniert bis 200 % Zoom und auf kleinen Bildschirmen ohne seitliches Scrollen.</li>\n</ul>\n<h2>Bekannte Einschränkungen</h2>\n<ul>\n<li><strong>Formulare zum Herunterladen:</strong> Der Anamnesebogen und das Begrüßungsformular liegen derzeit als eingescannte PDF-Dateien vor und sind nicht barrierefrei. Gern füllen wir die Bögen gemeinsam mit Ihnen in der Praxis aus.</li>\n<li><strong>Online-Terminbuchung:</strong> Die Terminbuchung wird von Dr. Flex bereitgestellt. Für die Barrierefreiheit dieses Dienstes ist der Anbieter verantwortlich. Sie können Ihren Termin jederzeit auch telefonisch vereinbaren.</li>\n<li><strong>Ältere Beiträge:</strong> Einige ältere Beiträge unter „Aktuelles“ enthalten Bilder, deren Beschreibungen wir nach und nach verbessern.</li>\n</ul>\n<h2>Feedback und Kontakt</h2>\n<p>Sind Ihnen Mängel aufgefallen? Dann sagen Sie uns bitte Bescheid – wir kümmern uns darum.</p>\n<p>Telefon: <a href=\"tel:+49460695200\">04606 95200</a><br>E-Mail: <a href=\"mailto:info@zahnarzt-wanderup.de\">info@zahnarzt-wanderup.de</a></p>\n<h2>Marktüberwachungsbehörde</h2>\n<p>Wenn Sie mit unserer Antwort nicht zufrieden sind, können Sie sich an die Marktüberwachungsstelle der Länder für die Barrierefreiheit von Produkten und Dienstleistungen (MLBF) in Magdeburg wenden.</p>\n<h2>Stand dieser Erklärung</h2>\n<p>Diese Erklärung wurde am 28. November 2026 erstellt und beruht auf einer Selbstbewertung.</p>"
+    },
+    {
+      "slug": "datenschutz",
+      "title": "Datenschutzerklärung",
+      "intro": "Wie wir mit Ihren Daten umgehen, wenn Sie diese Website nutzen. Kurz gesagt – so wenig wie möglich.",
+      "updatedAt": "2026-11-28",
+      "bodyHtml": "<h2>Das Wichtigste in Kürze</h2>\n<ul>\n<li>Diese Website setzt <strong>keine Tracking- oder Werbe-Cookies</strong> und bindet keine Analyse-Dienste ein.</li>\n<li>Schriften und Bilder liegen auf unserem eigenen Server. Es werden <strong>keine Daten an Google</strong> übertragen.</li>\n<li>Externe Dienste (Online-Terminbuchung, Karte) laden wir <strong>erst, wenn Sie darauf klicken</strong>.</li>\n<li>Das Zahnschema, der Festzuschuss-Check und der Angst-Check laufen <strong>vollständig in Ihrem Browser</strong>. Ihre Angaben verlassen Ihr Gerät nicht.</li>\n</ul>\n<h2>Verantwortlicher</h2>\n<p>Praxis für Zahnheilkunde Dr. Peter Hansen &amp; Partner<br>Süderweg 3, 24997 Wanderup<br>Telefon 04606 95200, E-Mail <a href=\"mailto:info@zahnarzt-wanderup.de\">info@zahnarzt-wanderup.de</a></p>\n<h2>Datenschutzbeauftragte Person</h2>\n<p>Sie erreichen unsere datenschutzbeauftragte Person unter der oben genannten Anschrift mit dem Zusatz „Datenschutz“ oder per E-Mail.</p>\n<h2>Aufruf der Website (Server-Logfiles)</h2>\n<p>Beim Aufruf dieser Website verarbeitet unser Hosting-Anbieter technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das ist nötig, um die Website sicher auszuliefern (Art. 6 Abs. 1 lit. f DSGVO). Die Daten werden nach spätestens 14 Tagen gelöscht, sofern sie nicht zur Aufklärung eines Sicherheitsvorfalls benötigt werden.</p>\n<h2>Cookies und lokale Speicherung</h2>\n<p>Wir setzen keine Cookies zu Analyse- oder Werbezwecken. Ihre Auswahl im Zahnschema oder in den Ratgeber-Werkzeugen bleibt nur, solange die Seite geöffnet ist.</p>\n<h2>Online-Terminbuchung mit Dr. Flex</h2>\n<p>Für die Online-Terminbuchung nutzen wir den Dienst Dr. Flex der Dr. Flex GmbH. Erst wenn Sie auf „Weiter zu Dr. Flex“ klicken, wird eine Verbindung zu Dr. Flex aufgebaut. Dort geben Sie die Daten ein, die für den Termin nötig sind (zum Beispiel Name, Geburtsdatum, Kontaktdaten, Terminart). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO sowie Art. 9 Abs. 2 lit. h DSGVO in Verbindung mit § 22 BDSG. Mit Dr. Flex besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Erinnerungen per SMS oder E-Mail erhalten Sie nur, wenn Sie dem gesondert zustimmen.</p>\n<p>Sie können Termine selbstverständlich auch telefonisch oder persönlich vereinbaren.</p>\n<h2>Kontaktformular und E-Mail</h2>\n<p>Wenn Sie uns über das Kontaktformular oder per E-Mail schreiben, verarbeiten wir Ihre Angaben, um Ihre Anfrage zu beantworten (Art. 6 Abs. 1 lit. b DSGVO). Bitte schreiben Sie <strong>keine Gesundheitsdaten</strong> in das Formular – dafür ist ein Gespräch oder Telefonat besser geeignet. Nachrichten aus dem Formular speichern wir in unserem Redaktionssystem auf einem Server in der EU und löschen sie, sobald die Anfrage erledigt ist, spätestens nach sechs Monaten.</p>\n<h2>Karte</h2>\n<p>Auf der Kontaktseite können Sie eine Karte von OpenStreetMap laden. Erst nach Ihrem Klick wird eine Verbindung zu den Servern der OpenStreetMap Foundation hergestellt; dabei wird Ihre IP-Adresse übertragen (Art. 6 Abs. 1 lit. a DSGVO). Links zu Routenplanern öffnen die jeweiligen Anbieter in einem neuen Fenster.</p>\n<h2>Links zu sozialen Netzwerken</h2>\n<p>Unsere Links zu Facebook und Instagram sind einfache Links. Es werden keine Daten übertragen, solange Sie nicht darauf klicken.</p>\n<h2>Ihre Rechte</h2>\n<p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Eine erteilte Einwilligung können Sie jederzeit für die Zukunft widerrufen.</p>\n<p>Sie können sich bei einer Aufsichtsbehörde beschweren, zum Beispiel beim Unabhängigen Landeszentrum für Datenschutz Schleswig-Holstein (ULD), Holstenstraße 98, 24103 Kiel, <a href=\"https://www.datenschutzzentrum.de\" rel=\"noopener\" target=\"_blank\">www.datenschutzzentrum.de</a>.</p>\n<h2>Patientendaten in der Praxis</h2>\n<p>Diese Erklärung betrifft die Website. Wie wir Ihre Daten im Rahmen der Behandlung verarbeiten, erläutern wir Ihnen in der Praxis; die Informationen liegen am Empfang für Sie bereit.</p>"
+    },
+    {
+      "slug": "impressum",
+      "title": "Impressum",
+      "intro": "Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG) und Pflichtangaben für Zahnärzte.",
+      "updatedAt": "2026-11-28",
+      "bodyHtml": "<h2>Anbieter</h2>\n<p>Praxis für Zahnheilkunde<br>Dr. Peter Hansen &amp; Partner<br>Spezialist für Endodontologie</p>\n<p>Süderweg 3<br>24997 Wanderup</p>\n<p>Telefon: <a href=\"tel:+49460695200\">04606 95200</a><br>Telefax: 04606 952020<br>E-Mail: <a href=\"mailto:info@zahnarzt-wanderup.de\">info@zahnarzt-wanderup.de</a></p>\n<p>Umsatzsteuer-Identifikationsnummer: DE258961681</p>\n<h2>Berufsbezeichnung</h2>\n<p>Zahnarzt (Berufsbezeichnung verliehen in der Bundesrepublik Deutschland)</p>\n<h2>Zuständige Kammer</h2>\n<p>Zahnärztekammer Schleswig-Holstein<br>Westring 496, 24106 Kiel<br><a href=\"https://www.zahnaerzte-sh.de\" rel=\"noopener\" target=\"_blank\">www.zahnaerzte-sh.de</a></p>\n<h2>Zuständige Aufsichtsbehörde</h2>\n<p>Kassenzahnärztliche Vereinigung Schleswig-Holstein<br>Westring 498, 24106 Kiel<br><a href=\"https://www.kzv-sh.de\" rel=\"noopener\" target=\"_blank\">www.kzv-sh.de</a></p>\n<h2>Berufsrechtliche Regelungen</h2>\n<ul>\n<li>Heilberufekammergesetz Schleswig-Holstein</li>\n<li>Zahnheilkundegesetz</li>\n<li>Berufsordnung der Zahnärztekammer Schleswig-Holstein</li>\n<li>Gebührenordnung für Zahnärzte (GOZ)</li>\n</ul>\n<p>Die Regelungen finden Sie auf der Website der Zahnärztekammer Schleswig-Holstein unter „Wir über uns“ → „Die wichtigsten berufsrechtlichen Regelungen“.</p>\n<h2>Berufshaftpflichtversicherung</h2>\n<p>Generali Versicherung AG, 81731 München<br>Räumlicher Geltungsbereich: Deutschland</p>\n<h2>Verantwortlich für den Inhalt</h2>\n<p>Verantwortlich gemäß § 18 Abs. 2 Medienstaatsvertrag (MStV): Dr. Peter Hansen, Tyark Bühring, Anschrift wie oben.</p>\n<h2>Verbraucherstreitbeilegung</h2>\n<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>\n<h2>Bildnachweis</h2>\n<ul>\n<li>Praxis- und Teamfotos: <a href=\"https://www.torsten-paris.de/\" rel=\"noopener\" target=\"_blank\">Torsten Paris Fotografie</a></li>\n<li>Weitere Fotos: <a href=\"https://www.istockphoto.com/de\" rel=\"noopener\" target=\"_blank\">iStock</a> und Adobe Stock (ehemals Fotolia): #22611698 VRD, #76504703 Kzenon, #83858042 megaflopp, #151714352 REDPIXEL, #164015795 kei907, #164523164 oatawa, #170345275 viperagp, #180665784 amixstudio, #186132525 Jenny Sturm</li>\n</ul>"
+    }
+  ],
+  "team": [
+    {
+      "slug": "peter-hansen",
+      "name": "Dr. Peter Hansen",
+      "role": "Zahnarzt · Spezialist für Endodontie",
+      "group": "zahnaerzte",
+      "order": 1,
+      "since": 1992,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-50-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-50-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-50-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Dr. Peter Hansen in dunkelblauer Praxiskleidung mit Lupenbrille um den Hals, lächelnd."
+      },
+      "bio": "Dr. Peter Hansen hat die Praxis 1993 von seinem Vater übernommen. Seine Philosophie: das Übel an der Wurzel fassen – oberflächliche Beurteilungen sind nicht sein Credo. 2006 wurde er zum Spezialisten für Endodontie ernannt.",
+      "cv": [
+        {
+          "year": "1984",
+          "text": "Abitur in Flensburg"
+        },
+        {
+          "year": "1984–1985",
+          "text": "Studium der Betriebswirtschaftslehre in Kiel"
+        },
+        {
+          "year": "1986–1990",
+          "text": "Studium der Zahnmedizin in Göteborg (Schweden)"
+        },
+        {
+          "year": "1990–1991",
+          "text": "Assistenzzeit in Gällivare (Schweden)"
+        },
+        {
+          "year": "1991–1992",
+          "text": "Assistenzzeit in Wanderup"
+        },
+        {
+          "year": "1992",
+          "text": "Einstieg in die väterliche Praxis in Wanderup"
+        },
+        {
+          "year": "1993",
+          "text": "Praxisübernahme am 1. Juli 1993 als „Dr. Hansen & Partner“"
+        },
+        {
+          "year": "seit 1993",
+          "text": "Umfangreiche Weiterbildung in Prothetik, Parodontologie, Adhäsivtechnik, Vollkeramik und Endodontie"
+        },
+        {
+          "year": "1996–2003",
+          "text": "Europaweite Referententätigkeit zu Vollkeramik und Adhäsivtechnik für die schwedische Firma Nordiska Dental"
+        },
+        {
+          "year": "2001",
+          "text": "Promotion zum Dr. med. dent. in Parodontologie bei Prof. Dr. Thomas Kocher"
+        },
+        {
+          "year": "2006",
+          "text": "Ernennung zum Spezialisten für Endodontie"
+        }
+      ],
+      "why": "Da mein Vater Zahnarzt war, bin ich mit dem Thema Zahnmedizin groß geworden. Es gehört irgendwie schon immer zu meinem täglichen Leben. Da es auch noch ein faszinierender Beruf ist, war es irgendwie logisch für mich, Zahnmedizin zu studieren.",
+      "memberships": [
+        "Deutsche Gesellschaft für Zahn-, Mund- und Kieferheilkunde (DGZMK)",
+        "Deutsche Gesellschaft für Parodontologie (DGP)",
+        "Deutsche Gesellschaft für Endodontologie und zahnärztliche Traumatologie (DGET)",
+        "Dental School Studyclub",
+        "Dental Network"
+      ],
+      "focus": [
+        "Endodontie (Wurzelbehandlung)",
+        "Parodontologie",
+        "Vollkeramik",
+        "Adhäsivtechnik"
+      ]
+    },
+    {
+      "slug": "tyark-buehring",
+      "name": "Tyark Bühring",
+      "role": "Zahnarzt · Partner seit 2008",
+      "group": "zahnaerzte",
+      "order": 2,
+      "since": 2008,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-56-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-56-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-56-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Tyark Bühring mit grauem Bart in dunkelblauer Praxiskleidung, lächelnd."
+      },
+      "bio": "Tyark Bühring war Truppenzahnarzt in Kropp und hatte eine eigene Praxis in Flensburg, bevor er 2008 Partner in Wanderup wurde. In seiner Freizeit ist er Bundesliga-Schiedsrichter beim Deutschen Baseball- und Softball-Verband.",
+      "cv": [
+        {
+          "year": "1985",
+          "text": "Abitur in Syke bei Bremen"
+        },
+        {
+          "year": "1985–1988",
+          "text": "Freiwilliger Wehrdienst"
+        },
+        {
+          "year": "1988–1994",
+          "text": "Studium der Zahnmedizin in Kiel"
+        },
+        {
+          "year": "1994",
+          "text": "Approbation als Zahnarzt in Kiel"
+        },
+        {
+          "year": "1994–1998",
+          "text": "Truppenzahnarzt in Kropp"
+        },
+        {
+          "year": "1999–2007",
+          "text": "Niedergelassen in eigener Praxis in Flensburg"
+        },
+        {
+          "year": "seit 2008",
+          "text": "Partner der Praxis Dr. Hansen & Partner"
+        },
+        {
+          "year": "laufend",
+          "text": "Regelmäßige Weiterbildung in Prothetik, Parodontologie, Adhäsivtechnik, Vollkeramik und Implantologie"
+        }
+      ],
+      "why": "Schon als Kind wusste ich, dass ich Arzt werden will – war doch der Vater selber Chirurg. Nur die Fachrichtung war noch unklar. Auf jeden Fall sollte es etwas mit viel Kontakt zu den Patienten sein, aber genauso auch mit hohem Anspruch an die Fingerfertigkeit. Hinzu kam, dass ich als Patient selber viel Leid erfahren musste und unbedingt dafür sorgen wollte (… und immer noch will), dass meinen Patienten dieses erspart bleibt.",
+      "memberships": [],
+      "focus": [
+        "Prothetik",
+        "Implantologie",
+        "Parodontologie",
+        "Vollkeramik"
+      ]
+    },
+    {
+      "slug": "jesper-gruenberg",
+      "name": "Jesper Grünberg",
+      "role": "Zahnarzt · Partner seit 2025",
+      "group": "zahnaerzte",
+      "order": 3,
+      "since": 2021,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-52-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-52-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-52-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Jesper Grünberg in dunkelblauer Praxiskleidung mit Lupenbrille um den Hals, breit lächelnd."
+      },
+      "bio": "Jesper Grünberg ist Zahnarzt in vierter Generation. Nach Studium und zehn Jahren in Kopenhagen kam er 2021 als Assistenzzahnarzt nach Wanderup; seit Oktober 2025 ist er Partner der Praxis.",
+      "cv": [
+        {
+          "year": "2010",
+          "text": "Abitur in Flensburg"
+        },
+        {
+          "year": "2012–2016",
+          "text": "B.Sc. Biologie und Biotechnologie in Kopenhagen"
+        },
+        {
+          "year": "2016–2021",
+          "text": "B.Sc. und M.Sc. Zahnmedizin in Kopenhagen"
+        },
+        {
+          "year": "2021",
+          "text": "Assistenzzeit in Wanderup"
+        },
+        {
+          "year": "2021",
+          "text": "Zahnarzt in Teilzeit in Sønderborg (Dänemark)"
+        },
+        {
+          "year": "seit Oktober 2025",
+          "text": "Partner der Praxis"
+        }
+      ],
+      "why": "Eine gewisse familiäre Vorbelastung lässt sich als Zahnarzt in vierter Generation schwer leugnen. Jedoch war auch dies der Grund dafür, dass ich während der Schulzeit alles andere lieber wollte. Die Kombination aus Medizin und Handwerk hat mich trotzdem immer fasziniert, da nur wenige Berufe einem so vielfältige Kompetenzen abverlangen. Nach einigen Umwegen bin ich nun goldrichtig gelandet.",
+      "memberships": [],
+      "focus": []
+    },
+    {
+      "slug": "michaela-ernst-thoroee",
+      "name": "Michaela Ernst-Thoröe",
+      "role": "Zahnmedizinische Verwaltungsassistentin",
+      "group": "empfang",
+      "order": 1,
+      "since": 2009,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-15-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-15-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-15-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Michaela Ernst-Thoröe mit langen dunklen Haaren in dunklem Blazer, lächelnd."
+      },
+      "bio": "Ihre Ansprechpartnerin für Fragen zu Behandlungsablauf, Kostenplänen und Zuschüssen."
+    },
+    {
+      "slug": "kirsten-zemke-vogel",
+      "name": "Kirsten Zemke-Vogel",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "empfang",
+      "order": 2,
+      "since": 1993,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-04-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-04-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-04-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Kirsten Zemke-Vogel mit langen roten Haaren in dunklem Blazer, lächelnd."
+      }
+    },
+    {
+      "slug": "sabrina-volquardsen",
+      "name": "Sabrina Volquardsen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "empfang",
+      "order": 3,
+      "since": 1997,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-08-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-08-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-08-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Sabrina Volquardsen mit kurzen blonden Haaren in dunklem Blazer, lächelnd."
+      }
+    },
+    {
+      "slug": "katja-windzio",
+      "name": "Katja Windzio",
+      "role": "Buchhaltung",
+      "group": "empfang",
+      "order": 4,
+      "since": 1999,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-02-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-02-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-02-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Katja Windzio mit dunklen Haaren in schwarzem Blazer, lächelnd."
+      }
+    },
+    {
+      "slug": "nadja-schleuter",
+      "name": "Nadja Schleuter",
+      "role": "Zahnmedizinische Prophylaxeassistentin",
+      "group": "prophylaxe",
+      "order": 1,
+      "since": 2017,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-40-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-40-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-40-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Nadja Schleuter mit Brille und hochgesteckten Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "nicole-brodersen",
+      "name": "Nicole Brodersen",
+      "role": "Zahnmedizinische Prophylaxeassistentin",
+      "group": "prophylaxe",
+      "order": 2,
+      "since": 2016,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-14-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-14-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-14-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Nicole Brodersen mit kurzen blonden Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "kathrin-gutzeit",
+      "name": "Kathrin Gutzeit",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "prophylaxe",
+      "order": 3,
+      "since": 2004,
+      "photo": {
+        "src": "/media/2026_02_kathrin_gutzeit-1600.webp",
+        "srcSet": "/media/2026_02_kathrin_gutzeit-800.webp 800w, /media/2026_02_kathrin_gutzeit-1600.webp 1000w",
+        "width": 1000,
+        "height": 1000,
+        "alt": "Porträt von Kathrin Gutzeit mit blonden Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "christina-holthusen",
+      "name": "Christina Holthusen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "assistenz",
+      "order": 1,
+      "since": 2009,
+      "photo": {
+        "src": "/media/2026_01_Zahnarzt_Wanderup-28-1600.webp",
+        "srcSet": "/media/2026_01_Zahnarzt_Wanderup-28-800.webp 800w, /media/2026_01_Zahnarzt_Wanderup-28-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Christina Holthusen mit kurzen grauen Haaren und Brille in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "svenja-rabe",
+      "name": "Svenja Rabe",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "assistenz",
+      "order": 2,
+      "since": 2017,
+      "photo": {
+        "src": "/media/2026_02_svenja_rabe-1600.webp",
+        "srcSet": "/media/2026_02_svenja_rabe-800.webp 800w, /media/2026_02_svenja_rabe-1600.webp 1080w",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Porträt von Svenja Rabe mit Brille und rotbraunen Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "tinka-hansen",
+      "name": "Tinka Hansen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "assistenz",
+      "order": 3,
+      "since": 2025,
+      "photo": {
+        "src": "/media/2026_01_251020_Zahnarzt_Wanderup-25-1600.webp",
+        "srcSet": "/media/2026_01_251020_Zahnarzt_Wanderup-25-800.webp 800w, /media/2026_01_251020_Zahnarzt_Wanderup-25-1600.webp 1600w",
+        "width": 3072,
+        "height": 3072,
+        "alt": "Porträt von Tinka Hansen mit langen hellbraunen Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "hannah-gresch",
+      "name": "Hannah Gresch",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "assistenz",
+      "order": 4,
+      "since": 2025,
+      "photo": {
+        "src": "/media/2026_01_251020_Zahnarzt_Wanderup-23-1600.webp",
+        "srcSet": "/media/2026_01_251020_Zahnarzt_Wanderup-23-800.webp 800w, /media/2026_01_251020_Zahnarzt_Wanderup-23-1600.webp 1600w",
+        "width": 3072,
+        "height": 3072,
+        "alt": "Porträt von Hannah Gresch mit rotblonden, zurückgebundenen Haaren in grauer Praxiskleidung, lächelnd."
+      }
+    },
+    {
+      "slug": "imke-hansen",
+      "name": "Imke Hansen",
+      "role": "Zahntechnikerin",
+      "group": "labor",
+      "order": 1,
+      "since": 2002,
+      "photo": {
+        "src": "/media/2023_07_Zahnarzt-Wanderup-Flensburg-IMKE-HANSEN-1600.webp",
+        "srcSet": "/media/2023_07_Zahnarzt-Wanderup-Flensburg-IMKE-HANSEN-800.webp 500w, /media/2023_07_Zahnarzt-Wanderup-Flensburg-IMKE-HANSEN-1600.webp 500w",
+        "width": 500,
+        "height": 500,
+        "alt": "Porträt von Imke Hansen mit blonden Haaren in hellblauem Poloshirt, lächelnd."
+      }
+    },
+    {
+      "slug": "michael-arp",
+      "name": "Michael Arp",
+      "role": "Zahntechniker",
+      "group": "labor",
+      "order": 2,
+      "since": 2025,
+      "photo": {
+        "src": "/media/2026_01_251020_Zahnarzt_Wanderup-33-1600.webp",
+        "srcSet": "/media/2026_01_251020_Zahnarzt_Wanderup-33-800.webp 800w, /media/2026_01_251020_Zahnarzt_Wanderup-33-1600.webp 1600w",
+        "width": 3072,
+        "height": 3072,
+        "alt": "Porträt von Michael Arp mit kurzen grauen Haaren in dunkelblauem Poloshirt, lächelnd."
+      }
+    }
+  ],
+  "bookingReasons": [
+    {
+      "slug": "schmerzen",
+      "label": "Schmerzen oder Beschwerden",
+      "description": "Zahnschmerzen, Schwellung, abgebrochener Zahn oder verlorene Füllung",
+      "icon": "Zap",
+      "drFlexType": "Schmerzen und Beschwerden",
+      "audience": "alle",
+      "urgent": true,
+      "note": "Bei starken Schmerzen, Schwellung oder Fieber rufen Sie uns bitte direkt an – wir finden zeitnah einen Termin.",
+      "prepare": [
+        "Gesundheitskarte",
+        "Liste Ihrer Medikamente",
+        "Wenn vorhanden: Bonusheft"
+      ],
+      "order": 1
+    },
+    {
+      "slug": "kontrolle",
+      "label": "Kontrolle",
+      "description": "Die regelmäßige Vorsorgeuntersuchung – für Patientinnen und Patienten unserer Praxis",
+      "icon": "ClipboardCheck",
+      "drFlexType": "Kontrolle / Vorsorge - Bestandspatient",
+      "audience": "bestand",
+      "urgent": false,
+      "prepare": [
+        "Gesundheitskarte",
+        "Bonusheft für den Stempel"
+      ],
+      "order": 2
+    },
+    {
+      "slug": "pzr",
+      "label": "Professionelle Zahnreinigung",
+      "description": "Gründliche Reinigung durch unser Prophylaxe-Team – für Patientinnen und Patienten unserer Praxis",
+      "icon": "Sparkle",
+      "drFlexType": "Professionelle Zahnreinigung - Bestandspatient",
+      "audience": "bestand",
+      "urgent": false,
+      "note": "Die Termine für die Zahnreinigung sind gefragt. Buchen Sie am besten früh.",
+      "prepare": [
+        "Gesundheitskarte"
+      ],
+      "order": 3
+    },
+    {
+      "slug": "kinder",
+      "label": "Kinderprophylaxe",
+      "description": "Vorsorge für Kinder und Jugendliche von 6 bis 17 Jahren",
+      "icon": "Smile",
+      "drFlexType": "Kinderprophylaxe (6-17 Jahre)",
+      "audience": "kinder",
+      "urgent": false,
+      "note": "Für Kinder unter 6 Jahren vereinbaren Sie den Termin bitte telefonisch.",
+      "prepare": [
+        "Gesundheitskarte Ihres Kindes",
+        "Das Lieblingskuscheltier darf gern mitkommen"
+      ],
+      "order": 4
+    },
+    {
+      "slug": "neu",
+      "label": "Neu bei uns",
+      "description": "Erste Untersuchung und Kennenlernen für neue Patientinnen und Patienten",
+      "icon": "UserRoundPlus",
+      "drFlexType": "Vorsorge Neu-Patient",
+      "audience": "neu",
+      "urgent": false,
+      "prepare": [
+        "Gesundheitskarte",
+        "Ausgefüllter Anamnesebogen (zum Herunterladen unter Patientenservice)",
+        "Bonusheft und – wenn vorhanden – aktuelle Röntgenbilder",
+        "Liste Ihrer Medikamente"
+      ],
+      "order": 5
+    },
+    {
+      "slug": "zweitmeinung",
+      "label": "Zweitmeinung",
+      "description": "Sie haben einen Behandlungsvorschlag und möchten eine zweite Einschätzung",
+      "icon": "MessagesSquare",
+      "drFlexType": "Zweitmeinung",
+      "audience": "alle",
+      "urgent": false,
+      "prepare": [
+        "Heil- und Kostenplan oder Behandlungsvorschlag",
+        "Vorhandene Röntgenbilder und Befunde",
+        "Gesundheitskarte"
+      ],
+      "order": 6
+    }
+  ],
+  "toothRegions": [
+    {
+      "id": "oben-vorne",
+      "label": "Oben vorne",
+      "where": "Schneidezähne und Eckzähne im Oberkiefer",
+      "causes": [
+        {
+          "title": "Karies zwischen den Zähnen",
+          "text": "Beginnt oft unbemerkt in den Zwischenräumen und macht sich erst spät bemerkbar.",
+          "serviceSlug": "fuellungen"
+        },
+        {
+          "title": "Abgebrochene Ecke",
+          "text": "Kleine Defekte lassen sich meist mit zahnfarbenem Kunststoff oder Keramik ergänzen.",
+          "serviceSlug": "zahnersatz"
+        },
+        {
+          "title": "Empfindliche Zahnhälse",
+          "text": "Freiliegende Zahnhälse reagieren auf Kälte, Wärme oder Süßes.",
+          "serviceSlug": "prophylaxe"
+        },
+        {
+          "title": "Verfärbungen",
+          "text": "Kaffee, Tee oder ein abgestorbener Zahnnerv können Zähne dunkler wirken lassen.",
+          "serviceSlug": "bleaching"
+        }
+      ],
+      "hint": "Nach einem Unfall: Zahnstücke feucht aufbewahren (zum Beispiel in kalter Milch) und uns sofort anrufen."
+    },
+    {
+      "id": "oben-seitlich",
+      "label": "Oben seitlich",
+      "where": "kleine Backenzähne im Oberkiefer",
+      "causes": [
+        {
+          "title": "Karies oder alte Füllung",
+          "text": "Undichte Füllungsränder lassen Bakterien unter die Füllung.",
+          "serviceSlug": "fuellungen"
+        },
+        {
+          "title": "Riss im Zahn",
+          "text": "Kurzer, scharfer Schmerz beim Kauen kann auf einen Haarriss hindeuten.",
+          "serviceSlug": "cerec"
+        },
+        {
+          "title": "Druck aus der Kieferhöhle",
+          "text": "Bei Schnupfen können sich die oberen Backenzähne „mitschmerzend“ anfühlen."
+        }
+      ]
+    },
+    {
+      "id": "oben-hinten",
+      "label": "Oben hinten",
+      "where": "große Backenzähne und Weisheitszähne im Oberkiefer",
+      "causes": [
+        {
+          "title": "Entzündeter Zahnnerv",
+          "text": "Pochender Schmerz, der nachts stärker wird oder lange nach Kälte anhält.",
+          "serviceSlug": "wurzelbehandlung"
+        },
+        {
+          "title": "Tiefe Karies",
+          "text": "Große Backenzähne haben tiefe Furchen, in denen Karies leicht entsteht.",
+          "serviceSlug": "fuellungen"
+        },
+        {
+          "title": "Gebrochener Zahn oder Krone",
+          "text": "Stark gefüllte Zähne können brechen und brauchen oft eine Krone.",
+          "serviceSlug": "zahnersatz"
+        },
+        {
+          "title": "Weisheitszahn",
+          "text": "Druckgefühl oder Schwellung hinten im Kiefer. Wir sehen ihn uns an."
+        }
+      ]
+    },
+    {
+      "id": "unten-vorne",
+      "label": "Unten vorne",
+      "where": "Schneidezähne und Eckzähne im Unterkiefer",
+      "causes": [
+        {
+          "title": "Zahnstein",
+          "text": "Setzt sich besonders hinter den unteren Schneidezähnen an und reizt das Zahnfleisch.",
+          "serviceSlug": "prophylaxe"
+        },
+        {
+          "title": "Zahnfleischrückgang",
+          "text": "Längere Zähne und empfindliche Hälse können auf eine Parodontitis hinweisen.",
+          "serviceSlug": "parodontitis"
+        },
+        {
+          "title": "Lockere Zähne",
+          "text": "Ein Zeichen für Knochenabbau – bitte nicht abwarten.",
+          "serviceSlug": "parodontitis"
+        }
+      ],
+      "hint": "Nach einem Unfall: Zahnstücke feucht aufbewahren (zum Beispiel in kalter Milch) und uns sofort anrufen."
+    },
+    {
+      "id": "unten-seitlich",
+      "label": "Unten seitlich",
+      "where": "kleine Backenzähne im Unterkiefer",
+      "causes": [
+        {
+          "title": "Karies oder alte Füllung",
+          "text": "Häufigster Grund für Schmerzen bei Süßem oder Kälte.",
+          "serviceSlug": "fuellungen"
+        },
+        {
+          "title": "Keilförmige Defekte",
+          "text": "Starkes Putzen oder Knirschen kann den Zahnhals abtragen.",
+          "serviceSlug": "kiefergelenk"
+        },
+        {
+          "title": "Überempfindlichkeit",
+          "text": "Kurzer, ziehender Schmerz, der schnell wieder abklingt.",
+          "serviceSlug": "prophylaxe"
+        }
+      ]
+    },
+    {
+      "id": "unten-hinten",
+      "label": "Unten hinten",
+      "where": "große Backenzähne und Weisheitszähne im Unterkiefer",
+      "causes": [
+        {
+          "title": "Entzündeter Zahnnerv",
+          "text": "Anhaltender, pochender Schmerz, oft nachts. Eine Wurzelbehandlung kann den Zahn erhalten.",
+          "serviceSlug": "wurzelbehandlung"
+        },
+        {
+          "title": "Weisheitszahn",
+          "text": "Ein teilweise durchgebrochener Weisheitszahn kann sich entzünden und beim Öffnen schmerzen."
+        },
+        {
+          "title": "Zahnfleischtasche",
+          "text": "Tiefe Taschen an den Backenzähnen sind typisch für Parodontitis.",
+          "serviceSlug": "parodontitis"
+        },
+        {
+          "title": "Knirschen",
+          "text": "Pressen in der Nacht überlastet die Backenzähne und das Kiefergelenk.",
+          "serviceSlug": "kiefergelenk"
+        }
+      ]
+    },
+    {
+      "id": "zahnfleisch",
+      "label": "Zahnfleisch",
+      "where": "Zahnfleisch und Zahnhalteapparat",
+      "causes": [
+        {
+          "title": "Zahnfleischbluten",
+          "text": "Blutet es beim Putzen, ist das Zahnfleisch meist entzündet.",
+          "serviceSlug": "parodontitis"
+        },
+        {
+          "title": "Rückgang und lockere Zähne",
+          "text": "Kann auf eine Parodontitis hindeuten, die behandelt werden sollte.",
+          "serviceSlug": "parodontitis"
+        },
+        {
+          "title": "Druckstellen durch die Prothese",
+          "text": "Eine Prothese kann mit der Zeit nicht mehr gut sitzen. Wir passen sie an.",
+          "serviceSlug": "gutowski-prothesen"
+        },
+        {
+          "title": "Entzündung am Implantat",
+          "text": "Rötung oder Bluten am Implantat bitte zeitnah ansehen lassen.",
+          "serviceSlug": "zahnimplantat"
+        }
+      ]
+    },
+    {
+      "id": "kiefergelenk",
+      "label": "Kiefergelenk",
+      "where": "Gelenk vor dem Ohr, Kaumuskeln",
+      "causes": [
+        {
+          "title": "Knacken oder Reiben",
+          "text": "Geräusche beim Öffnen und Schließen des Mundes.",
+          "serviceSlug": "kiefergelenk"
+        },
+        {
+          "title": "Schmerzen beim Kauen",
+          "text": "Verspannte Kaumuskeln, oft mit Kopf- oder Nackenschmerzen am Morgen.",
+          "serviceSlug": "kiefergelenk"
+        },
+        {
+          "title": "Zähneknirschen",
+          "text": "Eine individuell angefertigte Aufbissschiene kann die Zähne schützen.",
+          "serviceSlug": "kiefergelenk"
+        }
+      ]
+    }
+  ],
+  "urgencyRules": [
+    {
+      "id": "schwellung-fieber",
+      "symptom": "Schwellung im Gesicht oder Hals mit Fieber, Atem- oder Schluckbeschwerden",
+      "level": "notfall",
+      "advice": "Bitte wählen Sie sofort 112 oder lassen Sie sich in eine Notaufnahme bringen."
+    },
+    {
+      "id": "blutung",
+      "symptom": "Blutung, die trotz 30 Minuten Druck auf ein sauberes Tuch nicht aufhört",
+      "level": "notfall",
+      "advice": "Rufen Sie uns sofort an. Außerhalb der Sprechzeiten den zahnärztlichen Notdienst oder 112."
+    },
+    {
+      "id": "unfall",
+      "symptom": "Zahn nach einem Sturz oder Schlag abgebrochen, gelockert oder ausgeschlagen",
+      "level": "heute",
+      "advice": "Zahnstücke feucht halten (kalte Milch) und uns sofort anrufen. Je schneller, desto besser."
+    },
+    {
+      "id": "pochend",
+      "symptom": "Starke, pochende Schmerzen, die nachts wecken oder mit Schmerzmitteln kaum nachlassen",
+      "level": "heute",
+      "advice": "Rufen Sie uns heute an. Wir finden einen Termin – auch wenn der Kalender voll aussieht."
+    },
+    {
+      "id": "schwellung-leicht",
+      "symptom": "Leichte Schwellung am Zahnfleisch ohne Fieber",
+      "level": "heute",
+      "advice": "Bitte rufen Sie uns heute an, damit wir die Entzündung früh ansehen können."
+    },
+    {
+      "id": "fuellung-weg",
+      "symptom": "Füllung oder Krone herausgefallen, kaum Schmerzen",
+      "level": "bald",
+      "advice": "Buchen Sie online einen Termin für „Schmerzen und Beschwerden“ in den nächsten Tagen. Krone aufbewahren und mitbringen."
+    },
+    {
+      "id": "empfindlich",
+      "symptom": "Empfindlich bei Kälte, Wärme oder Süßem",
+      "level": "termin",
+      "advice": "Das hat Zeit bis zur nächsten Kontrolle – buchen Sie gern online."
+    },
+    {
+      "id": "bluten",
+      "symptom": "Zahnfleischbluten beim Putzen",
+      "level": "termin",
+      "advice": "Vereinbaren Sie eine Kontrolle. Eine Zahnreinigung hilft oft schon viel."
+    }
+  ],
+  "festzuschuss": {
+    "periods": [
+      {
+        "validFrom": "2020-10-01",
+        "label": "Bewilligung bis 31. Dezember 2026",
+        "base": 60,
+        "bonus5": 70,
+        "bonus10": 75,
+        "hardship": 100
+      },
+      {
+        "validFrom": "2027-01-01",
+        "label": "Bewilligung ab 1. Januar 2027",
+        "base": 50,
+        "bonus5": 60,
+        "bonus10": 65,
+        "hardship": 100
+      }
+    ],
+    "exampleRegelversorgung": 1000,
+    "exampleLabel": "Rechenbeispiel: Die Regelversorgung für Ihren Befund kostet 1.000 €.",
+    "note": "Der Festzuschuss richtet sich nach dem Befund und der sogenannten Regelversorgung, nicht nach der Versorgung, die Sie wählen. Wie hoch Ihr Eigenanteil tatsächlich ist, steht erst im Heil- und Kostenplan, den wir vor jeder Behandlung für Sie erstellen und den Ihre Krankenkasse genehmigt. Für den 10-Jahres-Bonus gilt eine einmalige Lücke im Bonusheft in der Regel als unschädlich – fragen Sie im Zweifel Ihre Krankenkasse.",
+    "sources": [
+      {
+        "label": "dentolo: Gesundheitsreform und Zahnersatz",
+        "href": "https://www.dentolo.de/ratgeber/gesundheitsreform-zahnersatz/"
+      },
+      {
+        "label": "zahnzusatz.plus: Festzuschuss beim Zahnersatz",
+        "href": "https://zahnzusatz.plus/ratgeber/zahnersatz/festzuschuss/"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "title": "Anamnesebogen",
+      "description": "Fragen zu Ihrer Gesundheit. Gern schon zu Hause ausfüllen und zum ersten Termin mitbringen.",
+      "href": "/documents/Anamnese-zahnarzt-wanderup.pdf",
+      "meta": "PDF"
+    },
+    {
+      "title": "Begrüßungsformular für neue Patienten",
+      "description": "Die wichtigsten ersten Informationen zu Ihrer Person und Ihrer Versicherung.",
+      "href": "/documents/Begrueßungsformular-zahnarzt-wanderup.pdf",
+      "meta": "PDF"
+    }
+  ],
+  "patientServices": [
+    {
+      "title": "Online-Terminbuchung",
+      "text": "Freie Termine rund um die Uhr ansehen und buchen – ohne Registrierung, bestätigt per SMS-Code.",
+      "icon": "CalendarCheck"
+    },
+    {
+      "title": "Wir sprechen Ihre Sprache",
+      "text": "Wenn Sie Dänisch, Schwedisch, Norwegisch oder Englisch sprechen: Wir verstehen Sie in all diesen Sprachen.",
+      "icon": "Languages"
+    },
+    {
+      "title": "Recall-System",
+      "text": "Auf Wunsch erinnern wir Sie per SMS, Brief oder Telefon an die nächste Kontrolle oder Zahnreinigung. So bleibt Ihr Bonusheft lückenlos.",
+      "icon": "BellRing"
+    },
+    {
+      "title": "Erinnerungsservice",
+      "text": "Vor längeren Behandlungen rufen wir Sie am Vortag kurz an, damit Sie Ihren Kopf für anderes frei haben.",
+      "icon": "PhoneCall"
+    },
+    {
+      "title": "Beratung zu Kosten",
+      "text": "Unsere Praxismanagerin erstellt vor jedem Behandlungsabschnitt einen schriftlichen Kostenplan, klärt Zuschüsse von Krankenkasse und Beihilfe und stellt Ihnen Zahlungs- und Finanzierungsmöglichkeiten vor.",
+      "icon": "Calculator"
+    },
+    {
+      "title": "Auch nach der Rechnung für Sie da",
+      "text": "Wir kommunizieren mit Ihrer Versicherung, wenn es nach der Rechnungsstellung Fragen gibt.",
+      "icon": "FileCheck2"
+    }
+  ],
+  "roomGallery": [
+    {
+      "src": "/media/gallery_praxisraeume_1_Zahnarzt_Wanderup-82-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_1_Zahnarzt_Wanderup-82-800.webp 800w, /media/gallery_praxisraeume_1_Zahnarzt_Wanderup-82-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Die Praxis von außen: ein roter Klinkerbungalow mit Solardach, davor gepflasterte Parkplätze und herbstliche Bäume."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1-800.webp 800w, /media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1-1600.webp 1600w",
+      "width": 1800,
+      "height": 1200,
+      "alt": "Das Wartezimmer mit gemütlichen Sesseln, Teppich und großen Fenstern."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1-800.webp 800w, /media/gallery_praxisraeume_Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1-1600.webp 1600w",
+      "width": 1800,
+      "height": 1200,
+      "alt": "Heller Flur der Praxis mit Bildern an den Wänden und einer weißen Orchidee."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-72-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-72-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-72-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Behandlungszimmer mit blauem Behandlungsstuhl, Dentalmikroskop und Monitor, an der Wand ein farbenfrohes Bild, durch das Fenster Blick ins Grüne."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-73-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-73-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-73-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Behandlungszimmer mit blau-weißem Behandlungsstuhl vor einer grauen Wand mit großem abstraktem Bild in Blau- und Goldtönen."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-74-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-74-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-74-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Behandlungszimmer mit grauem Behandlungsstuhl und Mikroskop, an der grauen Wand ein Bild mit Orangen."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-75-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-75-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-75-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Nahaufnahme einer Behandlungseinheit mit Instrumenten und kleinem Bildschirm, im Hintergrund das Mikroskop."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-77-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-77-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-77-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Helles Behandlungszimmer mit braunem Behandlungsstuhl und einer Pflanze auf der Fensterbank."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-79-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-79-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-79-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Behandlungszimmer mit braunem Behandlungsstuhl, Behandlungseinheit und einem farbigen Gemälde an der Wand."
+    },
+    {
+      "src": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-84-1600.webp",
+      "srcSet": "/media/gallery_praxisraeume_Zahnarzt_Wanderup-84-800.webp 800w, /media/gallery_praxisraeume_Zahnarzt_Wanderup-84-1600.webp 1600w",
+      "width": 1620,
+      "height": 1080,
+      "alt": "Der Garten hinter der Praxis mit gepflegtem Rasen und einem großen, schirmförmig geschnittenen Baum."
+    },
+    {
+      "src": "/media/2026_01_250220_Zahnarzt_Wanderup_1920px-24-1600.webp",
+      "srcSet": "/media/2026_01_250220_Zahnarzt_Wanderup_1920px-24-800.webp 800w, /media/2026_01_250220_Zahnarzt_Wanderup_1920px-24-1600.webp 1600w",
+      "width": 1920,
+      "height": 1280,
+      "alt": "Der Eingangsbereich der Praxis mit Holzboden, gerahmten Bildern und Blick in den Flur."
+    }
+  ],
+  "labGallery": [
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-36-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-36-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-36-1600.webp 1280w",
+      "width": 1280,
+      "height": 1920,
+      "alt": "Die Zahntechniker Imke Hansen und Michael Arp stehen lachend nebeneinander im Labor."
+    },
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-12-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-12-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-12-1600.webp 1280w",
+      "width": 1280,
+      "height": 1920,
+      "alt": "Bildschirm mit dem 3D-Modell einer Zahnreihe in der CAD-Software."
+    },
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-39-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-39-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-39-1600.webp 1600w",
+      "width": 1920,
+      "height": 1280,
+      "alt": "Die Fräsmaschinen des Labors auf der Arbeitsplatte, darunter die inLab MC X5."
+    },
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-27-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-27-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-27-1600.webp 1280w",
+      "width": 1280,
+      "height": 1920,
+      "alt": "Nahaufnahme: Eine Hand hält eine Brücke aus Keramik mit einem Pinsel zur Charakterisierung."
+    },
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-17-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-17-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-17-1600.webp 1600w",
+      "width": 1920,
+      "height": 1280,
+      "alt": "Nahaufnahme einer Fräse, die einen Keramikrohling bearbeitet."
+    },
+    {
+      "src": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-26-1600.webp",
+      "srcSet": "/media/2026_01_250522_Zahnarzt_Wanderup_Labor-26-800.webp 800w, /media/2026_01_250522_Zahnarzt_Wanderup_Labor-26-1600.webp 1280w",
+      "width": 1280,
+      "height": 1920,
+      "alt": "Zahntechnikerin Imke Hansen prüft eine Arbeit unter der Lupenleuchte."
+    }
+  ]
+}

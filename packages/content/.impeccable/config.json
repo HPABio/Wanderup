@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "scripts/build.ts"
+        ],
+        "createdAt": "2026-11-28T17:08:41.856Z",
+        "reason": "Claude: false positive – line 94 is a regex string replacement that adds loading=lazy to markdown-rendered <img> tags, not a rendered image"
+      }
+    ]
+  }
+}

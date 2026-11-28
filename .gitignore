@@ -15,3 +15,6 @@ apps/cms/media/
 tools/crawler/.cache/
 # Playwright / QA output
 qa/output/
+# generated optimized media (rebuild with: bun run --cwd packages/content build)
+apps/web/public/media/
+apps/web/public/documents/

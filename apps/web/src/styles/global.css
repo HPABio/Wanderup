@@ -1,0 +1,294 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import '@fontsource-variable/familjen-grotesk';
+@import '@fontsource-variable/atkinson-hyperlegible-next';
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght-italic.css';
+
+/*
+ * Design tokens – see docs/DESIGN.md.
+ * Contrast (WCAG 2.x) of the text pairs used:
+ *   tiefsee/papier 16:1 · watt/papier 6.25:1 · watt/nebel 5.6:1 · watt/duene 4.98:1
+ *   kittel/duene 9.2:1 · papier/kittel 11.5:1 · papier/schiefer 9.3:1 · duene/schiefer 7.45:1
+ *   marsch/papier 6.0:1 · leuchtfeuer/papier 5.7:1 · papier/leuchtfeuer 5.7:1
+ *   input border #7d8a96 on papier 3.6:1 (non-text contrast ≥ 3:1)
+ */
+:root {
+  color-scheme: light;
+
+  /* brand palette */
+  --papier: #ffffff;
+  --nebel: #f0f3f5;
+  --duene: #ece5d5;
+  --duene-tief: #ddd3bd;
+  --schiefer: #3d4852;
+  --schiefer-tief: #2f3942;
+  --kittel: #1d3a5f;
+  --kittel-hell: #2c5282;
+  --tiefsee: #152235;
+  --watt: #55626e;
+  --backstein: #941a15;
+  --marsch: #21704c;
+  --marsch-hell: #e3f1e9;
+  --leuchtfeuer: #a84b00;
+  --leuchtfeuer-hell: #fbeedd;
+  --linie: #d9dfe4;
+
+  /* shadcn semantic tokens */
+  --background: var(--papier);
+  --foreground: var(--tiefsee);
+  --card: var(--papier);
+  --card-foreground: var(--tiefsee);
+  --popover: var(--papier);
+  --popover-foreground: var(--tiefsee);
+  --primary: var(--kittel);
+  --primary-foreground: var(--papier);
+  --secondary: var(--nebel);
+  --secondary-foreground: var(--tiefsee);
+  --muted: var(--nebel);
+  --muted-foreground: var(--watt);
+  --accent: var(--duene);
+  --accent-foreground: var(--kittel);
+  --destructive: #b42318;
+  --destructive-foreground: var(--papier);
+  --border: var(--linie);
+  --input: #7d8a96;
+  --ring: var(--kittel);
+  --radius: 0.625rem;
+
+  /* motion – see docs/DESIGN.md (100/150/200/300ms only) */
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-soft: cubic-bezier(0.7, 0, 0.84, 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-papier: var(--papier);
+  --color-nebel: var(--nebel);
+  --color-duene: var(--duene);
+  --color-duene-tief: var(--duene-tief);
+  --color-schiefer: var(--schiefer);
+  --color-schiefer-tief: var(--schiefer-tief);
+  --color-kittel: var(--kittel);
+  --color-kittel-hell: var(--kittel-hell);
+  --color-tiefsee: var(--tiefsee);
+  --color-watt: var(--watt);
+  --color-backstein: var(--backstein);
+  --color-marsch: var(--marsch);
+  --color-marsch-hell: var(--marsch-hell);
+  --color-leuchtfeuer: var(--leuchtfeuer);
+  --color-leuchtfeuer-hell: var(--leuchtfeuer-hell);
+  --color-linie: var(--linie);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.25rem;
+
+  --font-sans: 'Atkinson Hyperlegible Next Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Familjen Grotesk Variable', 'Atkinson Hyperlegible Next Variable', ui-sans-serif, sans-serif;
+
+  /* type scale (major third, 18px body) */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.55;
+  --text-base: 1.125rem;
+  --text-base--line-height: 1.6;
+  --text-lg: 1.375rem;
+  --text-lg--line-height: 1.45;
+  --text-xl: 1.75rem;
+  --text-xl--line-height: 1.25;
+  --text-2xl: 2.25rem;
+  --text-2xl--line-height: 1.15;
+  --text-3xl: 2.875rem;
+  --text-3xl--line-height: 1.08;
+  --text-4xl: 3.75rem;
+  --text-4xl--line-height: 1.02;
+
+  --container-prose: 68ch;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-background text-foreground font-sans text-base antialiased;
+    font-feature-settings: 'kern', 'liga';
+    text-rendering: optimizeLegibility;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-tiefsee;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    font-weight: 650;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  a {
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  /* one visible, high-contrast focus style for keyboard users everywhere */
+  :focus-visible {
+    outline: 3px solid var(--kittel);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--duene);
+  }
+  ::selection {
+    background: var(--duene);
+    color: var(--tiefsee);
+  }
+}
+
+@layer components {
+  /* long-form text rendered from the CMS / markdown */
+  .prose-praxis {
+    @apply text-base text-tiefsee;
+    max-width: var(--container-prose);
+  }
+  .prose-praxis > * + * {
+    margin-top: 1em;
+  }
+  .prose-praxis h2 {
+    @apply text-xl mt-12 mb-0;
+  }
+  .prose-praxis h3 {
+    @apply text-lg mt-8 mb-0;
+  }
+  .prose-praxis h2 + *,
+  .prose-praxis h3 + * {
+    margin-top: 0.6em;
+  }
+  .prose-praxis a {
+    @apply text-kittel underline decoration-kittel/40 hover:decoration-kittel;
+  }
+  .prose-praxis ul,
+  .prose-praxis ol {
+    padding-left: 1.3em;
+  }
+  .prose-praxis ul {
+    list-style: disc;
+  }
+  .prose-praxis ol {
+    list-style: decimal;
+  }
+  .prose-praxis li + li {
+    margin-top: 0.4em;
+  }
+  .prose-praxis li::marker {
+    color: var(--watt);
+  }
+  .prose-praxis strong {
+    font-weight: 650;
+  }
+  .prose-praxis blockquote {
+    @apply border-l-2 border-duene-tief pl-5 text-watt italic;
+  }
+  .prose-praxis img {
+    @apply rounded-2xl w-full h-auto;
+  }
+  .prose-praxis hr {
+    @apply my-10 border-linie;
+  }
+  .prose-praxis table {
+    @apply w-full text-sm border-collapse;
+  }
+  .prose-praxis th,
+  .prose-praxis td {
+    @apply border-b border-linie py-2 pr-4 text-left align-top;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    width: 100%;
+    max-width: 78rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 48rem) {
+    .container-page {
+      padding-inline: 2rem;
+    }
+  }
+  .section-y {
+    padding-block: 4rem;
+  }
+  @media (min-width: 64rem) {
+    .section-y {
+      padding-block: 6rem;
+    }
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* The one orchestrated motion moment: the tooth mark draws itself on first load. */
+@keyframes tooth-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.tooth-draw-mask path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tooth-draw .tooth-draw-mask path {
+    animation: tooth-draw 900ms var(--ease-out-soft) 150ms both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+  }
+}
