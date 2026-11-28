@@ -69,6 +69,15 @@ export interface Config {
   collections: {
     users: User;
     media: Media;
+    services: Service;
+    team: Team;
+    posts: Post;
+    pages: Page;
+    'booking-reasons': BookingReason;
+    'tooth-regions': ToothRegion;
+    'urgency-rules': UrgencyRule;
+    documents: Document;
+    messages: Message;
     'payload-kv': PayloadKv;
     'payload-locked-documents': PayloadLockedDocument;
     'payload-preferences': PayloadPreference;
@@ -78,17 +87,46 @@ export interface Config {
   collectionsSelect: {
     users: UsersSelect<false> | UsersSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
+    services: ServicesSelect<false> | ServicesSelect<true>;
+    team: TeamSelect<false> | TeamSelect<true>;
+    posts: PostsSelect<false> | PostsSelect<true>;
+    pages: PagesSelect<false> | PagesSelect<true>;
+    'booking-reasons': BookingReasonsSelect<false> | BookingReasonsSelect<true>;
+    'tooth-regions': ToothRegionsSelect<false> | ToothRegionsSelect<true>;
+    'urgency-rules': UrgencyRulesSelect<false> | UrgencyRulesSelect<true>;
+    documents: DocumentsSelect<false> | DocumentsSelect<true>;
+    messages: MessagesSelect<false> | MessagesSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
     'payload-locked-documents': PayloadLockedDocumentsSelect<false> | PayloadLockedDocumentsSelect<true>;
     'payload-preferences': PayloadPreferencesSelect<false> | PayloadPreferencesSelect<true>;
     'payload-migrations': PayloadMigrationsSelect<false> | PayloadMigrationsSelect<true>;
   };
   db: {
-    defaultIDType: string;
+    defaultIDType: number;
   };
   fallbackLocale: null;
-  globals: {};
-  globalsSelect: {};
+  globals: {
+    practice: Practice;
+    hours: Hour;
+    emergency: Emergency;
+    announcement: Announcement;
+    home: Home;
+    navigation: Navigation;
+    festzuschuss: Festzuschuss;
+    'patient-services': PatientService;
+    galleries: Gallery;
+  };
+  globalsSelect: {
+    practice: PracticeSelect<false> | PracticeSelect<true>;
+    hours: HoursSelect<false> | HoursSelect<true>;
+    emergency: EmergencySelect<false> | EmergencySelect<true>;
+    announcement: AnnouncementSelect<false> | AnnouncementSelect<true>;
+    home: HomeSelect<false> | HomeSelect<true>;
+    navigation: NavigationSelect<false> | NavigationSelect<true>;
+    festzuschuss: FestzuschussSelect<false> | FestzuschussSelect<true>;
+    'patient-services': PatientServicesSelect<false> | PatientServicesSelect<true>;
+    galleries: GalleriesSelect<false> | GalleriesSelect<true>;
+  };
   locale: null;
   widgets: {
     collections: CollectionsWidget;
@@ -122,7 +160,9 @@ export interface UserAuthOperations {
  * via the `definition` "users".
  */
 export interface User {
-  id: string;
+  id: number;
+  name?: string | null;
+  role: 'admin' | 'redaktion';
   updatedAt: string;
   createdAt: string;
   email: string;
@@ -148,8 +188,323 @@ export interface User {
  * via the `definition` "media".
  */
 export interface Media {
-  id: string;
+  id: number;
+  /**
+   * Beschreiben Sie, was zu sehen ist – für Menschen, die das Bild nicht sehen können. Pflichtfeld für die Barrierefreiheit.
+   */
   alt: string;
+  caption?: string | null;
+  updatedAt: string;
+  createdAt: string;
+  url?: string | null;
+  thumbnailURL?: string | null;
+  filename?: string | null;
+  mimeType?: string | null;
+  filesize?: number | null;
+  width?: number | null;
+  height?: number | null;
+  focalX?: number | null;
+  focalY?: number | null;
+  sizes?: {
+    thumbnail?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+    card?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+    hero?: {
+      url?: string | null;
+      width?: number | null;
+      height?: number | null;
+      mimeType?: string | null;
+      filesize?: number | null;
+      filename?: string | null;
+    };
+  };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "services".
+ */
+export interface Service {
+  id: number;
+  title: string;
+  menuTitle?: string | null;
+  /**
+   * Teil der Web-Adresse, nur Kleinbuchstaben und Bindestriche, z. B. „wurzelbehandlung“.
+   */
+  slug: string;
+  category: 'vorsorge' | 'erhalt' | 'ersatz' | 'diagnostik';
+  order?: number | null;
+  /**
+   * Für Übersichten und Suchmaschinen, höchstens 160 Zeichen empfohlen.
+   */
+  summary: string;
+  intro?: string | null;
+  body?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  bodyHtml?: string | null;
+  image?: (number | null) | Media;
+  bookingReason?: ('schmerzen' | 'kontrolle' | 'pzr' | 'kinder' | 'neu' | 'zweitmeinung') | null;
+  related?: (number | Service)[] | null;
+  facts?:
+    | {
+        label: string;
+        value: string;
+        id?: string | null;
+      }[]
+    | null;
+  faq?:
+    | {
+        q: string;
+        a?: {
+          root: {
+            type: string;
+            children: {
+              type: any;
+              version: number;
+              [k: string]: unknown;
+            }[];
+            direction: ('ltr' | 'rtl') | null;
+            format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+            indent: number;
+            version: number;
+          };
+          [k: string]: unknown;
+        } | null;
+        aHtml?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  legacyUrl?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "team".
+ */
+export interface Team {
+  id: number;
+  name: string;
+  /**
+   * Teil der Web-Adresse, nur Kleinbuchstaben und Bindestriche, z. B. „wurzelbehandlung“.
+   */
+  slug: string;
+  role: string;
+  group: 'zahnaerzte' | 'empfang' | 'prophylaxe' | 'assistenz' | 'labor';
+  order?: number | null;
+  since?: number | null;
+  photo?: (number | null) | Media;
+  bio?: string | null;
+  cv?:
+    | {
+        year?: string | null;
+        text?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  why?: string | null;
+  memberships?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  focus?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts".
+ */
+export interface Post {
+  id: number;
+  title: string;
+  /**
+   * Teil der Web-Adresse, nur Kleinbuchstaben und Bindestriche, z. B. „wurzelbehandlung“.
+   */
+  slug: string;
+  date: string;
+  category?: ('praxis' | 'ratgeber') | null;
+  outdated?: boolean | null;
+  excerpt: string;
+  cover?: (number | null) | Media;
+  body?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  bodyHtml?: string | null;
+  legacyUrl?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Impressum, Datenschutz, Barrierefreiheit und weitere einfache Seiten.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages".
+ */
+export interface Page {
+  id: number;
+  title: string;
+  /**
+   * Teil der Web-Adresse, nur Kleinbuchstaben und Bindestriche, z. B. „wurzelbehandlung“.
+   */
+  slug: string;
+  intro?: string | null;
+  body?: {
+    root: {
+      type: string;
+      children: {
+        type: any;
+        version: number;
+        [k: string]: unknown;
+      }[];
+      direction: ('ltr' | 'rtl') | null;
+      format: 'left' | 'start' | 'center' | 'right' | 'end' | 'justify' | '';
+      indent: number;
+      version: number;
+    };
+    [k: string]: unknown;
+  } | null;
+  bodyHtml?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "booking-reasons".
+ */
+export interface BookingReason {
+  id: number;
+  label: string;
+  slug: 'schmerzen' | 'kontrolle' | 'pzr' | 'kinder' | 'neu' | 'zweitmeinung';
+  order?: number | null;
+  description: string;
+  icon?:
+    | (
+        | 'Zap'
+        | 'ClipboardCheck'
+        | 'Sparkle'
+        | 'Smile'
+        | 'UserRoundPlus'
+        | 'MessagesSquare'
+        | 'CalendarCheck'
+        | 'Languages'
+        | 'BellRing'
+        | 'PhoneCall'
+        | 'Calculator'
+        | 'FileCheck2'
+      )
+    | null;
+  drFlexType: string;
+  audience?: ('alle' | 'bestand' | 'neu' | 'kinder') | null;
+  urgent?: boolean | null;
+  note?: string | null;
+  prepare?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * Texte für „Wo tut’s weh?“. Bitte vorsichtig formulieren – keine Diagnosen.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tooth-regions".
+ */
+export interface ToothRegion {
+  id: number;
+  label: string;
+  regionId:
+    | 'oben-vorne'
+    | 'oben-seitlich'
+    | 'oben-hinten'
+    | 'unten-vorne'
+    | 'unten-seitlich'
+    | 'unten-hinten'
+    | 'zahnfleisch'
+    | 'kiefergelenk';
+  where?: string | null;
+  causes?:
+    | {
+        title: string;
+        text: string;
+        service?: (number | null) | Service;
+        id?: string | null;
+      }[]
+    | null;
+  hint?: string | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "urgency-rules".
+ */
+export interface UrgencyRule {
+  id: number;
+  symptom: string;
+  ruleId: string;
+  level: 'notfall' | 'heute' | 'bald' | 'termin';
+  advice: string;
+  order?: number | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "documents".
+ */
+export interface Document {
+  id: number;
+  title: string;
+  description?: string | null;
+  showOnServicePage?: boolean | null;
   updatedAt: string;
   createdAt: string;
   url?: string | null;
@@ -164,10 +519,26 @@ export interface Media {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "messages".
+ */
+export interface Message {
+  id: number;
+  name: string;
+  email: string;
+  phone?: string | null;
+  subject?: string | null;
+  message: string;
+  consent: boolean;
+  done?: boolean | null;
+  updatedAt: string;
+  createdAt: string;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "payload-kv".
  */
 export interface PayloadKv {
-  id: string;
+  id: number;
   key: string;
   data:
     | {
@@ -184,20 +555,56 @@ export interface PayloadKv {
  * via the `definition` "payload-locked-documents".
  */
 export interface PayloadLockedDocument {
-  id: string;
+  id: number;
   document?:
     | ({
         relationTo: 'users';
-        value: string | User;
+        value: number | User;
       } | null)
     | ({
         relationTo: 'media';
-        value: string | Media;
+        value: number | Media;
+      } | null)
+    | ({
+        relationTo: 'services';
+        value: number | Service;
+      } | null)
+    | ({
+        relationTo: 'team';
+        value: number | Team;
+      } | null)
+    | ({
+        relationTo: 'posts';
+        value: number | Post;
+      } | null)
+    | ({
+        relationTo: 'pages';
+        value: number | Page;
+      } | null)
+    | ({
+        relationTo: 'booking-reasons';
+        value: number | BookingReason;
+      } | null)
+    | ({
+        relationTo: 'tooth-regions';
+        value: number | ToothRegion;
+      } | null)
+    | ({
+        relationTo: 'urgency-rules';
+        value: number | UrgencyRule;
+      } | null)
+    | ({
+        relationTo: 'documents';
+        value: number | Document;
+      } | null)
+    | ({
+        relationTo: 'messages';
+        value: number | Message;
       } | null);
   globalSlug?: string | null;
   user: {
     relationTo: 'users';
-    value: string | User;
+    value: number | User;
   };
   updatedAt: string;
   createdAt: string;
@@ -207,10 +614,10 @@ export interface PayloadLockedDocument {
  * via the `definition` "payload-preferences".
  */
 export interface PayloadPreference {
-  id: string;
+  id: number;
   user: {
     relationTo: 'users';
-    value: string | User;
+    value: number | User;
   };
   key?: string | null;
   value?:
@@ -230,7 +637,7 @@ export interface PayloadPreference {
  * via the `definition` "payload-migrations".
  */
 export interface PayloadMigration {
-  id: string;
+  id: number;
   name?: string | null;
   batch?: number | null;
   updatedAt: string;
@@ -241,6 +648,8 @@ export interface PayloadMigration {
  * via the `definition` "users_select".
  */
 export interface UsersSelect<T extends boolean = true> {
+  name?: T;
+  role?: T;
   updatedAt?: T;
   createdAt?: T;
   email?: T;
@@ -265,6 +674,7 @@ export interface UsersSelect<T extends boolean = true> {
  */
 export interface MediaSelect<T extends boolean = true> {
   alt?: T;
+  caption?: T;
   updatedAt?: T;
   createdAt?: T;
   url?: T;
@@ -276,6 +686,234 @@ export interface MediaSelect<T extends boolean = true> {
   height?: T;
   focalX?: T;
   focalY?: T;
+  sizes?:
+    | T
+    | {
+        thumbnail?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        card?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+        hero?:
+          | T
+          | {
+              url?: T;
+              width?: T;
+              height?: T;
+              mimeType?: T;
+              filesize?: T;
+              filename?: T;
+            };
+      };
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "services_select".
+ */
+export interface ServicesSelect<T extends boolean = true> {
+  title?: T;
+  menuTitle?: T;
+  slug?: T;
+  category?: T;
+  order?: T;
+  summary?: T;
+  intro?: T;
+  body?: T;
+  bodyHtml?: T;
+  image?: T;
+  bookingReason?: T;
+  related?: T;
+  facts?:
+    | T
+    | {
+        label?: T;
+        value?: T;
+        id?: T;
+      };
+  faq?:
+    | T
+    | {
+        q?: T;
+        a?: T;
+        aHtml?: T;
+        id?: T;
+      };
+  legacyUrl?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "team_select".
+ */
+export interface TeamSelect<T extends boolean = true> {
+  name?: T;
+  slug?: T;
+  role?: T;
+  group?: T;
+  order?: T;
+  since?: T;
+  photo?: T;
+  bio?: T;
+  cv?:
+    | T
+    | {
+        year?: T;
+        text?: T;
+        id?: T;
+      };
+  why?: T;
+  memberships?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  focus?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "posts_select".
+ */
+export interface PostsSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  date?: T;
+  category?: T;
+  outdated?: T;
+  excerpt?: T;
+  cover?: T;
+  body?: T;
+  bodyHtml?: T;
+  legacyUrl?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "pages_select".
+ */
+export interface PagesSelect<T extends boolean = true> {
+  title?: T;
+  slug?: T;
+  intro?: T;
+  body?: T;
+  bodyHtml?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "booking-reasons_select".
+ */
+export interface BookingReasonsSelect<T extends boolean = true> {
+  label?: T;
+  slug?: T;
+  order?: T;
+  description?: T;
+  icon?: T;
+  drFlexType?: T;
+  audience?: T;
+  urgent?: T;
+  note?: T;
+  prepare?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tooth-regions_select".
+ */
+export interface ToothRegionsSelect<T extends boolean = true> {
+  label?: T;
+  regionId?: T;
+  where?: T;
+  causes?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        service?: T;
+        id?: T;
+      };
+  hint?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "urgency-rules_select".
+ */
+export interface UrgencyRulesSelect<T extends boolean = true> {
+  symptom?: T;
+  ruleId?: T;
+  level?: T;
+  advice?: T;
+  order?: T;
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "documents_select".
+ */
+export interface DocumentsSelect<T extends boolean = true> {
+  title?: T;
+  description?: T;
+  showOnServicePage?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  url?: T;
+  thumbnailURL?: T;
+  filename?: T;
+  mimeType?: T;
+  filesize?: T;
+  width?: T;
+  height?: T;
+  focalX?: T;
+  focalY?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "messages_select".
+ */
+export interface MessagesSelect<T extends boolean = true> {
+  name?: T;
+  email?: T;
+  phone?: T;
+  subject?: T;
+  message?: T;
+  consent?: T;
+  done?: T;
+  updatedAt?: T;
+  createdAt?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
@@ -316,6 +954,573 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
   batch?: T;
   updatedAt?: T;
   createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "practice".
+ */
+export interface Practice {
+  id: number;
+  name: string;
+  shortName: string;
+  legalName: string;
+  specialization?: string | null;
+  tagline?: string | null;
+  foundedYear?: number | null;
+  employees?: number | null;
+  address: {
+    street: string;
+    postalCode: string;
+    city: string;
+    region?: string | null;
+    country?: string | null;
+  };
+  geo?: {
+    lat?: number | null;
+    lng?: number | null;
+  };
+  phone: {
+    display: string;
+    e164: string;
+  };
+  fax: {
+    display: string;
+    e164: string;
+  };
+  email: string;
+  social?:
+    | {
+        network: 'facebook' | 'instagram';
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
+  languages?:
+    | {
+        value?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  certification?: string | null;
+  parking?: string | null;
+  accessibility?: string | null;
+  booking: {
+    profileUrl: string;
+    /**
+     * Nur ausfüllen, wenn Dr. Flex ein Skript für Websites ohne WordPress bereitstellt.
+     */
+    embedScriptUrl?: string | null;
+    mode?: ('link' | 'embed') | null;
+    consentNote: string;
+  };
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Änderungen erscheinen sofort auf der Website – auch im Hinweis „Jetzt geöffnet“.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "hours".
+ */
+export interface Hour {
+  id: number;
+  weekly?:
+    | {
+        day: '0' | '1' | '2' | '3' | '4' | '5' | '6';
+        open?: boolean | null;
+        from?: string | null;
+        to?: string | null;
+        from2?: string | null;
+        to2?: string | null;
+        note?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  /**
+   * Zum Beispiel Praxisurlaub, Brückentage oder Fortbildungen. Gesetzliche Feiertage in Schleswig-Holstein sind automatisch berücksichtigt.
+   */
+  exceptions?:
+    | {
+        from: string;
+        to: string;
+        label: string;
+        closed?: boolean | null;
+        opens?: string | null;
+        closes?: string | null;
+        id?: string | null;
+      }[]
+    | null;
+  closedOnPublicHolidays?: boolean | null;
+  note?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "emergency".
+ */
+export interface Emergency {
+  id: number;
+  title: string;
+  description: string;
+  phone: {
+    display: string;
+    e164: string;
+  };
+  url?: string | null;
+  hint?: string | null;
+  lifeThreatening?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Ein Hinweis ganz oben auf jeder Seite, z. B. zu Praxisurlaub.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "announcement".
+ */
+export interface Announcement {
+  id: number;
+  enabled?: boolean | null;
+  tone?: ('info' | 'wichtig') | null;
+  text?: string | null;
+  link?: {
+    label?: string | null;
+    href?: string | null;
+  };
+  showFrom?: string | null;
+  showUntil?: string | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "home".
+ */
+export interface Home {
+  id: number;
+  heroTitle: string;
+  heroText: string;
+  heroImage?: (number | null) | Media;
+  reasonsTitle?: string | null;
+  servicesTitle?: string | null;
+  servicesIntro?: string | null;
+  highlights?:
+    | {
+        title: string;
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  storyTitle?: string | null;
+  storyText?: string | null;
+  storyImage?: (number | null) | Media;
+  timeline?:
+    | {
+        year: string;
+        title: string;
+        text: string;
+        id?: string | null;
+      }[]
+    | null;
+  teamTitle?: string | null;
+  teamText?: string | null;
+  teamImage?: (number | null) | Media;
+  labTitle?: string | null;
+  labText?: string | null;
+  labImage?: (number | null) | Media;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Hauptmenü und Fußzeile. Das Leistungen-Menü wird automatisch aus den Leistungen erzeugt.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "navigation".
+ */
+export interface Navigation {
+  id: number;
+  main?:
+    | {
+        label: string;
+        href: string;
+        children?:
+          | {
+              label: string;
+              href: string;
+              description?: string | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  footer?:
+    | {
+        title: string;
+        links?:
+          | {
+              label: string;
+              href: string;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * Prozentsätze für den Festzuschuss-Check. Bei Gesetzesänderungen hier einen neuen Zeitraum ergänzen.
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "festzuschuss".
+ */
+export interface Festzuschuss {
+  id: number;
+  periods?:
+    | {
+        validFrom: string;
+        label: string;
+        base: number;
+        bonus5: number;
+        bonus10: number;
+        hardship: number;
+        id?: string | null;
+      }[]
+    | null;
+  exampleRegelversorgung?: number | null;
+  exampleLabel?: string | null;
+  note?: string | null;
+  sources?:
+    | {
+        label: string;
+        href: string;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "patient-services".
+ */
+export interface PatientService {
+  id: number;
+  items?:
+    | {
+        title: string;
+        text: string;
+        icon?:
+          | (
+              | 'Zap'
+              | 'ClipboardCheck'
+              | 'Sparkle'
+              | 'Smile'
+              | 'UserRoundPlus'
+              | 'MessagesSquare'
+              | 'CalendarCheck'
+              | 'Languages'
+              | 'BellRing'
+              | 'PhoneCall'
+              | 'Calculator'
+              | 'FileCheck2'
+            )
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "galleries".
+ */
+export interface Gallery {
+  id: number;
+  rooms?: (number | Media)[] | null;
+  lab?: (number | Media)[] | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "practice_select".
+ */
+export interface PracticeSelect<T extends boolean = true> {
+  name?: T;
+  shortName?: T;
+  legalName?: T;
+  specialization?: T;
+  tagline?: T;
+  foundedYear?: T;
+  employees?: T;
+  address?:
+    | T
+    | {
+        street?: T;
+        postalCode?: T;
+        city?: T;
+        region?: T;
+        country?: T;
+      };
+  geo?:
+    | T
+    | {
+        lat?: T;
+        lng?: T;
+      };
+  phone?:
+    | T
+    | {
+        display?: T;
+        e164?: T;
+      };
+  fax?:
+    | T
+    | {
+        display?: T;
+        e164?: T;
+      };
+  email?: T;
+  social?:
+    | T
+    | {
+        network?: T;
+        url?: T;
+        id?: T;
+      };
+  languages?:
+    | T
+    | {
+        value?: T;
+        id?: T;
+      };
+  certification?: T;
+  parking?: T;
+  accessibility?: T;
+  booking?:
+    | T
+    | {
+        profileUrl?: T;
+        embedScriptUrl?: T;
+        mode?: T;
+        consentNote?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "hours_select".
+ */
+export interface HoursSelect<T extends boolean = true> {
+  weekly?:
+    | T
+    | {
+        day?: T;
+        open?: T;
+        from?: T;
+        to?: T;
+        from2?: T;
+        to2?: T;
+        note?: T;
+        id?: T;
+      };
+  exceptions?:
+    | T
+    | {
+        from?: T;
+        to?: T;
+        label?: T;
+        closed?: T;
+        opens?: T;
+        closes?: T;
+        id?: T;
+      };
+  closedOnPublicHolidays?: T;
+  note?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "emergency_select".
+ */
+export interface EmergencySelect<T extends boolean = true> {
+  title?: T;
+  description?: T;
+  phone?:
+    | T
+    | {
+        display?: T;
+        e164?: T;
+      };
+  url?: T;
+  hint?: T;
+  lifeThreatening?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "announcement_select".
+ */
+export interface AnnouncementSelect<T extends boolean = true> {
+  enabled?: T;
+  tone?: T;
+  text?: T;
+  link?:
+    | T
+    | {
+        label?: T;
+        href?: T;
+      };
+  showFrom?: T;
+  showUntil?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "home_select".
+ */
+export interface HomeSelect<T extends boolean = true> {
+  heroTitle?: T;
+  heroText?: T;
+  heroImage?: T;
+  reasonsTitle?: T;
+  servicesTitle?: T;
+  servicesIntro?: T;
+  highlights?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  storyTitle?: T;
+  storyText?: T;
+  storyImage?: T;
+  timeline?:
+    | T
+    | {
+        year?: T;
+        title?: T;
+        text?: T;
+        id?: T;
+      };
+  teamTitle?: T;
+  teamText?: T;
+  teamImage?: T;
+  labTitle?: T;
+  labText?: T;
+  labImage?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "navigation_select".
+ */
+export interface NavigationSelect<T extends boolean = true> {
+  main?:
+    | T
+    | {
+        label?: T;
+        href?: T;
+        children?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              description?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  footer?:
+    | T
+    | {
+        title?: T;
+        links?:
+          | T
+          | {
+              label?: T;
+              href?: T;
+              id?: T;
+            };
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "festzuschuss_select".
+ */
+export interface FestzuschussSelect<T extends boolean = true> {
+  periods?:
+    | T
+    | {
+        validFrom?: T;
+        label?: T;
+        base?: T;
+        bonus5?: T;
+        bonus10?: T;
+        hardship?: T;
+        id?: T;
+      };
+  exampleRegelversorgung?: T;
+  exampleLabel?: T;
+  note?: T;
+  sources?:
+    | T
+    | {
+        label?: T;
+        href?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "patient-services_select".
+ */
+export interface PatientServicesSelect<T extends boolean = true> {
+  items?:
+    | T
+    | {
+        title?: T;
+        text?: T;
+        icon?: T;
+        id?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "galleries_select".
+ */
+export interface GalleriesSelect<T extends boolean = true> {
+  rooms?: T;
+  lab?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema

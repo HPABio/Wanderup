@@ -7,6 +7,7 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  transpilePackages: ['@wanderup/content'],
   images: {
     localPatterns: [
       {
@@ -24,7 +25,8 @@ const nextConfig: NextConfig = {
     return webpackConfig
   },
   turbopack: {
-    root: path.resolve(dirname),
+    // monorepo: next is hoisted to the repository root node_modules
+    root: path.resolve(dirname, '../..'),
   },
 }
 
