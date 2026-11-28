@@ -9,6 +9,7 @@ import type {
   Img,
   NavItem,
   Post,
+  Practice,
   Service,
   TeamMember,
   ToothRegion,
@@ -81,7 +82,7 @@ export async function fetchFromCms(baseUrl: string): Promise<ContentBundle> {
         languages: strings(practice.languages),
         social: practice.social ?? [],
         booking: { provider: 'drflex', ...practice.booking },
-      }),
+      }) as unknown as Practice,
       hours: {
         weekly: (hours.weekly ?? []).map(
           (d: Doc): DayHours => clean({ day: Number(d.day) as Weekday, open: !!d.open, from: d.from, to: d.to, from2: d.from2, to2: d.to2, note: d.note }),
@@ -167,7 +168,7 @@ export async function fetchFromCms(baseUrl: string): Promise<ContentBundle> {
           focus: strings(m.focus),
         }),
     ),
-    bookingReasons: reasons.map((r): BookingReason => clean({ ...r, prepare: strings(r.prepare), urgent: !!r.urgent, order: r.order ?? 0 })),
+    bookingReasons: reasons.map((r) => clean({ ...r, prepare: strings(r.prepare), urgent: !!r.urgent, order: r.order ?? 0 }) as unknown as BookingReason),
     toothRegions: regions.map(
       (r): ToothRegion =>
         clean({

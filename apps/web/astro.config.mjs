@@ -2,7 +2,6 @@
 import { defineConfig } from 'astro/config'
 import react from '@astrojs/react'
 import node from '@astrojs/node'
-import sitemap from '@astrojs/sitemap'
 import tailwindcss from '@tailwindcss/vite'
 import { legacyRedirects } from '../../packages/content/src/redirects.ts'
 
@@ -13,7 +12,8 @@ export default defineConfig({
   output: 'server',
   adapter: node({ mode: 'standalone' }),
   trailingSlash: 'ignore',
-  integrations: [react(), sitemap({ filter: (page) => !page.includes('/api/') })],
+  // sitemap.xml and robots.txt are generated from the content (src/pages/sitemap.xml.ts)
+  integrations: [react()],
   redirects: Object.fromEntries(
     Object.entries(legacyRedirects).map(([from, to]) => [from, { status: 301, destination: to }]),
   ),

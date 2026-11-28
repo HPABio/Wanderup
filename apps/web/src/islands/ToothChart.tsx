@@ -32,7 +32,10 @@ const levelInfo: Record<UrgencyRule['level'], { label: string; rank: number; cls
   termin: { label: 'Beim nächsten Termin', rank: 1, cls: 'bg-marsch-hell text-tiefsee' },
 }
 
-export default function ToothChart({ regions, urgencyRules, services, phone, emergency, tone = 'light', compact = false }: Props) {
+const regionOrder: ToothRegionId[] = ['oben-vorne', 'oben-seitlich', 'oben-hinten', 'unten-vorne', 'unten-seitlich', 'unten-hinten', 'zahnfleisch', 'kiefergelenk']
+
+export default function ToothChart({ regions: unsortedRegions, urgencyRules, services, phone, emergency, tone = 'light', compact = false }: Props) {
+  const regions = useMemo(() => [...unsortedRegions].sort((a, b) => regionOrder.indexOf(a.id) - regionOrder.indexOf(b.id)), [unsortedRegions])
   const [mirror, setMirror] = useState(true)
   const [region, setRegion] = useState<ToothRegionId | null>(null)
   const [tooth, setTooth] = useState<number | null>(null)
@@ -197,7 +200,7 @@ export default function ToothChart({ regions, urgencyRules, services, phone, eme
               key={j.side}
               role="button"
               tabIndex={0}
-              aria-label={`Kiefergelenk, ${sideLabel(j.side)}`}
+              aria-label={`Gelenk: Kiefergelenk, ${sideLabel(j.side)}`}
               aria-pressed={region === 'kiefergelenk'}
               onClick={() => selectRegion('kiefergelenk')}
               onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), selectRegion('kiefergelenk'))}
@@ -320,7 +323,7 @@ export default function ToothChart({ regions, urgencyRules, services, phone, eme
       {/* result panel */}
       <div
         className={cn(
-          'rounded-2xl p-6 sm:p-8',
+          'flex flex-col rounded-2xl p-6 sm:p-8',
           dark ? 'bg-papier text-tiefsee' : 'border border-linie bg-papier shadow-[0_24px_60px_-40px_rgba(21,34,53,0.45)]',
         )}
       >
@@ -328,7 +331,7 @@ export default function ToothChart({ regions, urgencyRules, services, phone, eme
           {announce}
         </p>
         {!current ? (
-          <div className="flex h-full flex-col justify-center gap-3">
+          <div className="flex flex-1 flex-col justify-center gap-3">
             <p className="font-display text-xl font-semibold">Wo spüren Sie die Beschwerden?</p>
             <p className="text-watt">
               Tippen Sie auf einen Zahn, auf das Zahnfleisch (rote Linie) oder auf eines der Kiefergelenke. Sie sehen dann

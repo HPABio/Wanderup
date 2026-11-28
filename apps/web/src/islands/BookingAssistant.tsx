@@ -8,7 +8,7 @@
  * Nothing is sent anywhere before the final click. The phone number stays visible at every step.
  */
 import { useEffect, useId, useRef, useState } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, motion, useReducedMotion, type HTMLMotionProps } from 'motion/react'
 import { ArrowLeft, Check, ExternalLink, Phone, TriangleAlert } from 'lucide-react'
 import type { BookingReason, BookingReasonSlug, BookingSettings, EmergencyService, OpeningHours, Phone as PhoneT } from '@wanderup/content/types'
 import { openState } from '@wanderup/content/hours'
@@ -91,12 +91,12 @@ export default function BookingAssistant({ reasons, booking, phone, emergency, h
     setHandedOff(true)
   }
 
-  const motionProps = reduce
+  const motionProps: HTMLMotionProps<'div'> = reduce
     ? { initial: { opacity: 0 }, animate: { opacity: 1 }, exit: { opacity: 0 }, transition: { duration: 0.15 } }
     : {
         initial: { opacity: 0, y: 8 },
-        animate: { opacity: 1, y: 0, transition: { duration: 0.2, ease: [0.16, 1, 0.3, 1] } },
-        exit: { opacity: 0, y: -4, transition: { duration: 0.15, ease: [0.7, 0, 0.84, 0] } },
+        animate: { opacity: 1, y: 0, transition: { duration: 0.2, ease: [0.16, 1, 0.3, 1] as const } },
+        exit: { opacity: 0, y: -4, transition: { duration: 0.15, ease: [0.7, 0, 0.84, 0] as const } },
       }
 
   const PhoneLink = ({ className }: { className?: string }) => (

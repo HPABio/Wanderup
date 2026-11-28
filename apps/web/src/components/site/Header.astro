@@ -48,13 +48,13 @@ const mobileNav = navigation.main.map((item) =>
 
 <header class="sticky top-0 z-40 border-b border-linie bg-papier/95 backdrop-blur supports-[backdrop-filter]:bg-papier/85">
   <div class="container-page flex h-[4.5rem] items-center justify-between gap-6 lg:h-20">
-    <a href="/" class="group flex items-center gap-3 no-underline" aria-label={`${practice.name} – Startseite`}>
+    <a href="/" class="group flex items-center gap-3 no-underline">
       <ToothMark class="h-11 w-auto text-backstein lg:h-12" animate />
       <span class="flex flex-col leading-tight">
         <span class="font-display text-[1.15rem] font-semibold tracking-tight text-tiefsee lg:text-[1.25rem]">
           {practice.shortName}
         </span>
-        <span class="text-xs text-watt">Zahnheilkunde in {practice.address.city}</span>
+        <span class="text-xs text-watt">Zahnheilkunde in {practice.address.city}<span class="sr-only"> – zur Startseite</span></span>
       </span>
     </a>
 

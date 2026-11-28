@@ -2,8 +2,21 @@
   "name": "wanderup",
   "private": true,
   "type": "module",
-  "workspaces": ["apps/*", "packages/*", "tools/*"],
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
   "scripts": {
-    "crawl": "bun run --cwd tools/crawler crawl"
+    "dev": "bun run --cwd packages/content build && bun run --cwd apps/web dev",
+    "dev:cms": "bun run --cwd apps/cms dev",
+    "build": "bun run --cwd packages/content build && bun run --cwd apps/web build",
+    "build:cms": "bun run --cwd apps/cms build",
+    "start": "bun run --cwd apps/web start",
+    "seed": "bun run --cwd apps/cms seed",
+    "content": "bun run --cwd packages/content build",
+    "crawl": "bun run --cwd tools/crawler crawl",
+    "test": "bun run --cwd packages/content test",
+    "check": "bun run --cwd apps/web check"
   }
 }

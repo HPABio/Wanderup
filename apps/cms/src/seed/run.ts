@@ -62,8 +62,9 @@ if (fresh) {
 }
 
 // ---------------------------------------------------------------- media
-const mediaIds = new Map<string, number | string>()
-async function image(file?: string, alt = '', focal?: { x?: number; y?: number }) {
+type Id = number
+const mediaIds = new Map<string, Id>()
+async function image(file?: string, alt = '', focal?: { x?: number; y?: number }): Promise<Id | undefined> {
   if (!file) return undefined
   if (mediaIds.has(file)) return mediaIds.get(file)
   const filePath = path.join(CRAWL_MEDIA_DIR, file)
@@ -76,13 +77,13 @@ async function image(file?: string, alt = '', focal?: { x?: number; y?: number }
     data: { alt: alt || file, ...(focal?.x !== undefined ? { focalX: focal.x, focalY: focal.y } : {}) },
     filePath,
   })
-  mediaIds.set(file, doc.id)
-  return doc.id
+  mediaIds.set(file, doc.id as Id)
+  return doc.id as Id
 }
 
 // ---------------------------------------------------------------- services
 const services = loadServices()
-const serviceIds = new Map<string, number | string>()
+const serviceIds = new Map<string, Id>()
 for (const s of services) {
   const doc = await payload.create({
     collection: 'services',
@@ -102,10 +103,10 @@ for (const s of services) {
       legacyUrl: s.legacyUrl,
     },
   })
-  serviceIds.set(s.slug, doc.id)
+  serviceIds.set(s.slug, doc.id as Id)
 }
 for (const s of services) {
-  const related = s.related.map((r) => serviceIds.get(r)).filter(Boolean) as (number | string)[]
+  const related = s.related.map((r) => serviceIds.get(r)).filter((x): x is Id => x !== undefined)
   if (related.length) await payload.update({ collection: 'services', id: serviceIds.get(s.slug)!, data: { related } })
 }
 log(`services: ${services.length}`)
@@ -157,7 +158,7 @@ log(`posts: ${posts.length}`)
 
 // ---------------------------------------------------------------- interactive
 for (const r of bookingReasons) {
-  await payload.create({ collection: 'booking-reasons', data: { ...r, prepare: values(r.prepare) } })
+  await payload.create({ collection: 'booking-reasons', data: { ...r, icon: r.icon as 'Zap', prepare: values(r.prepare) } })
 }
 for (const r of toothRegions) {
   await payload.create({
@@ -184,7 +185,7 @@ for (const d of documents) {
 await payload.updateGlobal({ slug: 'practice', data: { ...practice, languages: values(practice.languages) } })
 await payload.updateGlobal({
   slug: 'hours',
-  data: { ...hours, weekly: hours.weekly.map((d) => ({ ...d, day: String(d.day) })), exceptions: hours.exceptions },
+  data: { ...hours, weekly: hours.weekly.map((d) => ({ ...d, day: String(d.day) as '0' })), exceptions: hours.exceptions },
 })
 await payload.updateGlobal({ slug: 'emergency', data: emergency })
 await payload.updateGlobal({ slug: 'announcement', data: announcement })
@@ -206,9 +207,9 @@ await payload.updateGlobal({
   },
 })
 await payload.updateGlobal({ slug: 'festzuschuss', data: festzuschussSettings })
-await payload.updateGlobal({ slug: 'patient-services', data: { items: patientServices } })
+await payload.updateGlobal({ slug: 'patient-services', data: { items: patientServices.map((i) => ({ ...i, icon: i.icon as 'Zap' })) } })
 const gallery = async (list: { src: string; alt: string }[]) =>
-  (await Promise.all(list.map((g) => image(g.src, g.alt)))).filter(Boolean) as (number | string)[]
+  (await Promise.all(list.map((g) => image(g.src, g.alt)))).filter((x): x is Id => x !== undefined)
 await payload.updateGlobal({ slug: 'galleries', data: { rooms: await gallery(roomGallery), lab: await gallery(labGallery) } })
 log(`media uploaded: ${mediaIds.size}`)
 
