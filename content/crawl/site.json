@@ -1,0 +1,3931 @@
+{
+  "crawledAt": "2026-11-28T16:46:22.706Z",
+  "source": "https://www.zahnarzt-wanderup.de",
+  "cms": {
+    "platform": "WordPress",
+    "theme": "twentytwenty + twentig",
+    "seo": "Rank Math",
+    "plugins": [
+      "contact-form-7",
+      "dr-flex",
+      "float-menu",
+      "mp-timetable",
+      "smart-slider-3",
+      "twentig",
+      "ultimate-addons-for-gutenberg"
+    ]
+  },
+  "site": {
+    "title": "Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+    "description": "",
+    "logo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/cropped-Zahnarzt-Flensburg-Wanderup-Hansen-und-Partner-1.jpg",
+    "favicon": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/cropped-Zahnarzt-Flensburg-Wanderup-Favicon-32x32.jpg"
+  },
+  "practice": {
+    "name": "Zahnarztpraxis Dr. Peter Hansen & Partner",
+    "shortName": "Dr. Peter Hansen & Partner",
+    "claim": "Zahnheilkunde für Schleswig-Flensburg",
+    "foundedYears": 50,
+    "employees": 16,
+    "address": {
+      "street": "Süderweg 3",
+      "postalCode": "24997",
+      "city": "Wanderup",
+      "region": "Kreis Schleswig-Flensburg",
+      "state": "Schleswig-Holstein",
+      "country": "DE"
+    },
+    "phone": {
+      "display": "04606 – 9520 0",
+      "e164": "+49460695200"
+    },
+    "fax": {
+      "display": "04606 – 95 20 20",
+      "e164": "+494606952020"
+    },
+    "email": "info@zahnarzt-wanderup.de",
+    "website": "https://www.zahnarzt-wanderup.de",
+    "geo": {
+      "lat": 54.6869438,
+      "lng": 9.3275684,
+      "source": "https://www.google.com/maps/@54.6869438,9.3275684,14z?entry=ttu"
+    },
+    "social": [
+      {
+        "network": "facebook",
+        "url": "https://www.facebook.com/Zahnarzt-Wanderup-Dr-Hansen-Partner-330628881058649"
+      },
+      {
+        "network": "instagram",
+        "url": "https://www.instagram.com/zahnarztwanderup/"
+      }
+    ],
+    "evidence": {
+      "kontakt": "DER KONTAKT ZU UNS IST GANZ LEICHT\n04606 – 9520 0\ninfo[at]zahnarzt-wanderup.de\nPraxiszeiten: Montags, bis Donnerstags 08:00 bis 20:00 Uhr. Sowie Freitags von 08:00 bis 15:00 Uhr\nZahnarztpraxis Dr. Peter Hansen & Partner\nSüderweg 3\nFax: 04606 – 95 20 20\nE-Mail: info[at]zahnarzt-wanderup.de\nKompetentes Zahnarztteam erwünscht?\nIhre Gesundheit ist unser Beruf. Dabei steht Ihnen ein überaus freundliches und intensiv ausgebildetes Team zur Verfügung. Im Kreis Schleswig Flensburg und weit darüber hinaus betreuen wir äußerst zufriedene Patienten. Gerne beraten wir auch Sie."
+    }
+  },
+  "hours": {
+    "sentence": "Praxiszeiten: Montags, bis Donnerstags 08:00 bis 20:00 Uhr. Sowie Freitags von 08:00 bis 15:00 Uhr",
+    "weekly": [
+      {
+        "day": "Montag",
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Dienstag",
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Mittwoch",
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Donnerstag",
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "day": "Freitag",
+        "opens": "08:00",
+        "closes": "15:00"
+      },
+      {
+        "day": "Samstag",
+        "opens": null,
+        "closes": null
+      },
+      {
+        "day": "Sonntag",
+        "opens": null,
+        "closes": null
+      }
+    ]
+  },
+  "emergency": {
+    "note": "Zahnärztlicher Notdienst Schleswig-Holstein – einheitliche Rufnummer, ermittelt die diensthabende Praxis per Postleitzahl.",
+    "phone": {
+      "display": "0431 260926 969",
+      "e164": "+49431260926969"
+    },
+    "url": "https://www.zahnaerztlicher-notdienst-sh.de/",
+    "source": "https://www.zahnaerzte-sh.de/einheitliche-notdienstrufnummer/"
+  },
+  "booking": {
+    "provider": "Dr. Flex",
+    "profileUrl": "https://dr-flex.de/Zahnheilkunde/Wanderup/24997/S%C3%BCderweg/Dr._Peter_Hansen_Partner",
+    "embedScript": "https://dr-flex.de/booking/website-plugin-api/v1/embed-script/55151.js",
+    "embedNote": "The current embed is served through the WordPress plugin proxy (/?rest_route=/drflex/...). A non-WordPress site needs the generic Dr. Flex snippet or a link to the public profile.",
+    "appointmentTypes": [
+      "Kontrolle / Vorsorge - Bestandspatient",
+      "Schmerzen und Beschwerden",
+      "Kinderprophylaxe (6-17 Jahre)",
+      "Professionelle Zahnreinigung - Bestandspatient",
+      "Vorsorge Neu-Patient",
+      "Zweitmeinung"
+    ]
+  },
+  "navigation": {
+    "primary": [
+      {
+        "label": "HOME",
+        "href": "/",
+        "children": []
+      },
+      {
+        "label": "PRAXIS",
+        "href": "/zahnaerzte/",
+        "children": [
+          {
+            "label": "ZAHNÄRZTE",
+            "href": "/zahnaerzte/",
+            "children": []
+          },
+          {
+            "label": "TEAM",
+            "href": "/team/",
+            "children": []
+          },
+          {
+            "label": "PRAXISRÄUME",
+            "href": "/praxisraeume/",
+            "children": []
+          },
+          {
+            "label": "UNSERE ZAHNTECHNIK",
+            "href": "/unsere-zahntechnik/",
+            "children": []
+          },
+          {
+            "label": "50 JAHRE PRAXIS",
+            "href": "/50-jahre-praxis/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "LEISTUNGEN",
+        "href": "/wurzelbehandlung/",
+        "children": [
+          {
+            "label": "WURZELBEHANDLUNG",
+            "href": "/wurzelbehandlung/",
+            "children": []
+          },
+          {
+            "label": "PARODONTITIS",
+            "href": "/parodontitis/",
+            "children": []
+          },
+          {
+            "label": "KIEFERGELENKPROBLEM",
+            "href": "/kiefergelenkproblem/",
+            "children": []
+          },
+          {
+            "label": "PROPHYLAXE",
+            "href": "/prophylaxe/",
+            "children": []
+          },
+          {
+            "label": "BLEACHING",
+            "href": "/bleaching/",
+            "children": []
+          },
+          {
+            "label": "FÜLLUNGEN",
+            "href": "/fuellungen/",
+            "children": []
+          },
+          {
+            "label": "CEREC",
+            "href": "/cerec/",
+            "children": []
+          },
+          {
+            "label": "DIGITALES RÖNTGEN",
+            "href": "/digitales-roentgen/",
+            "children": []
+          },
+          {
+            "label": "GUTOWSKI-PROTHESEN",
+            "href": "/gutowski-prothesen/",
+            "children": []
+          },
+          {
+            "label": "ZAHNERSATZ",
+            "href": "/zahnersatz/",
+            "children": []
+          },
+          {
+            "label": "ZAHNIMPLANTAT 5 Vorteile",
+            "href": "/zahnimplantat/",
+            "children": []
+          },
+          {
+            "label": "KINDERZAHNHEILKUNDE",
+            "href": "/kinderzahnheilkunde/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "TERMINE ONLINE",
+        "href": "/termine-online/",
+        "children": []
+      },
+      {
+        "label": "SERVICE",
+        "href": "/service/",
+        "children": [
+          {
+            "label": "NEWS – 1 A INFORMATIV",
+            "href": "/news/",
+            "children": []
+          }
+        ]
+      },
+      {
+        "label": "KONTAKT",
+        "href": "/kontakt/",
+        "children": [
+          {
+            "label": "DATENSCHUTZ",
+            "href": "/datenschutz/",
+            "children": []
+          },
+          {
+            "label": "IMPRESSUM",
+            "href": "/impressum/",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "footer": [
+      {
+        "label": "Cookie-Richtlinie (EU)",
+        "href": "/cookie-richtlinie-eu/"
+      },
+      {
+        "label": "Privatsphäre-Einstellungen ändern",
+        "href": "#consent-change"
+      },
+      {
+        "label": "Historie der Privatsphäre-Einstellungen",
+        "href": "#consent-history"
+      },
+      {
+        "label": "Einwilligungen widerrufen",
+        "href": "#consent-revoke"
+      }
+    ],
+    "floatMenu": [
+      {
+        "label": "04606 95200",
+        "href": "tel:+49460695200"
+      },
+      {
+        "label": "info[at]zahnarzt-wanderup.de",
+        "href": "https://www.zahnarzt-wanderup.de/e-mail-kontakt/"
+      },
+      {
+        "label": "Termin online buchen",
+        "href": "https://www.zahnarzt-wanderup.de/termine-online/"
+      }
+    ]
+  },
+  "footerWidgets": [
+    {
+      "text": "",
+      "markdown": "[![Zahnarzt-Schleswig-Flensburg-Dr-Hansen](https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/06/Zahnarzt-Schleswig-Flensburg-Dr-Hansen.jpg)](https://www.google.com/maps/@54.6869438,9.3275684,14z?entry=ttu)"
+    },
+    {
+      "text": "KONTAKT & ANFAHRTPraxis für Zahnheilkunde Dr. Peter Hansen & Partner Süderweg 3 24997 Wanderup",
+      "markdown": "## KONTAKT & ANFAHRT  \nPraxis für Zahnheilkunde  \nDr. Peter Hansen & Partner  \nSüderweg 3  \n24997 Wanderup"
+    },
+    {
+      "text": "Termin online buchen",
+      "markdown": "[\n\nTermin online buchen\n\n](https://www.zahnarzt-wanderup.de/online-termine/)"
+    },
+    {
+      "text": "",
+      "markdown": "[![telefon-termin-dr-peter-hansen-zahnarzt-flensburg-wanderup](https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/telefon-termin-dr-peter-hansen-zahnarzt-flensburg-wanderup.png)](tel:+49460695200)"
+    },
+    {
+      "text": "",
+      "markdown": "[![Email-Dr-Hansen](https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Email-Dr-Hansen.png)](https://www.zahnarzt-wanderup.de/e-mail-kontakt/)\n\n[![facebook-dr-peter-hansen-zahnarzt-flensburg-wanderup](https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/facebook-dr-peter-hansen-zahnarzt-flensburg-wanderup.png)](https://www.facebook.com/Zahnarzt-Wanderup-Dr-Hansen-Partner-330628881058649)\n\n[![instagram-dr-peter-hansen-zahnarzt-flensburg-wanderup](https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/instagram-dr-peter-hansen-zahnarzt-flensburg-wanderup.png)](https://www.instagram.com/zahnarztwanderup/)"
+    }
+  ],
+  "homeSlider": {
+    "slides": [
+      {
+        "alt": "Zahnarzt-Wanderup-Flensburg-Slide-April5",
+        "focalPoint": {
+          "x": 52,
+          "y": 30
+        },
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-67.jpg"
+      },
+      {
+        "alt": "Zahnarzt-Wanderup-Flensburg-Slide-April4",
+        "focalPoint": {
+          "x": 53,
+          "y": 34
+        },
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-68.jpg"
+      },
+      {
+        "alt": "Zahnarzt-Wanderup-Flensburg-Slide-April3",
+        "focalPoint": {
+          "x": 44,
+          "y": 23
+        },
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-70.jpg"
+      },
+      {
+        "alt": "Zahnarzt-Wanderup-Flensburg-Slide-April2",
+        "focalPoint": {
+          "x": 67,
+          "y": 17
+        },
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-69.jpg"
+      },
+      {
+        "alt": "Zahnarzt-Wanderup-Flensburg-Slide-April1",
+        "focalPoint": {
+          "x": 53,
+          "y": 33
+        },
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-68.jpg"
+      }
+    ]
+  },
+  "footerImages": [
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/06/Zahnarzt-Schleswig-Flensburg-Dr-Hansen.jpg",
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/telefon-termin-dr-peter-hansen-zahnarzt-flensburg-wanderup.png",
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Email-Dr-Hansen.png",
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/facebook-dr-peter-hansen-zahnarzt-flensburg-wanderup.png",
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/instagram-dr-peter-hansen-zahnarzt-flensburg-wanderup.png"
+  ],
+  "galleries": {
+    "praxisraeume": [
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1.jpg",
+        "title": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1",
+        "alt": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1.jpg",
+        "title": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1",
+        "alt": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/1_Zahnarzt_Wanderup-82.jpg",
+        "title": "1_Zahnarzt_Wanderup-82",
+        "alt": "1_Zahnarzt_Wanderup-82"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-77.jpg",
+        "title": "Zahnarzt_Wanderup-77",
+        "alt": "Zahnarzt_Wanderup-77"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-79.jpg",
+        "title": "Zahnarzt_Wanderup-79",
+        "alt": "Zahnarzt_Wanderup-79"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-74.jpg",
+        "title": "Zahnarzt_Wanderup-74",
+        "alt": "Zahnarzt_Wanderup-74"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-84.jpg",
+        "title": "Zahnarzt_Wanderup-84",
+        "alt": "Zahnarzt_Wanderup-84"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-75.jpg",
+        "title": "Zahnarzt_Wanderup-75",
+        "alt": "Zahnarzt_Wanderup-75"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-72.jpg",
+        "title": "Zahnarzt_Wanderup-72",
+        "alt": "Zahnarzt_Wanderup-72"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-73.jpg",
+        "title": "Zahnarzt_Wanderup-73",
+        "alt": "Zahnarzt_Wanderup-73"
+      }
+    ],
+    "praxis": [
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1.jpg",
+        "title": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1",
+        "alt": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten-1"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1.jpg",
+        "title": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1",
+        "alt": "Praxisraeume-Zahnarzt-Flensburg-Wanderup-Flur-1"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/1_Zahnarzt_Wanderup-82.jpg",
+        "title": "1_Zahnarzt_Wanderup-82",
+        "alt": "1_Zahnarzt_Wanderup-82"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-77.jpg",
+        "title": "Zahnarzt_Wanderup-77",
+        "alt": "Zahnarzt_Wanderup-77"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-79.jpg",
+        "title": "Zahnarzt_Wanderup-79",
+        "alt": "Zahnarzt_Wanderup-79"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-74.jpg",
+        "title": "Zahnarzt_Wanderup-74",
+        "alt": "Zahnarzt_Wanderup-74"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-84.jpg",
+        "title": "Zahnarzt_Wanderup-84",
+        "alt": "Zahnarzt_Wanderup-84"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-75.jpg",
+        "title": "Zahnarzt_Wanderup-75",
+        "alt": "Zahnarzt_Wanderup-75"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-72.jpg",
+        "title": "Zahnarzt_Wanderup-72",
+        "alt": "Zahnarzt_Wanderup-72"
+      },
+      {
+        "image": "https://www.zahnarzt-wanderup.de/wp-content/gallery/praxisraeume/Zahnarzt_Wanderup-73.jpg",
+        "title": "Zahnarzt_Wanderup-73",
+        "alt": "Zahnarzt_Wanderup-73"
+      }
+    ]
+  },
+  "documents": [
+    {
+      "url": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/04/ApaCare.pdf",
+      "label": "Broschüre von Cumdente",
+      "file": "documents/ApaCare.pdf",
+      "foundOn": [
+        "gesunde-mundflora",
+        "news"
+      ]
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2018/07/Begrueßungsformular-zahnarzt-wanderup.pdf",
+      "label": "DOWNLOAD HIER",
+      "file": "documents/Begrueßungsformular-zahnarzt-wanderup.pdf",
+      "foundOn": [
+        "service"
+      ]
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2018/07/Anamnese-zahnarzt-wanderup.pdf",
+      "label": "DOWNLOAD HIER",
+      "file": "documents/Anamnese-zahnarzt-wanderup.pdf",
+      "foundOn": [
+        "service"
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Peter Hansen",
+      "title": "Zahnarzt",
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-50.jpg",
+      "cv": [
+        {
+          "year": "1984",
+          "text": "Abitur in Flensburg"
+        },
+        {
+          "year": "1984–1985",
+          "text": "Studium BWL in Kiel"
+        },
+        {
+          "year": "1986–1990",
+          "text": "Studium der Zahnmedizin in Göteborg (Schweden)"
+        },
+        {
+          "year": "1990–1991",
+          "text": "Assistenzzeit in Gällivare (Schweden)"
+        },
+        {
+          "year": "1991–1992",
+          "text": "Assistenzzeit in Wanderup"
+        },
+        {
+          "year": "1992",
+          "text": "Einstieg in die väterliche Praxis in Wanderup – Zahnärzte in Tradition"
+        },
+        {
+          "year": "1993",
+          "text": "Praxisübernahme 01.07.1993 „Dr. Hansen & Partner“"
+        },
+        {
+          "year": "Seit 1993",
+          "text": "Umfangreiche Weiterbildung auf den Gebieten der Prothetik, Parodontologie, Adhäsivtechnik, Vollkeramik, Endodontie"
+        },
+        {
+          "year": "1996–2003",
+          "text": "Europaweite Referententätigkeit auf dem Gebiet der Vollkeramik und Adhäsivtechnik für die schwedische Firma Nordiska dental"
+        },
+        {
+          "year": "2001",
+          "text": "Promotion zum Dr. med. dent. auf dem Gebiet der Parodontologie bei Prof. Dr. Thomas Kocher"
+        },
+        {
+          "year": "2006",
+          "text": "Ernennung zum Endospezialisten"
+        }
+      ],
+      "why": "Da mein Vater Zahnarzt war, bin ich mit dem Thema Zahnmedizin groß geworden. Es gehört irgendwie schon immer zu meinem täglichen Leben. Da es auch noch ein faszinierender Beruf ist, war es irgendwie logisch für mich Zahnmedizin zu studieren.",
+      "memberships": [
+        "Deutsche Gesellschaft für Zahn-, Mund- und Kieferkrankheiten (DGZMK)",
+        "Deutsche Gesellschaft für Parodontologie (DGP)",
+        "Dental School Studyclub.",
+        "Deutsche Gesellschaft für Endodontie (DGE)",
+        "Dental Network"
+      ],
+      "more": []
+    },
+    {
+      "name": "Tyark Bühring",
+      "title": "Zahnarzt",
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-56.jpg",
+      "cv": [
+        {
+          "year": "1985",
+          "text": "Abitur in Syke bei Bremen"
+        },
+        {
+          "year": "1985–1988",
+          "text": "freiweilliger Wehrdienst"
+        },
+        {
+          "year": "1988–1994",
+          "text": "Studium der Zahnmedizin in Kiel"
+        },
+        {
+          "year": "1994",
+          "text": "Approbation als Zahnarzt in Kiel"
+        },
+        {
+          "year": "1994–1998",
+          "text": "Truppenzahnarzt beim AG 51 „I“ in Kropp"
+        },
+        {
+          "year": "1999–2007",
+          "text": "Niedergelassen in eigener Praxis in Flensburg"
+        },
+        {
+          "year": "Seit 2008",
+          "text": "Partner in der Zahnarztpraxis Dr. Hansen & Partner"
+        }
+      ],
+      "why": "Schon als Kind wusste ich, dass ich Arzt werden will – war doch der Vater selber Chirurg. Nur die Fachrichtung war noch unklar. Auf jeden Fall sollte es etwas mit viel Kontakt zu den Patienten sein, aber genauso auch mit hohem Anspruch an die Fingerfertigkeit. Da war natürlich die Zahnmedizin die beste Wahl. Hinzu kam aber auch, dass ich als Patient selber viel Leid erfahren musste und ich unbedingt dafür sorgen wollte (… und immer noch will), dass meinen Patienten dieses erspart bleibt.",
+      "memberships": [],
+      "more": [
+        "Hobbys: Bundesligaschiedsrichter beim deutschen Baseballverband Regelmäßige, umfangreiche Weiterbildung auf den Gebieten der Prothetik, Parodontologie, Adhäsivtechnik, Vollkeramik, Implantologie"
+      ]
+    },
+    {
+      "name": "Jesper Grünberg",
+      "title": "Zahnarzt",
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-52.jpg",
+      "cv": [
+        {
+          "year": "2010",
+          "text": "Abitur in Flensburg"
+        },
+        {
+          "year": "2012–2016",
+          "text": "B.Sc. Biologie und Biotechnologie in Kopenhagen"
+        },
+        {
+          "year": "2016–2021",
+          "text": "B.Sc & M.Sc Zahnmedizin in Kopenhagen"
+        },
+        {
+          "year": "2021",
+          "text": "Assistenzzeit in Wanderup"
+        },
+        {
+          "year": "2021",
+          "text": "Teilzeittätigkeit als Zahnarzt in Sønderborg, Dänemark"
+        },
+        {
+          "year": "Seit Oktober 2025",
+          "text": "Partner in unserer Praxis"
+        }
+      ],
+      "why": "Eine gewisse familiäre Vorbelastung lässt sich als Zahnarzt in vierter Generation schwer leugnen. Jedoch war auch dies der Grund dafür, dass ich während der schulischen Ausbildung alles Andere lieber wollte. Die Kombination aus Medizin und Handwerk hat mich trotzdem immer fasziniert und gefesselt, da nur wenige Berufe einem so diverse Kompetenzen abverlangen. Nach einigen Umwegen bin ich nun goldrichtig gelandet!\n\nDrei Zahnärzte verschiedener Generationen. Drei Zahnärzte mit viel Spaß an der Arbeit und dem Umgang mit Ihnen als Patienten. Drei Zahnärzte, denen das Wohl und die Gesundheit von Ihnen am Herzen liegt.",
+      "memberships": [],
+      "more": []
+    }
+  ],
+  "doctorsGroupPhotos": [
+    "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-60.jpg"
+  ],
+  "team": [
+    {
+      "name": "Michaela Ernst-Thoröe",
+      "role": "Zahnmedizinische Verwaltungsassistentin",
+      "group": "Empfang und Verwaltung",
+      "groupRaw": "EMPFANG UND VERWALTUNG",
+      "since": 2009,
+      "email": "info@zahnarzt-wanderup.de",
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-15.jpg"
+    },
+    {
+      "name": "Kirsten Zemke-Vogel",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Empfang und Verwaltung",
+      "groupRaw": "EMPFANG UND VERWALTUNG",
+      "since": 1993,
+      "email": "info@zahnarzt-wanderup.de",
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-04.jpg"
+    },
+    {
+      "name": "Sabrina Volquardsen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Empfang und Verwaltung",
+      "groupRaw": "EMPFANG UND VERWALTUNG",
+      "since": 1997,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-08.jpg"
+    },
+    {
+      "name": "Katja Windzio",
+      "role": "Buchhaltung",
+      "group": "Empfang und Verwaltung",
+      "groupRaw": "EMPFANG UND VERWALTUNG",
+      "since": 1999,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-02.jpg"
+    },
+    {
+      "name": "Nadja Schleuter",
+      "role": "Zahnmedizinische Prophylaxeassistenz",
+      "group": "Zahnmedizinische Prophylaxe Assistenz",
+      "groupRaw": "ZAHNMEDIZINISCHE PROHYLAXE ASSISTENZ",
+      "since": 2017,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-40.jpg"
+    },
+    {
+      "name": "Nicole Brodersen",
+      "role": "Zahnmedizinische Prophylaxeassistenz",
+      "group": "Zahnmedizinische Prophylaxe Assistenz",
+      "groupRaw": "ZAHNMEDIZINISCHE PROHYLAXE ASSISTENZ",
+      "since": 2016,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-14.jpg"
+    },
+    {
+      "name": "Kathrin Gutzeit",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Zahnmedizinische Prophylaxe Assistenz",
+      "groupRaw": "ZAHNMEDIZINISCHE PROHYLAXE ASSISTENZ",
+      "since": 2004,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/02/kathrin_gutzeit.jpg"
+    },
+    {
+      "name": "Christina Holthusen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Zahnmedizinische Fachangestellte",
+      "groupRaw": "Zahnmedizinische Fachangestellte",
+      "since": 2009,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-28.jpg"
+    },
+    {
+      "name": "Tinka Hansen",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Zahnmedizinische Fachangestellte",
+      "groupRaw": "Zahnmedizinische Fachangestellte",
+      "since": 2025,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-25.jpg"
+    },
+    {
+      "name": "Hannah Gresch",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Zahnmedizinische Fachangestellte",
+      "groupRaw": "Zahnmedizinische Fachangestellte",
+      "since": 2025,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-23.jpg"
+    },
+    {
+      "name": "Svenja Rabe",
+      "role": "Zahnmedizinische Fachangestellte",
+      "group": "Zahnmedizinische Fachangestellte",
+      "groupRaw": "Zahnmedizinische Fachangestellte",
+      "since": 2017,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/02/svenja_rabe.jpg"
+    },
+    {
+      "name": "Michael Arp",
+      "role": "Zahntechniker",
+      "group": "Labor",
+      "groupRaw": "LABOR",
+      "since": 2025,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-33.jpg"
+    },
+    {
+      "name": "Imke Hansen",
+      "role": "Zahntechnikerin",
+      "group": "Labor",
+      "groupRaw": "LABOR",
+      "since": 2002,
+      "email": null,
+      "photo": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/07/Zahnarzt-Wanderup-Flensburg-IMKE-HANSEN.jpg"
+    }
+  ],
+  "services": [
+    {
+      "slug": "wurzelbehandlung",
+      "title": "WURZELBEHANDLUNG",
+      "menuLabel": "WURZELBEHANDLUNG",
+      "summary": "Meist besteht zunächst ein kariöser Defekt, der als Eintrittspforte für Krankheitserreger dient und nicht unbedingt Schmerzen verursacht. Aber auch eine Zahnfraktur oder ein Behandlungstrauma, zum Beispiel durch das Beschleifen für eine Zahnkrone, kann zu einer Pulpitis führen, die akut äußerst schmerzhaft sein kann. In vielen Fällen verläuft die Entzündung der Pulpa auch fast schmerzfrei. Das Zahnmark stirbt dann ab und die Keime breiten sich im System der Wurzelkanäle aus.",
+      "headings": [
+        "WURZELBEHANDLUNG UNSER KÖNNEN UND WISSEN FÜR DIE GESUNDHEIT IHRER ZÄHNE",
+        "Unter Endodontie oder Endodontologie versteht man einen Teilbereich der Zahnheilkunde, der sich schwerpunktmäßig mit Erkrankungen des Pulpa-Dentin-Komplexes und des periapikalen Gewebes beschäftigt. Dieses sind unter anderem akute oder chronische Entzündungen des Zahnmarkes (Blut- und Lymphgefäße, Nerven und Bindegewebe) oder des Zahnhalteapparates (Parodontium) als Folge einer endodontischen Erkrankung. Die Ursachen für die Entzündung des Zahnmarks (Pulpitis) sind vielfältig.",
+        "AUSGANGSSITUATION",
+        "Eine Wurzelbehandlung wird im Regelfall bei zwei verschiedenen Ausgangssituationen durchgeführt: Der Zahn ist noch am Leben (vital) und der Nerv ist irreversibel geschädigt: Es wird eine Vitalexstirpation durchgeführt. Nach einer Betäubung wird der Zahn mit einem Spanngummi (Kofferdam) gegenüber den Keimen der Mundhöhle isoliert, damit das Zahnmark steril (keimfrei) behandelt werden kann. Die Pulpa wird entfernt und das System der Wurzelkanäle gereinigt (aufbereitet). Dieses geschieht Chemo/mechanisch durch rotierende Nickel Titan Feilen und einer aktiven Ultraschallspülung, die frequent wiederholt wird.",
+        "Bei der Wurzelbehandlung kommt in unserer Praxis ein OP-Mikroskop zum Einsatz, um kleinste Strukturen zu erkennen.",
+        "KEIMREDUKTION",
+        "Erkrankungen der Wurzelkanäle sind fast immer auf die Aktivität von Bakterien zurückzuführen. Diese befallen das Zahninnere und lösen dort schmerzhafte Wurzelentzündungen aus. Um diese Bakterien möglichst effektiv zu beseitigen, führen wir im Rahmen der Wurzelkanalbehandlung die so genannte antibakterielle photodynamische Therapie durch. Bei diesem Verfahren werden die Keime um bis zu 99,99% reduziert und das vollkommen schmerzlos.",
+        "DAS VERFAHREN",
+        "FREI VON NEBENWIRKUNGEN – Wurzelbehandlung",
+        "Da sich der stark reaktive Sauerstoff sehr schnell verflüchtigt, sind keinerlei Nebenwirkungen der Behandlung zu erwarten. Auch ist das Verfahren an sich völlig schmerzfrei. Zur Wirksamkeit der Methode liegen sehr vielversprechende Ergebnisse vor. Jedoch sind von den großen Forschungszentren noch keine aussagekräftigen Forschungsprojekte durchgeführt worden. In der Praxis erleben wir sehr gute Erfahrungen mit diesem Verfahren . So konnten wir eine Erfolgsquote von nahezu hundert Prozent erreichen. Während die herkömmliche Behandlung mit einer Heilungswahrscheinlichkeit zwischen fünfundsiebzig und maximal achtzig Prozent anzusiedeln ist.",
+        "VORTEIL DER PHOTODYNAMISCHEN KEIMREDUKTION",
+        "VORTEIL REVISION EINER WURZELKANALBEHANDLUNG",
+        "KOSTENÜBERNAHME DER WURZELBEHANDLUNG",
+        "DAS DENTALE MIKROSKOP",
+        "Der Erfolg einer Wurzelkanalbehandlung steht in unmittelbarem Zusammenhang mit den Sichtverhältnissen. Daher kommt in unserer Praxis grundsätzlich das Dentale Mikroskop zum Einsatz; vor allem bei der Behandlung von Wurzelkanälen. Denn moderne Geräte ermöglichen eine vergrößerte Darstellung um das dreiundzwanzig bis dreißigfache. Auch findet die Wurzelbehandlung unter optimaler Beleuchtung statt, sodass perfekte Bedingungen für das Auffinden der Strukturen vorliegen.",
+        "ENDODONTIE – DIE BESONDEREN HERAUSFORDERUNGEN",
+        "GEKRÜMMTE (OBLITERIERTE) WURZELKANÄLE",
+        "DENTIKEL",
+        "WURZELKANALBEHANDLUNG",
+        "WURZELKANAL-ANZAHL",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-wurzelbehandlung.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-200-wurzelbehandlung-2.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion-mikroskop.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion.jpg"
+      ],
+      "markdownFile": "pages/wurzelbehandlung.md",
+      "wordCount": 1383
+    },
+    {
+      "slug": "parodontitis",
+      "title": "PARODONTITIS",
+      "menuLabel": "PARODONTITIS",
+      "summary": "Eine Zahnfleischentzündung verläuft oft schleichend und wird meist erst spät bemerkt. Dabei können erste Anzeichen sein:",
+      "headings": [
+        "PARODONTITIS (ZAHNFLEISCHENTZÜNDUNG)",
+        "Bei der Parodontitis handelt es sich um eine entzündliche Erkrankung des Zahnhalteapparates. “Ein sauberer Zahn wird nicht krank”. Denn Ursachen von entzündlichen Erkrankungen sind fast immer Bakterien. Zusätzlich gibt es viele Faktoren, die eine Rolle spielen. Wie beispielsweise Diabetes, Rauchen, Hormonumstellungen, Schwangerschaft etc. Vor Entstehung einer Parodontitis wandern Bakterien entlang der Zahnwurzel immer tiefer in die Zahnfleischtasche und lösen dadurch eine körpereigene Immunabwehr aus. Dadurch versucht der Körper den eigenen Zahn abzustoßen und lockert das Zahnfleisch – es entstehen sogenannte Zahnfleischtaschen. Ab einer Tiefe von etwa 4 mm wird eine Parodontitisbehandlung empfohlen.",
+        "SYMPTOME EINER ZAHNFLEISCHENTZÜNDUNG",
+        "BEHANDLUNG EINER PARODONTITIS",
+        "NACHSORGE IST VORSORGE",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-paradontitis.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-Parodontitis-2.jpg"
+      ],
+      "markdownFile": "pages/parodontitis.md",
+      "wordCount": 335
+    },
+    {
+      "slug": "kiefergelenkproblem",
+      "title": "KIEFERGELENKPROBLEM",
+      "menuLabel": "KIEFERGELENKPROBLEM",
+      "summary": "Die Gründe dafür sind vielfältig. Vor allem sind ein falscher Biss und Fehlbelastungen des Kiefergelenks Grund für die vielfältigen und oft chronischen Beschwerden. Denn beim Kauen wirken Kräfte von bis zu 80 kg auf den Quadratzentimeter. Das stellt nicht nur den Zahnschmelz und vorhandenen Zahnersatz auf eine harte Probe. Darüber hinaus kann es sogar zu Beschwerden im gesamten Körper führen.",
+      "headings": [
+        "KIEFERGELENKPROBLEM: FUNKTIONSDIAGNOSTIK – UND THERAPIEBLEACHING",
+        "Regelmäßig berichten uns Patienten von Beschwerden im Bereich des Kiefergelenks und des Kauapparates. Eine eingeschränkte Mundöffnung, Schmerzen in den Kiefergelenken und ein Kiefergelenksknacken können die ersten Anzeichen dafür sein. Dabei können sich die Beschwerden bis zum Tinnitus oder zu chronischen Schmerzen im Nacken – und Schulterbereich entwickeln.",
+        "FUNKTIONSDIAGNOSTIK",
+        "KIEFERGELENKPROBLEM FUNKTIONSTHERAPIE",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kieferprobleme.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-Kiefergelenk-probleme2.jpg"
+      ],
+      "markdownFile": "pages/kiefergelenkproblem.md",
+      "wordCount": 344
+    },
+    {
+      "slug": "prophylaxe",
+      "title": "PROPHYLAXE",
+      "menuLabel": "PROPHYLAXE",
+      "summary": "Bei der Professionellen Zahnreinigung entfernen unsere geschulten Mitarbeiter per Hand oder mit Hilfe eines Pulverstrahlgerätes behutsam die Beläge auf Ihren Zahnoberflächen. Dabei erreichen sie auch die etwas tiefer gelegenen Beläge, die bei der häuslichen Zahnreinigung nahezu unerreichbar sind. Alle Zahnzwischenräume werden gereinigt und Verfärbungen beseitigt. Anschließend erfolgt eine Politur aller Zahnoberflächen, Füllungen und Inlays, Kronen und Brücken. Ferner können wir herausnehmbaren Zahnersatz auf Wunsch in unserem Eigenlabor professionell und gründlich im Ultraschallbad für Sie säubern. Nachdem die Reinigung und Politur aller Zahnoberflächen abgeschlossen ist, führen wir eine Flouridierung Ihrer Zähne durch, die den Zahnschmelz widerstandsfähiger gegen Karies macht. Auch gehören eine intensive Anleitung und Motivation zur häuslichen Zahnpflege und eine Aufklärung bezüglich Ihrer Lebens- und Ernährungsgewohnheiten zu unserem Prophylaxe-Programm.",
+      "headings": [
+        "PROPHYLAXE (PROFESSIONELLE ZAHNREINIGUNG)",
+        "Patienten, die regelmäßig eine Professionelle Zahnreinigung in Anspruch nehmen, haben ein deutlich geringeres Risiko, an Karies oder Zahnfleischentzündungen zu erkranken. Bei der Zahnreinigung unterstützen wir Sie in Ihrer häuslichen Zahnpflege und reinigen schonend die Bereiche, die Sie selbst nicht so gut erreichen. Ein angenehmer Nebeneffekt ist eine leichte Aufhellung Ihrer Zähne durch das sanfte Entfernen von Verfärbungen durch Tee-, Kaffee- oder Zigarettenkonsum. Hinterher sind die Zähne angenehm sauber und glatt.",
+        "ABLAUF DER PROPHYLAXE – BEHANDLUNG",
+        "PROPHYLAXE ZUR VORSORGE GEGEN PARODONTITIS",
+        "REGELMÄSSIGE PROPHYLAXE IST WICHTIG",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Prohylaxe.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Zahnseide-Prohylaxe.jpg"
+      ],
+      "markdownFile": "pages/prophylaxe.md",
+      "wordCount": 332
+    },
+    {
+      "slug": "bleaching",
+      "title": "BLEACHING",
+      "menuLabel": "BLEACHING",
+      "summary": "Zunächst werden Ihre Zähne von harten und weichen Belägen sowie von Verfärbungen befreit. Diese Verfärbungen entstehen normalerweise durch den Genuss von Tee, Kaffee, Rotwein, Tabak oder Fruchtsaftgetränken. Anschließend wird das aufhellende Material aufgetragen, das einen Gehalt von ca. 1 Prozent Wasserstoffperoxid aufweist. Ihr Zahnfleisch wird bei dieser Behandlung von einem speziellen Gel geschützt. Die Behandlung nimmt, je nach Umfang, etwa eineinhalb bis zwei Stunden in Anspruch.",
+      "headings": [
+        "BLEACHING",
+        "Bei einem Bleaching werden Ihre Zähne mit unserer sanften Methode und in einer Sitzung aufgehellt. Dabei sind Zahnfarbveränderungen von bis zu drei Nuancen möglich.",
+        "ABLAUF DER BEHANDLUNG",
+        "BLEACHING UND ZAHNERSATZ",
+        "MEDIZINISCHE NOTWENDIGKEIT",
+        "INTRAKANALÄRES BLEICHEN",
+        "NEBENWIRKUNGEN",
+        "VERHALTEN NACH DEM BLEICHEN",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-bleaching.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-flensburg-Bleaching-2.jpg"
+      ],
+      "markdownFile": "pages/bleaching.md",
+      "wordCount": 343
+    },
+    {
+      "slug": "fuellungen",
+      "title": "FÜLLUNGEN",
+      "menuLabel": "FÜLLUNGEN",
+      "summary": "Aufgenommen wird das Amalgam bei der Verarbeitung über die Atemluft und über den Speichel. Über den Organismus verteilt sich das Quecksilber und lagert sich in Organen, Fettgewebe und im Gehirn ab. Folgend kann es ohne eine Ausleitung bis zu zwanzig Jahre lang verbleiben. Außerdem reagieren Amalgamfüllungen mit anderen metallischen Materialien im Mund. Was sich bei Kontakt in einem ziehenden Schmerz äußern kann. Eine Entfernung vorhandener, defekter Amalgamfüllungen ist daher nicht nur aus optischen Gründen sinnvoll und wünschenswert. Sondern eine gute Investition in die eigene Gesundheit.",
+      "headings": [
+        "FÜLLUNGEN: AMALGAMSANIERUNG",
+        "Amalgam ist ein haltbares, leicht zu verarbeitendes Material, das bereits seit vielen Jahren in der Zahnmedizin verwendet wird. Es besteht aus Quecksilber, Silber, Zinn, Zink und Kupfer. Obwohl es im Verdacht steht, durch die Freisetzung von Quecksilber bei der Verarbeitung gesundheitsschädlich zu sein, hat es der Gesetzgeber bislang nicht verboten. Allerdings wurde das quecksilberhaltige Material bereits mit verschiedenen Symptomen in Verbindung gebracht. Dazu gehören Nervenschäden, eine Begünstigung von Multipler Sklerose, eine erhöhte Allergieneigung und Infektanfälligkeit sowie Nierenprobleme. Wir haben uns deswegen bereits 1995 dazu entschieden, ein amalgamfreies Behandlungskonzept zu verfolgen.",
+        "AMALGAM – MÖGLICHE SCHÄDEN",
+        "ENTFERNUNG VON AMALGAMFÜLLUNGEN",
+        "MODERNE FÜLLUNGEN, KOMPOSITFÜLLUNGEN IN ADHÄSIVTECHNIK",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Fuellungen.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Fuellungen-2.jpg"
+      ],
+      "markdownFile": "pages/fuellungen.md",
+      "wordCount": 416
+    },
+    {
+      "slug": "cerec",
+      "title": "CEREC",
+      "menuLabel": "CEREC",
+      "summary": "Mit einer Kamera, die kaum größer als eine Zahnbürste ist, wird der beschliffene Zahn aufgenommen. Folgend können wir mit diesen Daten dann direkt am Behandlungsstuhl auf 3D-Modellen die entsprechende Versorgung konstruieren.",
+      "headings": [
+        "CEREC – SOFORTVERSORGUNG IN EINER SITZUNG",
+        "Dank digitaler Zahnmedizin können wir bei dieser Technik auf den Abdruck, auf ein Provisorium und auf einen zweiten Termin mit einer zweiten Betäubung verzichten. Mit einer Kamera, die kaum größer ist als eine Zahnbürste, wird der beschliffene Zahn aufgenommen. So können wir mit diesen Daten dann direkt am Behandlungsstuhl auf 3-D-Modellen die entsprechende Versorgung konstruieren."
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Cerec.jpg"
+      ],
+      "markdownFile": "pages/cerec.md",
+      "wordCount": 211
+    },
+    {
+      "slug": "digitales-roentgen",
+      "title": "DIGITALES RÖNTGEN",
+      "menuLabel": "DIGITALES RÖNTGEN",
+      "summary": "Wenn wir Sie in den Röntgenraum begleitet haben, bitten wir Sie zunächst darum, Brille und Schmuck, auch Piercings und Ohrringe, abzulegen. Diese „Fremdkörper“ absorbieren sehr viel Licht und können die Darstellungen in der Aufnahme verfälschen. Sie bekommen dann eine Bleischürze von unseren Assistentinnen umgelegt. Diese schirmt Ihren Körper von der Strahlenbelastung ab. So ist digitales Röntgen kein Risiko.",
+      "headings": [
+        "DIGITALES RÖNTGEN",
+        "Gerade im zahnmedizinischen Bereich sind Röntgenaufnahmen auch in der heutigen Zeit unverzichtbar. Dabei gilt: Je niedriger die Strahlenbelastung, desto besser. Bei der Diagnostik und Behandlung haben wir uns deshalb für den Einsatz eines digitalen Röntgengerätes entschieden. Diese Art der Aufnahmen haben entscheidende Vorteile, die wir Ihnen hier gerne aufzeigen möchten:",
+        "ABLAUF EINER RÖNTGENAUFNAHME"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/zahnarzt-wanderup-flensburg-digitales-roentgen.jpg"
+      ],
+      "markdownFile": "pages/digitales-roentgen.md",
+      "wordCount": 362
+    },
+    {
+      "slug": "gutowski-prothesen",
+      "title": "GUTOWSKI-PROTHESEN",
+      "menuLabel": "GUTOWSKI-PROTHESEN",
+      "summary": "Die Folge ist die Rückbildung des Kieferkamms. Gerade im Unterkiefer schreitet diese Zurückbildung des Kieferknochens besonders schnell voran. Denn hier ist er sehr viel schmaler und graziler als im Oberkiefer. Die Prothetik hat keinen sicheren Halt mehr. Dadurch bietet sie keine Sicherheit beim Essen oder Sprechen. Schmerzhafte Druckstellen gehen oft mit dem falschen Sitz der Prothetik einher.",
+      "headings": [
+        "GUTOWSKI-PROTHESEN",
+        "Bei einem zahnlosen Kiefer ist eine sogenannte Totalprothese oft das Mittel der Wahl zur Wiederherstellung der Kaufunktion. Diese Prothesen halten durch Unterdruck am Kieferkamm (Prothesenlager). Jedoch baut der Körper nach Eintreten der Zahnlosigkeit Stück für Stück den Kieferknochen ab. Da er nicht mehr benötigt wird, um die eigenen Zähne zu halten. Wie ein Muskel, der nicht beansprucht wird, verringert der Körper den Kieferknochen. Denn dieser erfährt dann keine Belastung mehr.",
+        "GUTOWSKI-PROTHESEN BEHANDLUNGSERGEBNIS",
+        "Bei einer Prothese nach Prof. Gutowski wird viel, viel mehr Mühe in die einzelnen Behandlungsschritte gelegt, als bei einer einfachen Prothese. Das zeigt sich dann auch sehr deutlich im Endergebnis.",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-2.jpg"
+      ],
+      "markdownFile": "pages/gutowski-prothesen.md",
+      "wordCount": 279
+    },
+    {
+      "slug": "zahnersatz",
+      "title": "ZAHNERSATZ",
+      "menuLabel": "ZAHNERSATZ",
+      "summary": "Veneers sind hauchdünne Verblendschalen, die im sichtbaren Bereich der Zähne angebracht werden. Sie haben in der Regel eine Dicke von etwa 1 mm und schaffen ein sehr natürliches, ästhetisch schönes Lächeln. Kleine Zahnfehlstellungen, abgesplitterte Zahnkanten und verfärbte Zähne können wir so binnen kürzester Zeit kaschieren. Die Zähne werden minimal präpariert und in der Phase der Anfertigung im Labor mit einem Provisorium versorgt. Nach der Eingliederung haben diese Verblendschalen etwas die Haltbarkeit wie Zahnkronen.",
+      "headings": [
+        "ZAHNERSATZ",
+        "Die wissenschaftlichen Erkenntnisse rund um das Thema Zahnersatz, Ästhetik und Bioverträglichkeit haben sich in den letzten Jahren stark weiterentwickelt. Dabei machen wir uns diese Kenntnisse zunutze. Und vereinen Ästhetik und Funktion um das Nützliche mit dem Angenehmen zu verbinden.",
+        "KERAMIKVENEERS",
+        "KRONEN UND BRÜCKEN AUS ZIRKONIUMOXID",
+        "KRONEN UND BRÜCKEN AUS ZIRKONIUMOXID",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnersatz.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800.jpg"
+      ],
+      "markdownFile": "pages/zahnersatz.md",
+      "wordCount": 256
+    },
+    {
+      "slug": "zahnimplantat",
+      "title": "ZAHNIMPLANTAT 5 Vorteile",
+      "menuLabel": "ZAHNIMPLANTAT 5 Vorteile",
+      "summary": "Zahnimplantat – Implantate als Zahnwurzelersatz werden seit etwa 1960 verwendet. Bis heute kann man also auf mehr als 50 Jahre einer erfolgreichen klinischen Langzeitstudie schauen. Weltweit sind mittlerweile viele Millionen Menschen mit Implantaten versorgt. In Deutschland wurde die Implantologie im Jahre 1982 wissenschaftlich anerkannt und ist in ihrem praktischen Einsatz voll ausgereift.",
+      "headings": [
+        "ZAHNIMPLANTATE: NEU ZÄHNE GANZ NATÜRLICH!",
+        "MEHR LEBENSQUALITÄT MIT FEST SITZENDEN ZÄHNEN",
+        "Ein Implantat ist eine künstliche Zahnwurzel, die in den Kiefer eingebracht und auf die der Zahnersatz aufgeschraubt wird. Implantate verursachen kein Fremdkörpergefühl. Das Gefühl im Mund mit Implantatgetragenen Zähnen ist identisch zu den eigenen natürlichen Zähnen. Das Zahnimplantat besteht aus körperverträglichem Material – meistens aus Titan oder keramischen Verbindungen. Titan und Keramik sind weltweit anerkannt körperverträglich – Allergien sind nicht bekannt! Es ist zu vergleichen mit Hüftimplantaten, künstlichen Kniegelenken und anderen Endoprothesen.",
+        "ZAHLEN, DATEN, FAKTEN",
+        "ABLAUF DER BEHANDLUNG",
+        "VORTEILE VON IMPLANTATEN",
+        "ERHALT IHRER GESUNDEN ZÄHNE BEI VERLUST EINES ZAHNES",
+        "ERMÖGLICHT GAUMENFREIEN ZAHNERSATZ BEI VERLUST MEHRERE ZÄHNE",
+        "STABILITÄT BEI KOMPLETTER ZAHNLOSIGKEIT",
+        "QUALITÄT ZAHLT SICH AUS",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnimplantat.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Zahnimplantat-2.jpg"
+      ],
+      "markdownFile": "pages/zahnimplantat.md",
+      "wordCount": 549
+    },
+    {
+      "slug": "kinderzahnheilkunde",
+      "title": "KINDERZAHNHEILKUNDE",
+      "menuLabel": "KINDERZAHNHEILKUNDE",
+      "summary": "Ab dem 30. Lebensmonat bis zum vollendeten 6. Lebensjahr sieht die gesetzliche Krankenkasse die frühkindliche Untersuchung des Milchgebisses vor. Folglich sollte diese einmal jährlich vorgenommen werden. Dabei werden Zähne und Zahnfleisch auf Schädigungen oder bakteriellen Befall untersucht. Außerdem geben wir Ihnen als Eltern wertvolle Hinweise zur Ernährung und zur häuslichen Zahnpflege. So lassen sich schon früh Schädigungen des Milchgebisses vorbeugen. Denn nur das Erkennen und Vorbeugen schützt vor späteren maßgeblichen Eingriffen. Kinderzahnheilkunde ist auch unbedingt Prophylaxe.",
+      "headings": [
+        "KINDERZAHNHEILKUNDE",
+        "Bei der Behandlung von Kindern legen wir besonderen Wert auf Prävention und konservierende Behandlung, also den Zahnerhalt. Im jungen Alter ist die Sensibilisierung für Zahnpflege und Zahnerhalt ausgesprochen nachhaltig und wichtig. Deshalb liegt es uns sehr am Herzen, die Kinder an die richtige Putztechnik zu gewöhnen und die Zähne vor künftigen Schäden zu schützen. Folgend stellen wir Ihnen unsere Leistungen für das kindliche Gebiss vor.",
+        "FRÜHKINDLICHE UNTERSUCHUNG",
+        "KINDERZAHNHNEILKUNDE INDIVIDUALPROPHYLAXE",
+        "Zweimal jährlich sollte bei Ihrem Kind eine Individualprophylaxe durchgeführt werden. Dabei entfernen wir sanft harte und weiche Beläge und polieren die Zahnoberflächen. Denn diese Prophylaxemaßnahmen beugen künftigen Karieserkrankungen vor. Auch wird das Risiko eines Kariesbefalls individuell bestimmt. Wir unterstützen Sie bei der Pflege der Zähne Ihres Kindes.",
+        "KARIESRISIKO BESTIMMEN",
+        "04606 – 95200"
+      ],
+      "images": [
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde.jpg",
+        "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-2.jpg"
+      ],
+      "markdownFile": "pages/kinderzahnheilkunde.md",
+      "wordCount": 262
+    }
+  ],
+  "posts": [
+    {
+      "kind": "post",
+      "id": 9212,
+      "slug": "termine-online-buchen",
+      "title": "Termine online buchen",
+      "url": "https://www.zahnarzt-wanderup.de/termine-online-buchen/",
+      "published": "2024-07-09T09:39:09",
+      "modified": "2024-07-12T15:11:19",
+      "excerpt": "Termine online buchen Liebe Patienten, Wir freuen uns, Ihnen unser neues Terminbuchungssystem vorzustellen. Termine online buchen zu können, bedeutet in erster Linie für Sie: eine freie Zeiteinteilung ganz nach Ihren Wünschen zu jeder Zeit. Dadurch entfallen für Sie lästige – manchmal unvermeidbare – Warteschleifen. Denn mit unserem neuen System erhalten Sie einen Überblick über alle…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/07/Termine-online-buchen.jpg",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Termine online buchen"
+        },
+        {
+          "level": 2,
+          "text": "Online Terminbuchung ganz einfach"
+        },
+        {
+          "level": 3,
+          "text": "Termine online buchen – Datenschutz"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/termine-online-buchen.md"
+    },
+    {
+      "kind": "post",
+      "id": 9128,
+      "slug": "neuer-sterilisationsraum",
+      "title": "Neuer Sterilisationsraum",
+      "url": "https://www.zahnarzt-wanderup.de/neuer-sterilisationsraum/",
+      "published": "2024-05-22T09:25:24",
+      "modified": "2024-05-22T09:34:36",
+      "excerpt": "Neuer Sterilisationsraum Sterilisationsräume in Arztpraxen sind mehr denn je von entscheidender Bedeutung. Sterile Instrumente und Geräte sind entscheidend für die sichere Durchführung von medizinischen Eingriffen, Untersuchungen und Behandlungen. Durch die Verwendung sterilisierter Ausrüstung wird das Risiko von postoperativen Komplikationen oder Infektionen minimiert, was zur Gesundheit und Sicherheit der Patienten und Mitarbeiter beiträgt. Der Sterilisationsraum, kurz…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Sterilisationsraum-Titel.jpg",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Neuer Sterilisationsraum"
+        },
+        {
+          "level": 2,
+          "text": "Vorbeugung"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Steri-Alt-A.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9136
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Steri-Alt-B.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9137
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Steri-neu-A.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9134
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Steri-neu-B.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9135
+        }
+      ],
+      "markdownFile": "posts/neuer-sterilisationsraum.md"
+    },
+    {
+      "kind": "post",
+      "id": 9068,
+      "slug": "karies-bei-kindern",
+      "title": "Karies bei Kindern",
+      "url": "https://www.zahnarzt-wanderup.de/karies-bei-kindern/",
+      "published": "2023-12-01T09:37:23",
+      "modified": "2023-12-01T09:37:24",
+      "excerpt": "Karies bei Kindern Karies bei Kindern ist ein immer größer werdendes Problem. Besonders der Anteil von Kleinkindern mit Karies wächst laut Deutschem Ärzteblatt immer mehr. Eltern sind oft verunsichert, wie die richtige Kariesprophylaxe und -behandlung für Kinder aussieht. Hier beantworten wir einige Fragen rund um das Thema Karies bei Kindern. Was ist Karies? Karies ist…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/12/Karies-bei-Kindern.jpg",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Karies bei Kindern"
+        },
+        {
+          "level": 2,
+          "text": "Was ist Karies?"
+        },
+        {
+          "level": 3,
+          "text": "Nicht auf das eigene Urteil verlassen"
+        },
+        {
+          "level": 3,
+          "text": "Wie wird Karies bei Kindern behandelt?"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/karies-bei-kindern.md"
+    },
+    {
+      "kind": "post",
+      "id": 9020,
+      "slug": "aktuelle-zahnmedizinische-trends",
+      "title": "Aktuelle zahnmedizinische Trends",
+      "url": "https://www.zahnarzt-wanderup.de/aktuelle-zahnmedizinische-trends/",
+      "published": "2023-08-11T15:30:23",
+      "modified": "2023-08-14T14:36:02",
+      "excerpt": "Aktuelle Zahnmedizinische Trends Hier finden Sie aktuelle zahnmedizinische Trends, die ebenso im Fokus unserer modernen Praxis Dr. Peter Hansen und Partner stehen: Ästhetische Zahnheilkunde: Immer mehr Menschen legen Wert auf ein schönes Lächeln. Daher sind ästhetische Behandlungen wie Zahnaufhellung, Veneers (Keramikschalen zur Verblendung der Zähne), hochwertige Kunststofffüllungen, Keramikinlays, vollkeramische Teilkronen und unsichtbare Zahnspangen (wie Invisalign)…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/08/Moderne.jpg",
+      "headings": [
+        {
+          "level": 1,
+          "text": "Aktuelle Zahnmedizinische Trends"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/aktuelle-zahnmedizinische-trends.md"
+    },
+    {
+      "kind": "post",
+      "id": 8904,
+      "slug": "praxiszeiten-juni-2023",
+      "title": "Praxiszeiten August 2023",
+      "url": "https://www.zahnarzt-wanderup.de/praxiszeiten-juni-2023/",
+      "published": "2023-05-25T10:28:06",
+      "modified": "2023-08-28T09:07:09",
+      "excerpt": "Geänderte Praxiszeiten im August Hallo liebe Patienten, wir möchten darauf hinweisen, dass wir im August 2023 zu geänderten Praxiszeiten für Sie da sind. Die Sprechzeiten ab dem 07.08. bis einschließlich 25.08.2023 gestalten sich wie folgt. Montags, Dienstags, Donnerstags 08:00 bis 12:30 Uhr & 14:00 – 18:00 Uhr Mittwochs und Freitags von 08:00 Uhr bis 14:00…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/05/Oeffnungszeiten-Juni-2023.jpg",
+      "headings": [
+        {
+          "level": 3,
+          "text": "Geänderte Praxiszeiten im August"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/praxiszeiten-juni-2023.md"
+    },
+    {
+      "kind": "post",
+      "id": 8884,
+      "slug": "gesunde-mundflora",
+      "title": "Gesunde Mundflora",
+      "url": "https://www.zahnarzt-wanderup.de/gesunde-mundflora/",
+      "published": "2023-04-26T09:26:35",
+      "modified": "2023-04-26T09:28:25",
+      "excerpt": "Eine gesunde Mundflora In unserem Mund ist immer viel los. So leben dort mehr als 800 unterschiedliche Bakterien. Dabei sind diese Bakterien für uns enorm wichtig. Denn dieser sogenannte Biofilm hilft unserer Zahngesundheit, schützt vor Krankheiten und Infektionen. Wenn das Gleichgewicht des Biofilms aus der Balance gerät, bekommen die krankheitsauslösenden Keime Überhand. Dann kann es…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/04/Eine-gesunde-Mundflora-Zahnarzt-Dr.-Peter-Hansen.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Eine gesunde Mundflora"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/gesunde-mundflora.md"
+    },
+    {
+      "kind": "post",
+      "id": 8873,
+      "slug": "nachhaltiges-zaehneputzen",
+      "title": "Nachhaltiges Zähneputzen",
+      "url": "https://www.zahnarzt-wanderup.de/nachhaltiges-zaehneputzen/",
+      "published": "2023-03-08T12:47:26",
+      "modified": "2023-03-10T14:34:00",
+      "excerpt": "Nachhaltiges Zähneputzen OraLactin Pre- und Postbiotische Zahncreme Die Anwendung dieser neuen Mundpflege dient zur Unterstützung und Einstellung einer gesunden Mundflora mit flüssigem Zahnschmelz. Damit zur täglichen Stabilisierung und Wiederherstellung einer gesunden Mundflora. Natürliche prebiotische (die Mundflora unterstützende) Substrate fördern gezielt das Wachstum gesunder Mundbakterien. Postbiotische Zusatzstoffe unterstützen die Regulation und Regeneration einer ausgewogenen gesunden Mundflora.…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/03/Nachhaltiges-Zaehneputzen.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Nachhaltiges Zähneputzen"
+        },
+        {
+          "level": 3,
+          "text": "Wachstum “guter” Bakterien selektiv fördern."
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/nachhaltiges-zaehneputzen.md"
+    },
+    {
+      "kind": "post",
+      "id": 8863,
+      "slug": "restauration-ohne-amalgam",
+      "title": "Restauration ohne Amalgam",
+      "url": "https://www.zahnarzt-wanderup.de/restauration-ohne-amalgam/",
+      "published": "2023-01-30T14:34:00",
+      "modified": "2023-01-30T14:34:01",
+      "excerpt": "Restaurationen ohne Amalgam! Obwohl Amalgam im Verdacht steht, gesundheitsschädlich zu sein, hat es der Gesetzgeber bis heute nicht verboten. Denn es ist ein recht haltbares und trotzdem günstiges Material. Dabei besteht Amalgam aus Quecksilber, Zinn, Silber, Zink und Kupfer. Materialien, die auch für einen Laien nicht wirklich gesundheitsfördernd klingen. Darüber hinaus bringen Studien Amalgam mit…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/01/Restaurationen-ohne-Amalgam-Dr.-Hansen.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Restaurationen ohne Amalgam!"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/restauration-ohne-amalgam.md"
+    },
+    {
+      "kind": "post",
+      "id": 8836,
+      "slug": "unsere-praxiszeiten",
+      "title": "Unsere Praxiszeiten",
+      "url": "https://www.zahnarzt-wanderup.de/unsere-praxiszeiten/",
+      "published": "2022-11-30T10:29:12",
+      "modified": "2022-11-30T10:31:38",
+      "excerpt": "Unsere Praxiszeiten zwischen den Feiertagen und ein kleines Resumee. Liebe Patienten, Mitarbeiter und Freunde des Hauses Zahnarzt Dr. Peter Hansen und Partner. Ein ereignisreiches Jahr 2022 neigt sich dem Ende. So freuen wir uns ganz besonders, seit diesem Jahr Jesper Grünberg fest in unserem Ärzteteam zu begrüßen. Denn so können wir unsere Erfahrungen rund um…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/11/Unsere-Praxiszeiten.jpg",
+      "headings": [],
+      "images": [],
+      "markdownFile": "posts/unsere-praxiszeiten.md"
+    },
+    {
+      "kind": "post",
+      "id": 8810,
+      "slug": "schnarchen",
+      "title": "Schnarchen",
+      "url": "https://www.zahnarzt-wanderup.de/schnarchen/",
+      "published": "2022-10-17T09:39:24",
+      "modified": "2022-10-17T09:40:42",
+      "excerpt": "Schnarchen – des einen Leid, des anderen Leid! In vielen deutschen Schlafzimmern ertönen nachts knatternde Schnarch-Geräusche. Laut einer Studie fühlen sich ca. 30 % aller Bundesbürger vom Schnarchen ihrer Partner gestört. Mit zunehmendem Alter schnarchen sogar 60 % aller Männer und 40 % aller Frauen. Dabei erzeugen die Verursacher teilweise Lautstärken bis zu 90 Dezibel,…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/10/Schnarchen-Schnarch-Schiene-Dr.-Peter-Hansen.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Schnarchen – des einen Leid, des anderen Leid!"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/schnarchen.md"
+    },
+    {
+      "kind": "post",
+      "id": 8801,
+      "slug": "aesthetischer-zahnersatz",
+      "title": "Ästhetischer Zahnersatz",
+      "url": "https://www.zahnarzt-wanderup.de/aesthetischer-zahnersatz/",
+      "published": "2022-09-19T16:12:23",
+      "modified": "2022-09-19T16:12:23",
+      "excerpt": "Ästhetischer Zahnersatz – schöne und vollständige Zähne. Ästhetischer Zahnersatz und die wissenschaftlichen Erkenntnisse dieser Behandlung entwickeln sich in den letzten Jahren stark weiter. Dabei denken die meisten Patienten beim Thema Zahnersatz zuerst an die Funktion ihrer Zähne. Und sie liegen damit auch sehr richtig. Zumindest, was rein mechanische Aspekte betrifft. Denn unsere Zähne sichern sich…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/09/Aesthetischer-Zahnersatz-Dr.-Peter-Hansen-Schleswig-Flensburg.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Ästhetischer Zahnersatz – schöne und vollständige Zähne."
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/aesthetischer-zahnersatz.md"
+    },
+    {
+      "kind": "post",
+      "id": 8794,
+      "slug": "kinderzahnheilkunde-im-fokus",
+      "title": "Kinderzahnheilkunde im Fokus",
+      "url": "https://www.zahnarzt-wanderup.de/kinderzahnheilkunde-im-fokus/",
+      "published": "2022-07-28T16:19:55",
+      "modified": "2022-12-09T12:27:05",
+      "excerpt": "Kinderzahnheilkunde im Fokus Kinderzahnheilkunde und Kinderprophylaxe spielen eine immer wichtigere Rolle. Denn diese legen den Grundstein zu einer meist sorgenfreien Zahngesundheit in der Jugend und im folgenden Leben. Noch in den späten 80ern und 90ern stand in Deutschland ein Zahnarztbesuch für Kinder oft nur bei Schmerzen an. Dabei waren Zahnbeschädigungen oder Zahnverluste ziemlich üblich. So…",
+      "featuredImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/07/kinderzahnheilkunde-Schleswig-Flensburg.jpg",
+      "headings": [
+        {
+          "level": 2,
+          "text": "Kinderzahnheilkunde im Fokus"
+        }
+      ],
+      "images": [],
+      "markdownFile": "posts/kinderzahnheilkunde-im-fokus.md"
+    }
+  ],
+  "pages": [
+    {
+      "kind": "page",
+      "id": 9151,
+      "slug": "termine-online",
+      "title": "TERMINE ONLINE",
+      "url": "https://www.zahnarzt-wanderup.de/termine-online/",
+      "published": "2024-06-17T15:37:26",
+      "modified": "2025-02-13T18:00:51",
+      "excerpt": "Termine online Suchen Sie sich jetzt Ihren Termin einfach aus. Liebe Patienten, wir möchten Ihnen die Zusammenarbeit mit uns so einfach wie möglich gestalten. Daher haben wir uns zu der Möglichkeit entschlossen, Termine buchen zu können. Sie können frei auswählen und sich direkt auf unserer Webseite den am besten passenden Termin buchen. So einfach geht…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Termine online"
+        },
+        {
+          "level": 2,
+          "text": "Suchen Sie sich jetzt Ihren Termin einfach aus."
+        },
+        {
+          "level": 3,
+          "text": "So einfach geht es:"
+        },
+        {
+          "level": 3,
+          "text": "Datenschutz"
+        },
+        {
+          "level": 3,
+          "text": "Im Notfall"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/06/Online-Termine.jpg",
+          "alt": "Online-Termine",
+          "caption": null,
+          "mediaId": 9152
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/06/Termine-online-buchen.jpg",
+          "alt": "Termine-online-buchen",
+          "caption": null,
+          "mediaId": 9179
+        }
+      ],
+      "markdownFile": "pages/termine-online.md"
+    },
+    {
+      "kind": "page",
+      "id": 8915,
+      "slug": "50-jahre-praxis",
+      "title": "50 Jahre Praxis",
+      "url": "https://www.zahnarzt-wanderup.de/50-jahre-praxis/",
+      "published": "2023-07-03T11:35:48",
+      "modified": "2026-01-27T12:15:01",
+      "excerpt": "50 Jahre Praxis für Zahnheilkunde Es ist schon etwas Besonderes, wenn eine Zahnarztpraxis 50 Jahre lang an einem Ort in Familienhand betrieben wird. Als der jetzige Inhaber Dr. Peter Hansen 1993 die Praxis von seinem Vater Dr. Hans A. Hansen übernahm, waren die Würfel längst gefallen. Das Zahnmedizinstudium wurde im Januar 1986 in Göteborg begonnen.…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "50 Jahre Praxis für Zahnheilkunde"
+        },
+        {
+          "level": 3,
+          "text": "Zahnärzte in Tradition"
+        },
+        {
+          "level": 3,
+          "text": "Locker-freundliche Praxisfamilie"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-63.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9386
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/07/uni-greifswald.jpg",
+          "alt": "uni-greifswald",
+          "caption": null,
+          "mediaId": 8923
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/07/Praxis-30er.jpg",
+          "alt": "Praxis-30er",
+          "caption": null,
+          "mediaId": 8932
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-74.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9433
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2018/11/Praxisraeume-Zahnarzt-Flensburg-Wanderup-Warten.jpg",
+          "alt": "Praxisräume-Zahnarzt-Flensburg-Wanderup-Warten",
+          "caption": null,
+          "mediaId": null
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-72.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9431
+        }
+      ],
+      "markdownFile": "pages/50-jahre-praxis.md"
+    },
+    {
+      "kind": "page",
+      "id": 8820,
+      "slug": "cookie-richtlinie-eu",
+      "title": "Cookie-Richtlinie (EU)",
+      "url": "https://www.zahnarzt-wanderup.de/cookie-richtlinie-eu/",
+      "published": "2022-10-31T09:36:11",
+      "modified": "2022-12-09T12:22:01",
+      "excerpt": "",
+      "featuredImage": null,
+      "headings": [],
+      "images": [],
+      "markdownFile": "pages/cookie-richtlinie-eu.md"
+    },
+    {
+      "kind": "page",
+      "id": 8594,
+      "slug": "praxisraeume",
+      "title": "PRAXISRÄUME",
+      "url": "https://www.zahnarzt-wanderup.de/praxisraeume/",
+      "published": "2022-04-07T11:44:39",
+      "modified": "2026-01-30T17:10:28",
+      "excerpt": "UNSERE PRAXISRÄUME Praxis Dr. Peter Hansen und Partner Seit nunmehr über 50 Jahren bestehen die Praxisräume in Wanderup. Dabei nutzen Patienten aus dem gesamten Gebiet Schleswig Flensburg die Vorteile einer ländlichen Umgebung und dennoch hochmodernen Infrastruktur. Das fängt bei ausreichend Parkplätzen direkt vor der Zahnarztpraxis an. Innovative medizinische Geräte sowie intensive Fortbildungen bestimmen den Arbeitsablauf…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "UNSERE PRAXISRÄUME"
+        },
+        {
+          "level": 2,
+          "text": "Praxis Dr. Peter Hansen und Partner"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250220_Zahnarzt_Wanderup_1920px-24.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9412
+        }
+      ],
+      "markdownFile": "pages/praxisraeume.md"
+    },
+    {
+      "kind": "page",
+      "id": 8445,
+      "slug": "e-mail-kontakt",
+      "title": "E-MAIL KONTAKT",
+      "url": "https://www.zahnarzt-wanderup.de/e-mail-kontakt/",
+      "published": "2022-04-06T10:25:33",
+      "modified": "2024-12-12T12:30:01",
+      "excerpt": "",
+      "featuredImage": null,
+      "headings": [],
+      "images": [],
+      "markdownFile": "pages/e-mail-kontakt.md"
+    },
+    {
+      "kind": "page",
+      "id": 8435,
+      "slug": "kontakt",
+      "title": "KONTAKT",
+      "url": "https://www.zahnarzt-wanderup.de/kontakt/",
+      "published": "2022-04-06T10:02:48",
+      "modified": "2025-09-24T16:26:52",
+      "excerpt": "DER KONTAKT ZU UNS IST GANZ LEICHT 04606 – 9520 0 info[at]zahnarzt-wanderup.de Praxiszeiten: Montags, bis Donnerstags 08:00 bis 20:00 Uhr. Sowie Freitags von 08:00 bis 15:00 Uhr Zahnarztpraxis Dr. Peter Hansen & Partner Süderweg 3 Fax: 04606 – 95 20 20 E-Mail: info[at]zahnarzt-wanderup.de Kompetentes Zahnarztteam erwünscht? Ihre Gesundheit ist unser Beruf. Dabei steht Ihnen ein…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "DER KONTAKT ZU UNS IST GANZ LEICHT"
+        },
+        {
+          "level": 2,
+          "text": "04606 – 9520 0"
+        },
+        {
+          "level": 3,
+          "text": "info[at]zahnarzt-wanderup.de"
+        },
+        {
+          "level": 3,
+          "text": "Praxiszeiten: Montags, bis Donnerstags 08:00 bis 20:00 Uhr. Sowie Freitags von 08:00 bis 15:00 Uhr"
+        },
+        {
+          "level": 2,
+          "text": "Kompetentes Zahnarztteam erwünscht?"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/10/POST-IT-NEU-Okt-2024.jpg",
+          "alt": "Fair Play Post IT",
+          "caption": null,
+          "mediaId": 9339
+        }
+      ],
+      "markdownFile": "pages/kontakt.md"
+    },
+    {
+      "kind": "page",
+      "id": 8374,
+      "slug": "service",
+      "title": "SERVICE",
+      "url": "https://www.zahnarzt-wanderup.de/service/",
+      "published": "2022-04-05T16:38:02",
+      "modified": "2025-01-10T08:49:02",
+      "excerpt": "UNSER SERVICE FÜR SIE ÖFFNUNGSZEITEN Unser Team und Service steht Ihnen Mo – Do von 08:00 bis 20:00 und Freitag von 08:00 bis 15:00 Uhr zur Verfügung. AB SOFORT: TERMINE ONLINE Ab sofort können Sie Termine bei uns online buchen. Auf der Seite Termine online finden Sie alle Informationen dazu. MEHRSPRACHIG Wenn Sie schwedisch, dänisch,…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "UNSER SERVICE FÜR SIE"
+        },
+        {
+          "level": 4,
+          "text": "ÖFFNUNGSZEITEN"
+        },
+        {
+          "level": 4,
+          "text": "AB SOFORT: TERMINE ONLINE"
+        },
+        {
+          "level": 4,
+          "text": "MEHRSPRACHIG"
+        },
+        {
+          "level": 4,
+          "text": "NEUPATIENTEN INFORMATION"
+        },
+        {
+          "level": 4,
+          "text": "DIGITALER ANAMNESEBOGEN"
+        },
+        {
+          "level": 4,
+          "text": "RECALL SYSTEM"
+        },
+        {
+          "level": 4,
+          "text": "ERINNERUNGSSERVICE"
+        },
+        {
+          "level": 4,
+          "text": "BERATUNGSSERVICE"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/08/Service-Zahnarzt-Praxis.png",
+          "alt": "Service-Zahnarzt-Praxis",
+          "caption": null,
+          "mediaId": 9286
+        }
+      ],
+      "markdownFile": "pages/service.md"
+    },
+    {
+      "kind": "page",
+      "id": 8367,
+      "slug": "digitales-roentgen",
+      "title": "DIGITALES RÖNTGEN",
+      "url": "https://www.zahnarzt-wanderup.de/digitales-roentgen/",
+      "published": "2022-04-05T16:23:21",
+      "modified": "2024-08-27T12:36:48",
+      "excerpt": "DIGITALES RÖNTGEN Gerade im zahnmedizinischen Bereich sind Röntgenaufnahmen auch in der heutigen Zeit unverzichtbar. Dabei gilt: Je niedriger die Strahlenbelastung, desto besser. Bei der Diagnostik und Behandlung haben wir uns deshalb für den Einsatz eines digitalen Röntgengerätes entschieden. Diese Art der Aufnahmen haben entscheidende Vorteile, die wir Ihnen hier gerne aufzeigen möchten: TERMIN UNTER:04606 –…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "DIGITALES RÖNTGEN"
+        },
+        {
+          "level": 3,
+          "text": "Gerade im zahnmedizinischen Bereich sind Röntgenaufnahmen auch in der heutigen Zeit unverzichtbar. Dabei gilt: Je niedriger die Strahlenbelastung, desto besser. Bei der Diagnostik und Behandlung haben wir uns deshalb für den Einsatz eines digitalen Röntgengerätes entschieden. Diese Art der Aufnahmen haben entscheidende Vorteile, die wir Ihnen hier gerne aufzeigen möchten:"
+        },
+        {
+          "level": 4,
+          "text": "ABLAUF EINER RÖNTGENAUFNAHME"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/zahnarzt-wanderup-flensburg-digitales-roentgen.jpg",
+          "alt": "zahnarzt-wanderup-flensburg-digitales-röntgen",
+          "caption": null,
+          "mediaId": 7724
+        }
+      ],
+      "markdownFile": "pages/digitales-roentgen.md"
+    },
+    {
+      "kind": "page",
+      "id": 8359,
+      "slug": "keimreduktion",
+      "title": "KEIMREDUKTION",
+      "url": "https://www.zahnarzt-wanderup.de/keimreduktion/",
+      "published": "2022-04-05T16:07:48",
+      "modified": "2024-08-27T12:52:24",
+      "excerpt": "KEIMREDUKTION Erkrankungen der Wurzelkanäle sind fast immer auf die Aktivität von Bakterien zurückzuführen. Diese befallen das Zahninnere und lösen dort schmerzhafte Wurzelentzündungen aus. Um diese Bakterien möglichst effektiv zu beseitigen, führen wir im Rahmen der Wurzelkanalbehandlung die so genannte antibakterielle photodynamische Therapie durch. Bei diesem Verfahren werden die Keime um bis zu 99,99% reduziert und…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "KEIMREDUKTION"
+        },
+        {
+          "level": 3,
+          "text": "Erkrankungen der Wurzelkanäle sind fast immer auf die Aktivität von Bakterien zurückzuführen. Diese befallen das Zahninnere und lösen dort schmerzhafte Wurzelentzündungen aus. Um diese Bakterien möglichst effektiv zu beseitigen, führen wir im Rahmen der Wurzelkanalbehandlung die so genannte antibakterielle photodynamische Therapie durch. Bei diesem Verfahren werden die Keime um bis zu 99,99% reduziert und das vollkommen schmerzlos."
+        },
+        {
+          "level": 4,
+          "text": "DAS VERFAHREN"
+        },
+        {
+          "level": 4,
+          "text": "FREI VON NEBENWIRKUNGEN"
+        },
+        {
+          "level": 3,
+          "text": "Da sich der stark reaktive Sauerstoff sehr schnell verflüchtigt, sind keinerlei Nebenwirkungen der Behandlung zu erwarten. Auch ist das Verfahren an sich völlig schmerzfrei. Zur Wirksamkeit der Methode liegen sehr vielversprechende Ergebnisse vor. Jedoch sind von den großen Forschungszentren noch keine aussagekräftigen Forschungsprojekte durchgeführt worden. In der Praxis erleben wir sehr gute Erfahrungen mit diesem Verfahren . So konnten wir eine Erfolgsquote von nahezu hundert Prozent erreichen. Während die herkömmliche Behandlung mit einer Heilungswahrscheinlichkeit zwischen fünfundsiebzig und maximal achtzig Prozent anzusiedeln ist."
+        },
+        {
+          "level": 4,
+          "text": "VORTEIL DER PHOTODYNAMISCHEN KEIMREDUKTION"
+        },
+        {
+          "level": 4,
+          "text": "REVISION EINER WURZELKANALBEHANDLUNG"
+        },
+        {
+          "level": 4,
+          "text": "KOSTENÜBERNAHME"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion-mikroskop.jpg",
+          "alt": "zahnarzt-wanderup-flensburg-keimreduktion-mikroskop",
+          "caption": null,
+          "mediaId": 8477
+        }
+      ],
+      "markdownFile": "pages/keimreduktion.md"
+    },
+    {
+      "kind": "page",
+      "id": 8337,
+      "slug": "mikroskop",
+      "title": "DENTALE MIKROSKOP",
+      "url": "https://www.zahnarzt-wanderup.de/mikroskop/",
+      "published": "2022-04-05T15:27:59",
+      "modified": "2024-08-28T11:51:32",
+      "excerpt": "DAS DENTALE MIKROSKOP Der Erfolg einer Wurzelkanalbehandlung steht in unmittelbarem Zusammenhang mit den Sichtverhältnissen. Daher kommt in unserer Praxis grundsätzlich das Dentale Mikroskop zum Einsatz; vor allem bei der Behandlung von Wurzelkanälen. Denn moderne Geräte ermöglichen eine vergrößerte Darstellung um das dreiundzwanzig bis dreißigfache. Auch findet die Behandlung unter optimaler Beleuchtung statt, sodass perfekte Bedingungen…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "DAS DENTALE MIKROSKOP"
+        },
+        {
+          "level": 3,
+          "text": "Der Erfolg einer Wurzelkanalbehandlung steht in unmittelbarem Zusammenhang mit den Sichtverhältnissen. Daher kommt in unserer Praxis grundsätzlich das Dentale Mikroskop zum Einsatz; vor allem bei der Behandlung von Wurzelkanälen. Denn moderne Geräte ermöglichen eine vergrößerte Darstellung um das dreiundzwanzig bis dreißigfache. Auch findet die Behandlung unter optimaler Beleuchtung statt, sodass perfekte Bedingungen für das Auffinden der Strukturen vorliegen."
+        },
+        {
+          "level": 4,
+          "text": "ENDODONTIE – DIE BESONDEREN HERAUSFORDERUNGEN"
+        },
+        {
+          "level": 4,
+          "text": "GEKRÜMMTE (OBLITERIERTE) WURZELKANÄLE"
+        },
+        {
+          "level": 4,
+          "text": "DENTIKEL"
+        },
+        {
+          "level": 4,
+          "text": "REVISION EINER WURZELKANALBEHANDLUNG"
+        },
+        {
+          "level": 4,
+          "text": "KANALANZAHL"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion.jpg",
+          "alt": "zahnarzt-wanderup-dentale Mikroskop flensburg-keimreduktion",
+          "caption": null,
+          "mediaId": 8539
+        }
+      ],
+      "markdownFile": "pages/mikroskop.md"
+    },
+    {
+      "kind": "page",
+      "id": 8287,
+      "slug": "unsere-zahntechnik",
+      "title": "UNSERE ZAHNTECHNIK",
+      "url": "https://www.zahnarzt-wanderup.de/unsere-zahntechnik/",
+      "published": "2022-04-05T11:54:23",
+      "modified": "2026-01-29T09:49:01",
+      "excerpt": "UNSERE ZAHNTECHNIK Um Ihnen sämtliche Versorgungsleistungen aus einer Hand bieten zu können, haben wir eine hauseigene Zahntechnik für Sie mit den neuesten Geräten der High-End Zahntechnik eingerichtet. Von der Chirurgie über die konservierende Behandlung bis hin zu hochwertigem, handgefertigtem Zahnersatz erhalten Sie alles in unserem Hause, individuell auf Sie angefertigt. Dadurch besteht eine sehr enge…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "UNSERE ZAHNTECHNIK"
+        },
+        {
+          "level": 4,
+          "text": "DIE BESONDEREN VORTEILE FÜR SIE"
+        },
+        {
+          "level": 2,
+          "text": "In unserer hauseigenenZahntechnik fertigen wir für Sie"
+        },
+        {
+          "level": 2,
+          "text": "UNSERE MODERNE LABORTECHNIK – GERÄTE"
+        },
+        {
+          "level": 4,
+          "text": "FÜNF – ACHS – FRÄSMASCHINE UND PARALLELFRÄSGERÄT"
+        },
+        {
+          "level": 2,
+          "text": "INLABMCX5 FIRMA SIRONA"
+        },
+        {
+          "level": 2,
+          "text": "DREIDIMENSIONALES SCANNEN VON MODELLEN UND ZAHNERSATZ"
+        },
+        {
+          "level": 2,
+          "text": "Arbeiten unter dem Mikroskop"
+        },
+        {
+          "level": 2,
+          "text": "CEREC"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-7.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9454
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-43.jpg",
+          "alt": "",
+          "caption": "Imke Hansen-Ralfs",
+          "mediaId": 9400
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-33.jpg",
+          "alt": "",
+          "caption": "Michael Arp",
+          "mediaId": 9455
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-4.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9464
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-6.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9459
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-8.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9471
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-10.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9466
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-25.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9484
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-12.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9468
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-23.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9465
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-26.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9488
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-27.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9462
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-29.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9490
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-30.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9494
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-32.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9482
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-36.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9478
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-39.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9487
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-17.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9457
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-41.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9480
+        }
+      ],
+      "markdownFile": "pages/unsere-zahntechnik.md"
+    },
+    {
+      "kind": "page",
+      "id": 8121,
+      "slug": "team",
+      "title": "TEAM",
+      "url": "https://www.zahnarzt-wanderup.de/team/",
+      "published": "2022-04-04T12:29:05",
+      "modified": "2026-04-24T09:51:33",
+      "excerpt": "UNSER TEAM EMPFANG UND VERWALTUNG Michaela Ernst-Thoröe Zahnmedizinische Verwaltungsassistentin E-Mail: info@zahnarzt-wanderup.de Seit 2009 in unserer Praxis Kirsten Zemke-Vogel Zahnmedizinische Fachangestellte E-Mail: info@zahnarzt-wanderup.de Seit 1993 in unserer Praxis Sabrina Volquardsen Zahnmedizinische Fachangestellte Seit 1997 in unserer Praxis Katja Windzio Buchhaltung Seit 1999 in unserer Praxis ZAHNMEDIZINISCHE PROHYLAXE ASSISTENZ Nadja Schleuter Zahnmedizinische Prophylaxeassistenz Seit 2017 in unserer Praxis Nicole Brodersen Zahnmedizinische Prophylaxeassistenz Seit…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "UNSER TEAM"
+        },
+        {
+          "level": 2,
+          "text": "EMPFANG UND VERWALTUNG"
+        },
+        {
+          "level": 2,
+          "text": "Michaela Ernst-Thoröe"
+        },
+        {
+          "level": 2,
+          "text": "Kirsten Zemke-Vogel"
+        },
+        {
+          "level": 2,
+          "text": "Sabrina Volquardsen"
+        },
+        {
+          "level": 2,
+          "text": "Katja Windzio"
+        },
+        {
+          "level": 2,
+          "text": "ZAHNMEDIZINISCHE PROHYLAXE ASSISTENZ"
+        },
+        {
+          "level": 2,
+          "text": "Nadja Schleuter"
+        },
+        {
+          "level": 2,
+          "text": "Nicole Brodersen"
+        },
+        {
+          "level": 2,
+          "text": "Kathrin Gutzeit"
+        },
+        {
+          "level": 2,
+          "text": "Zahnmedizinische Fachangestellte"
+        },
+        {
+          "level": 2,
+          "text": "Christina Holthusen"
+        },
+        {
+          "level": 2,
+          "text": "Tinka Hansen"
+        },
+        {
+          "level": 2,
+          "text": "Hannah Gresch"
+        },
+        {
+          "level": 2,
+          "text": "Svenja Rabe"
+        },
+        {
+          "level": 2,
+          "text": "LABOR"
+        },
+        {
+          "level": 2,
+          "text": "Michael Arp"
+        },
+        {
+          "level": 2,
+          "text": "Imke Hansen"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/03/Zahnarzt-Wanderup_Gruppenbild.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9555
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-15.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9395
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-04.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9396
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-08.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9397
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-02.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9398
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-40.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9401
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-14.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9399
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/02/kathrin_gutzeit.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9542
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-28.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9499
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-25.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9517
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-23.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9518
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/02/svenja_rabe.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9541
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/251020_Zahnarzt_Wanderup-33.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9455
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/07/Zahnarzt-Wanderup-Flensburg-IMKE-HANSEN.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 8956
+        }
+      ],
+      "markdownFile": "pages/team.md"
+    },
+    {
+      "kind": "page",
+      "id": 8113,
+      "slug": "praxis",
+      "title": "PRAXIS",
+      "url": "https://www.zahnarzt-wanderup.de/praxis/",
+      "published": "2022-04-04T11:58:12",
+      "modified": "2024-08-28T12:11:40",
+      "excerpt": "UNSERE PRAXISRÄUME Praxis Dr. Hansen & Partner Seit nunmehr über 50 Jahren bestehen die Praxisräume in Wanderup. Dabei nutzen Patienten aus dem gesamten Gebiet Schleswig Flensburg die Vorteile einer ländlichen Umgebung und dennoch hochmodernen Infrastruktur. Das fängt bei ausreichend Parkplätzen direkt vor der Zahnarztpraxis an. Innovative medizinische Geräte sowie intensive Fortbildungen bestimmen den Arbeitsablauf unseres…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "UNSERE PRAXISRÄUME"
+        },
+        {
+          "level": 2,
+          "text": "Praxis Dr. Hansen & Partner"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Praxis-1800.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Praxis-1800",
+          "caption": null,
+          "mediaId": 8499
+        }
+      ],
+      "markdownFile": "pages/praxis.md"
+    },
+    {
+      "kind": "page",
+      "id": 8072,
+      "slug": "zahnaerzte",
+      "title": "ZAHNÄRZTE",
+      "url": "https://www.zahnarzt-wanderup.de/zahnaerzte/",
+      "published": "2022-04-04T10:48:33",
+      "modified": "2026-03-04T15:17:14",
+      "excerpt": "DR. PETER HANSEN ZAHNARZT Warum bin ich Zahnarzt? Da mein Vater Zahnarzt war, bin ich mit dem Thema Zahnmedizin groß geworden. Es gehört irgendwie schon immer zu meinem täglichen Leben. Da es auch noch ein faszinierender Beruf ist, war es irgendwie logisch für mich Zahnmedizin zu studieren. Mitgliedschaften Deutsche Gesellschaft für Zahn-, Mund- und Kieferkrankheiten…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "DR. PETER HANSEN"
+        },
+        {
+          "level": 4,
+          "text": "ZAHNARZT"
+        },
+        {
+          "level": 2,
+          "text": "Warum bin ich Zahnarzt?"
+        },
+        {
+          "level": 2,
+          "text": "Mitgliedschaften"
+        },
+        {
+          "level": 2,
+          "text": "TYARK BÜHRING"
+        },
+        {
+          "level": 4,
+          "text": "ZAHNARZT"
+        },
+        {
+          "level": 4,
+          "text": "WEITERES ZU TYARK BÜHRING"
+        },
+        {
+          "level": 2,
+          "text": "Warum bin ich Zahnarzt?"
+        },
+        {
+          "level": 2,
+          "text": "JESPER GRÜNBERG"
+        },
+        {
+          "level": 4,
+          "text": "ZAHNARZT"
+        },
+        {
+          "level": 2,
+          "text": "Warum bin ich Zahnarzt?"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-60.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9383
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-50.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9407
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-56.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9408
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-52.jpg",
+          "alt": "",
+          "caption": null,
+          "mediaId": 9409
+        }
+      ],
+      "markdownFile": "pages/zahnaerzte.md"
+    },
+    {
+      "kind": "page",
+      "id": 8055,
+      "slug": "news",
+      "title": "NEWS – 1 A informativ",
+      "url": "https://www.zahnarzt-wanderup.de/news/",
+      "published": "2022-04-01T11:23:12",
+      "modified": "2024-08-28T11:56:55",
+      "excerpt": "",
+      "featuredImage": null,
+      "headings": [],
+      "images": [],
+      "markdownFile": "pages/news.md"
+    },
+    {
+      "kind": "page",
+      "id": 8012,
+      "slug": "home",
+      "title": "HOME",
+      "url": "https://www.zahnarzt-wanderup.de/",
+      "published": "2022-04-01T10:26:08",
+      "modified": "2025-02-13T18:00:18",
+      "excerpt": "HERZLICH WILLKOMMEN“Jeder Tag, an dem du nicht lächelst, ist ein verlorener Tag.” Charlie Chaplin In unserer heutigen, schönheitsbewussten Welt ist ein strahlendes Lächeln die schönste Visitenkarte. Doch oft wird dabei vergessen, dass hinter »weißen Zähnen« gesunde Zähne stehen. Diese Gesundheit ist Ihr höchstes Gut. Um so wichtiger ist es, dass Sie sich damit in gute…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "HERZLICH WILLKOMMEN“Jeder Tag, an dem du nicht lächelst, ist ein verlorener Tag.” Charlie Chaplin"
+        },
+        {
+          "level": 2,
+          "text": "Ab sofort können Sie Termine online buchen."
+        },
+        {
+          "level": 3,
+          "text": "Praxiszeiten: Montags, bis Donnerstags 08:00 bis 20:00 Uhr. Sowie Freitags von 08:00 bis 15:00 Uhr"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/07/50-jahre.jpg",
+          "alt": "Dr. Peter Hansen 50-jahre Button",
+          "caption": null,
+          "mediaId": 8984
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/10/POST-IT-NEU-Okt-2024.jpg",
+          "alt": "Fair Play Post IT",
+          "caption": null,
+          "mediaId": 9339
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-roentgen.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-röntgen",
+          "caption": "Wurzelbehandlung",
+          "mediaId": 7645
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-paradontitis.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-paradontitis",
+          "caption": "Parodontitis",
+          "mediaId": 7647
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-kiefergelenk-problem.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-kiefergelenk-problem",
+          "caption": "Kiefergelenkproblem",
+          "mediaId": 7648
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-prophylaxe.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-prophylaxe",
+          "caption": "Prophylaxe",
+          "mediaId": 7649
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-bleaching.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-bleaching",
+          "caption": "Bleaching",
+          "mediaId": 7650
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-fuellungen.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-füllungen",
+          "caption": "Füllungen",
+          "mediaId": 7651
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-cerec.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-cerec",
+          "caption": "Cerec",
+          "mediaId": 7652
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-prothesen.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-prothesen",
+          "caption": "Prothesen",
+          "mediaId": 7653
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-zahnersatz.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-zahnersatz",
+          "caption": "Zahnersatz",
+          "mediaId": 7654
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-zahnimplantat.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-zahnimplantat",
+          "caption": "Zahnimplantat",
+          "mediaId": 7655
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-kinderzahnheilkunde.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-kinderzahnheilkunde",
+          "caption": "Kinderzahnheilkunde",
+          "mediaId": 7657
+        }
+      ],
+      "markdownFile": "pages/home.md"
+    },
+    {
+      "kind": "page",
+      "id": 8008,
+      "slug": "kinderzahnheilkunde",
+      "title": "KINDERZAHNHEILKUNDE",
+      "url": "https://www.zahnarzt-wanderup.de/kinderzahnheilkunde/",
+      "published": "2022-04-01T10:08:17",
+      "modified": "2024-08-28T11:36:16",
+      "excerpt": "KINDERZAHNHEILKUNDE Bei der Behandlung von Kindern legen wir besonderen Wert auf Prävention und konservierende Behandlung, also den Zahnerhalt. Im jungen Alter ist die Sensibilisierung für Zahnpflege und Zahnerhalt ausgesprochen nachhaltig und wichtig. Deshalb liegt es uns sehr am Herzen, die Kinder an die richtige Putztechnik zu gewöhnen und die Zähne vor künftigen Schäden zu schützen.…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "KINDERZAHNHEILKUNDE"
+        },
+        {
+          "level": 3,
+          "text": "Bei der Behandlung von Kindern legen wir besonderen Wert auf Prävention und konservierende Behandlung, also den Zahnerhalt. Im jungen Alter ist die Sensibilisierung für Zahnpflege und Zahnerhalt ausgesprochen nachhaltig und wichtig. Deshalb liegt es uns sehr am Herzen, die Kinder an die richtige Putztechnik zu gewöhnen und die Zähne vor künftigen Schäden zu schützen. Folgend stellen wir Ihnen unsere Leistungen für das kindliche Gebiss vor."
+        },
+        {
+          "level": 4,
+          "text": "FRÜHKINDLICHE UNTERSUCHUNG"
+        },
+        {
+          "level": 4,
+          "text": "KINDERZAHNHNEILKUNDE INDIVIDUALPROPHYLAXE"
+        },
+        {
+          "level": 3,
+          "text": "Zweimal jährlich sollte bei Ihrem Kind eine Individualprophylaxe durchgeführt werden. Dabei entfernen wir sanft harte und weiche Beläge und polieren die Zahnoberflächen. Denn diese Prophylaxemaßnahmen beugen künftigen Karieserkrankungen vor. Auch wird das Risiko eines Kariesbefalls individuell bestimmt. Wir unterstützen Sie bei der Pflege der Zähne Ihres Kindes."
+        },
+        {
+          "level": 4,
+          "text": "KARIESRISIKO BESTIMMEN"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde",
+          "caption": null,
+          "mediaId": 8535
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-2.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde-2",
+          "caption": null,
+          "mediaId": 8536
+        }
+      ],
+      "markdownFile": "pages/kinderzahnheilkunde.md"
+    },
+    {
+      "kind": "page",
+      "id": 8004,
+      "slug": "fuellungen",
+      "title": "FÜLLUNGEN",
+      "url": "https://www.zahnarzt-wanderup.de/fuellungen/",
+      "published": "2022-04-01T10:01:17",
+      "modified": "2024-08-27T12:40:09",
+      "excerpt": "FÜLLUNGEN: AMALGAMSANIERUNG Amalgam ist ein haltbares, leicht zu verarbeitendes Material, das bereits seit vielen Jahren in der Zahnmedizin verwendet wird. Es besteht aus Quecksilber, Silber, Zinn, Zink und Kupfer. Obwohl es im Verdacht steht, durch die Freisetzung von Quecksilber bei der Verarbeitung gesundheitsschädlich zu sein, hat es der Gesetzgeber bislang nicht verboten. Allerdings wurde das…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "FÜLLUNGEN: AMALGAMSANIERUNG"
+        },
+        {
+          "level": 3,
+          "text": "Amalgam ist ein haltbares, leicht zu verarbeitendes Material, das bereits seit vielen Jahren in der Zahnmedizin verwendet wird. Es besteht aus Quecksilber, Silber, Zinn, Zink und Kupfer. Obwohl es im Verdacht steht, durch die Freisetzung von Quecksilber bei der Verarbeitung gesundheitsschädlich zu sein, hat es der Gesetzgeber bislang nicht verboten. Allerdings wurde das quecksilberhaltige Material bereits mit verschiedenen Symptomen in Verbindung gebracht. Dazu gehören Nervenschäden, eine Begünstigung von Multipler Sklerose, eine erhöhte Allergieneigung und Infektanfälligkeit sowie Nierenprobleme. Wir haben uns deswegen bereits 1995 dazu entschieden, ein amalgamfreies Behandlungskonzept zu verfolgen."
+        },
+        {
+          "level": 4,
+          "text": "AMALGAM – MÖGLICHE SCHÄDEN"
+        },
+        {
+          "level": 2,
+          "text": "ENTFERNUNG VON AMALGAMFÜLLUNGEN"
+        },
+        {
+          "level": 2,
+          "text": "MODERNE FÜLLUNGEN, KOMPOSITFÜLLUNGEN IN ADHÄSIVTECHNIK"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Fuellungen.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Füllungen",
+          "caption": null,
+          "mediaId": 8517
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Fuellungen-2.jpg",
+          "alt": "Zahnarzt-Wanderup-flensburg-Fuellungen-2",
+          "caption": null,
+          "mediaId": 8519
+        }
+      ],
+      "markdownFile": "pages/fuellungen.md"
+    },
+    {
+      "kind": "page",
+      "id": 7986,
+      "slug": "zahnimplantat",
+      "title": "ZAHNIMPLANTAT 5 Vorteile",
+      "url": "https://www.zahnarzt-wanderup.de/zahnimplantat/",
+      "published": "2022-04-01T09:41:28",
+      "modified": "2024-08-28T15:56:33",
+      "excerpt": "ZAHNIMPLANTATE: NEU ZÄHNE GANZ NATÜRLICH! MEHR LEBENSQUALITÄT MIT FEST SITZENDEN ZÄHNEN Ein Implantat ist eine künstliche Zahnwurzel, die in den Kiefer eingebracht und auf die der Zahnersatz aufgeschraubt wird. Implantate verursachen kein Fremdkörpergefühl. Das Gefühl im Mund mit Implantatgetragenen Zähnen ist identisch zu den eigenen natürlichen Zähnen. Das Zahnimplantat besteht aus körperverträglichem Material – meistens…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "ZAHNIMPLANTATE: NEU ZÄHNE GANZ NATÜRLICH!"
+        },
+        {
+          "level": 4,
+          "text": "MEHR LEBENSQUALITÄT MIT FEST SITZENDEN ZÄHNEN"
+        },
+        {
+          "level": 3,
+          "text": "Ein Implantat ist eine künstliche Zahnwurzel, die in den Kiefer eingebracht und auf die der Zahnersatz aufgeschraubt wird. Implantate verursachen kein Fremdkörpergefühl. Das Gefühl im Mund mit Implantatgetragenen Zähnen ist identisch zu den eigenen natürlichen Zähnen. Das Zahnimplantat besteht aus körperverträglichem Material – meistens aus Titan oder keramischen Verbindungen. Titan und Keramik sind weltweit anerkannt körperverträglich – Allergien sind nicht bekannt! Es ist zu vergleichen mit Hüftimplantaten, künstlichen Kniegelenken und anderen Endoprothesen."
+        },
+        {
+          "level": 4,
+          "text": "ZAHLEN, DATEN, FAKTEN"
+        },
+        {
+          "level": 2,
+          "text": "ABLAUF DER BEHANDLUNG"
+        },
+        {
+          "level": 4,
+          "text": "VORTEILE VON IMPLANTATEN"
+        },
+        {
+          "level": 2,
+          "text": "ERHALT IHRER GESUNDEN ZÄHNE BEI VERLUST EINES ZAHNES"
+        },
+        {
+          "level": 2,
+          "text": "ERMÖGLICHT GAUMENFREIEN ZAHNERSATZ BEI VERLUST MEHRERE ZÄHNE"
+        },
+        {
+          "level": 2,
+          "text": "STABILITÄT BEI KOMPLETTER ZAHNLOSIGKEIT"
+        },
+        {
+          "level": 2,
+          "text": "QUALITÄT ZAHLT SICH AUS"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnimplantat.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Zahnimplantat",
+          "caption": null,
+          "mediaId": 8531
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Zahnimplantat-2.jpg",
+          "alt": "Zahnarzt-Wanderup-flensburg-Zahnimplantat-2",
+          "caption": null,
+          "mediaId": 8533
+        }
+      ],
+      "markdownFile": "pages/zahnimplantat.md"
+    },
+    {
+      "kind": "page",
+      "id": 7980,
+      "slug": "zahnersatz",
+      "title": "ZAHNERSATZ",
+      "url": "https://www.zahnarzt-wanderup.de/zahnersatz/",
+      "published": "2022-04-01T09:15:06",
+      "modified": "2024-08-28T15:43:43",
+      "excerpt": "ZAHNERSATZ Die wissenschaftlichen Erkenntnisse rund um das Thema Zahnersatz, Ästhetik und Bioverträglichkeit haben sich in den letzten Jahren stark weiterentwickelt. Dabei machen wir uns diese Kenntnisse zunutze. Und vereinen Ästhetik und Funktion um das Nützliche mit dem Angenehmen zu verbinden. KERAMIKVENEERS Veneers sind hauchdünne Verblendschalen, die im sichtbaren Bereich der Zähne angebracht werden. Sie haben…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "ZAHNERSATZ"
+        },
+        {
+          "level": 3,
+          "text": "Die wissenschaftlichen Erkenntnisse rund um das Thema Zahnersatz, Ästhetik und Bioverträglichkeit haben sich in den letzten Jahren stark weiterentwickelt. Dabei machen wir uns diese Kenntnisse zunutze. Und vereinen Ästhetik und Funktion um das Nützliche mit dem Angenehmen zu verbinden."
+        },
+        {
+          "level": 2,
+          "text": "KERAMIKVENEERS"
+        },
+        {
+          "level": 2,
+          "text": "KRONEN UND BRÜCKEN AUS ZIRKONIUMOXID"
+        },
+        {
+          "level": 2,
+          "text": "KRONEN UND BRÜCKEN AUS ZIRKONIUMOXID"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnersatz.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Zahnersatz",
+          "caption": null,
+          "mediaId": 8528
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-049-Zahntechnik-1800",
+          "caption": null,
+          "mediaId": 8501
+        }
+      ],
+      "markdownFile": "pages/zahnersatz.md"
+    },
+    {
+      "kind": "page",
+      "id": 7955,
+      "slug": "prophylaxe",
+      "title": "PROPHYLAXE",
+      "url": "https://www.zahnarzt-wanderup.de/prophylaxe/",
+      "published": "2022-03-31T17:23:12",
+      "modified": "2024-08-28T14:08:45",
+      "excerpt": "PROPHYLAXE (PROFESSIONELLE ZAHNREINIGUNG) Patienten, die regelmäßig eine Professionelle Zahnreinigung in Anspruch nehmen, haben ein deutlich geringeres Risiko, an Karies oder Zahnfleischentzündungen zu erkranken. Bei der Zahnreinigung unterstützen wir Sie in Ihrer häuslichen Zahnpflege und reinigen schonend die Bereiche, die Sie selbst nicht so gut erreichen. Ein angenehmer Nebeneffekt ist eine leichte Aufhellung Ihrer Zähne durch…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "PROPHYLAXE (PROFESSIONELLE ZAHNREINIGUNG)"
+        },
+        {
+          "level": 3,
+          "text": "Patienten, die regelmäßig eine Professionelle Zahnreinigung in Anspruch nehmen, haben ein deutlich geringeres Risiko, an Karies oder Zahnfleischentzündungen zu erkranken. Bei der Zahnreinigung unterstützen wir Sie in Ihrer häuslichen Zahnpflege und reinigen schonend die Bereiche, die Sie selbst nicht so gut erreichen. Ein angenehmer Nebeneffekt ist eine leichte Aufhellung Ihrer Zähne durch das sanfte Entfernen von Verfärbungen durch Tee-, Kaffee- oder Zigarettenkonsum. Hinterher sind die Zähne angenehm sauber und glatt."
+        },
+        {
+          "level": 2,
+          "text": "ABLAUF DER PROPHYLAXE – BEHANDLUNG"
+        },
+        {
+          "level": 2,
+          "text": "PROPHYLAXE ZUR VORSORGE GEGEN PARODONTITIS"
+        },
+        {
+          "level": 2,
+          "text": "REGELMÄSSIGE PROPHYLAXE IST WICHTIG"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Prohylaxe.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Prophylaxe",
+          "caption": null,
+          "mediaId": 8509
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-flensburg-Zahnseide-Prohylaxe.jpg",
+          "alt": "Zahnarzt-Wanderup-flensburg-Zahnseide-Prohylaxe",
+          "caption": null,
+          "mediaId": 8512
+        }
+      ],
+      "markdownFile": "pages/prophylaxe.md"
+    },
+    {
+      "kind": "page",
+      "id": 7949,
+      "slug": "kiefergelenkproblem",
+      "title": "KIEFERGELENKPROBLEM",
+      "url": "https://www.zahnarzt-wanderup.de/kiefergelenkproblem/",
+      "published": "2022-03-31T17:11:59",
+      "modified": "2024-08-28T11:34:22",
+      "excerpt": "KIEFERGELENKPROBLEM: FUNKTIONSDIAGNOSTIK – UND THERAPIEBLEACHING Regelmäßig berichten uns Patienten von Beschwerden im Bereich des Kiefergelenks und des Kauapparates. Eine eingeschränkte Mundöffnung, Schmerzen in den Kiefergelenken und ein Kiefergelenksknacken können die ersten Anzeichen dafür sein. Dabei können sich die Beschwerden bis zum Tinnitus oder zu chronischen Schmerzen im Nacken – und Schulterbereich entwickeln. Die Gründe dafür…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "KIEFERGELENKPROBLEM: FUNKTIONSDIAGNOSTIK – UND THERAPIEBLEACHING"
+        },
+        {
+          "level": 3,
+          "text": "Regelmäßig berichten uns Patienten von Beschwerden im Bereich des Kiefergelenks und des Kauapparates. Eine eingeschränkte Mundöffnung, Schmerzen in den Kiefergelenken und ein Kiefergelenksknacken können die ersten Anzeichen dafür sein. Dabei können sich die Beschwerden bis zum Tinnitus oder zu chronischen Schmerzen im Nacken – und Schulterbereich entwickeln."
+        },
+        {
+          "level": 2,
+          "text": "FUNKTIONSDIAGNOSTIK"
+        },
+        {
+          "level": 2,
+          "text": "KIEFERGELENKPROBLEM FUNKTIONSTHERAPIE"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kieferprobleme.jpg",
+          "alt": "Zahnarzt Wanderup Flensburg Kieferprobleme",
+          "caption": null,
+          "mediaId": 8480
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-Kiefergelenk-probleme2.jpg",
+          "alt": "Kiefergelenkproblem Kiefergelenk-probleme2",
+          "caption": null,
+          "mediaId": 7707
+        }
+      ],
+      "markdownFile": "pages/kiefergelenkproblem.md"
+    },
+    {
+      "kind": "page",
+      "id": 7944,
+      "slug": "wurzelbehandlung",
+      "title": "WURZELBEHANDLUNG",
+      "url": "https://www.zahnarzt-wanderup.de/wurzelbehandlung/",
+      "published": "2022-03-31T16:55:46",
+      "modified": "2024-08-28T15:24:46",
+      "excerpt": "WURZELBEHANDLUNG UNSER KÖNNEN UND WISSEN FÜR DIE GESUNDHEIT IHRER ZÄHNE Unter Endodontie oder Endodontologie versteht man einen Teilbereich der Zahnheilkunde, der sich schwerpunktmäßig mit Erkrankungen des Pulpa-Dentin-Komplexes und des periapikalen Gewebes beschäftigt. Dieses sind unter anderem akute oder chronische Entzündungen des Zahnmarkes (Blut- und Lymphgefäße, Nerven und Bindegewebe) oder des Zahnhalteapparates (Parodontium) als Folge einer…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "WURZELBEHANDLUNG UNSER KÖNNEN UND WISSEN FÜR DIE GESUNDHEIT IHRER ZÄHNE"
+        },
+        {
+          "level": 3,
+          "text": "Unter Endodontie oder Endodontologie versteht man einen Teilbereich der Zahnheilkunde, der sich schwerpunktmäßig mit Erkrankungen des Pulpa-Dentin-Komplexes und des periapikalen Gewebes beschäftigt. Dieses sind unter anderem akute oder chronische Entzündungen des Zahnmarkes (Blut- und Lymphgefäße, Nerven und Bindegewebe) oder des Zahnhalteapparates (Parodontium) als Folge einer endodontischen Erkrankung. Die Ursachen für die Entzündung des Zahnmarks (Pulpitis) sind vielfältig."
+        },
+        {
+          "level": 2,
+          "text": "AUSGANGSSITUATION"
+        },
+        {
+          "level": 3,
+          "text": "Eine Wurzelbehandlung wird im Regelfall bei zwei verschiedenen Ausgangssituationen durchgeführt: Der Zahn ist noch am Leben (vital) und der Nerv ist irreversibel geschädigt: Es wird eine Vitalexstirpation durchgeführt. Nach einer Betäubung wird der Zahn mit einem Spanngummi (Kofferdam) gegenüber den Keimen der Mundhöhle isoliert, damit das Zahnmark steril (keimfrei) behandelt werden kann. Die Pulpa wird entfernt und das System der Wurzelkanäle gereinigt (aufbereitet). Dieses geschieht Chemo/mechanisch durch rotierende Nickel Titan Feilen und einer aktiven Ultraschallspülung, die frequent wiederholt wird."
+        },
+        {
+          "level": 3,
+          "text": "Bei der Wurzelbehandlung kommt in unserer Praxis ein OP-Mikroskop zum Einsatz, um kleinste Strukturen zu erkennen."
+        },
+        {
+          "level": 2,
+          "text": "KEIMREDUKTION"
+        },
+        {
+          "level": 3,
+          "text": "Erkrankungen der Wurzelkanäle sind fast immer auf die Aktivität von Bakterien zurückzuführen. Diese befallen das Zahninnere und lösen dort schmerzhafte Wurzelentzündungen aus. Um diese Bakterien möglichst effektiv zu beseitigen, führen wir im Rahmen der Wurzelkanalbehandlung die so genannte antibakterielle photodynamische Therapie durch. Bei diesem Verfahren werden die Keime um bis zu 99,99% reduziert und das vollkommen schmerzlos."
+        },
+        {
+          "level": 2,
+          "text": "DAS VERFAHREN"
+        },
+        {
+          "level": 4,
+          "text": "FREI VON NEBENWIRKUNGEN – Wurzelbehandlung"
+        },
+        {
+          "level": 4,
+          "text": "Da sich der stark reaktive Sauerstoff sehr schnell verflüchtigt, sind keinerlei Nebenwirkungen der Behandlung zu erwarten. Auch ist das Verfahren an sich völlig schmerzfrei. Zur Wirksamkeit der Methode liegen sehr vielversprechende Ergebnisse vor. Jedoch sind von den großen Forschungszentren noch keine aussagekräftigen Forschungsprojekte durchgeführt worden. In der Praxis erleben wir sehr gute Erfahrungen mit diesem Verfahren . So konnten wir eine Erfolgsquote von nahezu hundert Prozent erreichen. Während die herkömmliche Behandlung mit einer Heilungswahrscheinlichkeit zwischen fünfundsiebzig und maximal achtzig Prozent anzusiedeln ist."
+        },
+        {
+          "level": 4,
+          "text": "VORTEIL DER PHOTODYNAMISCHEN KEIMREDUKTION"
+        },
+        {
+          "level": 4,
+          "text": "VORTEIL REVISION EINER WURZELKANALBEHANDLUNG"
+        },
+        {
+          "level": 4,
+          "text": "KOSTENÜBERNAHME DER WURZELBEHANDLUNG"
+        },
+        {
+          "level": 2,
+          "text": "DAS DENTALE MIKROSKOP"
+        },
+        {
+          "level": 3,
+          "text": "Der Erfolg einer Wurzelkanalbehandlung steht in unmittelbarem Zusammenhang mit den Sichtverhältnissen. Daher kommt in unserer Praxis grundsätzlich das Dentale Mikroskop zum Einsatz; vor allem bei der Behandlung von Wurzelkanälen. Denn moderne Geräte ermöglichen eine vergrößerte Darstellung um das dreiundzwanzig bis dreißigfache. Auch findet die Wurzelbehandlung unter optimaler Beleuchtung statt, sodass perfekte Bedingungen für das Auffinden der Strukturen vorliegen."
+        },
+        {
+          "level": 4,
+          "text": "ENDODONTIE – DIE BESONDEREN HERAUSFORDERUNGEN"
+        },
+        {
+          "level": 4,
+          "text": "GEKRÜMMTE (OBLITERIERTE) WURZELKANÄLE"
+        },
+        {
+          "level": 4,
+          "text": "DENTIKEL"
+        },
+        {
+          "level": 4,
+          "text": "WURZELKANALBEHANDLUNG"
+        },
+        {
+          "level": 4,
+          "text": "WURZELKANAL-ANZAHL"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-wurzelbehandlung.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-wurzelbehandlung",
+          "caption": null,
+          "mediaId": 8483
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-200-wurzelbehandlung-2.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-200-wurzelbehandlung-2",
+          "caption": null,
+          "mediaId": 8504
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion-mikroskop.jpg",
+          "alt": "zahnarzt-wanderup-flensburg-keimreduktion-mikroskop",
+          "caption": null,
+          "mediaId": 8477
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion.jpg",
+          "alt": "zahnarzt-wanderup-flensburg-keimreduktion",
+          "caption": null,
+          "mediaId": 8539
+        }
+      ],
+      "markdownFile": "pages/wurzelbehandlung.md"
+    },
+    {
+      "kind": "page",
+      "id": 7938,
+      "slug": "gutowski-prothesen",
+      "title": "GUTOWSKI-PROTHESEN",
+      "url": "https://www.zahnarzt-wanderup.de/gutowski-prothesen/",
+      "published": "2022-03-31T16:37:04",
+      "modified": "2024-08-27T12:44:59",
+      "excerpt": "GUTOWSKI-PROTHESEN Bei einem zahnlosen Kiefer ist eine sogenannte Totalprothese oft das Mittel der Wahl zur Wiederherstellung der Kaufunktion. Diese Prothesen halten durch Unterdruck am Kieferkamm (Prothesenlager). Jedoch baut der Körper nach Eintreten der Zahnlosigkeit Stück für Stück den Kieferknochen ab. Da er nicht mehr benötigt wird, um die eigenen Zähne zu halten. Wie ein Muskel,…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "GUTOWSKI-PROTHESEN"
+        },
+        {
+          "level": 3,
+          "text": "Bei einem zahnlosen Kiefer ist eine sogenannte Totalprothese oft das Mittel der Wahl zur Wiederherstellung der Kaufunktion. Diese Prothesen halten durch Unterdruck am Kieferkamm (Prothesenlager). Jedoch baut der Körper nach Eintreten der Zahnlosigkeit Stück für Stück den Kieferknochen ab. Da er nicht mehr benötigt wird, um die eigenen Zähne zu halten. Wie ein Muskel, der nicht beansprucht wird, verringert der Körper den Kieferknochen. Denn dieser erfährt dann keine Belastung mehr."
+        },
+        {
+          "level": 2,
+          "text": "GUTOWSKI-PROTHESEN BEHANDLUNGSERGEBNIS"
+        },
+        {
+          "level": 3,
+          "text": "Bei einer Prothese nach Prof. Gutowski wird viel, viel mehr Mühe in die einzelnen Behandlungsschritte gelegt, als bei einer einfachen Prothese. Das zeigt sich dann auch sehr deutlich im Endergebnis."
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen",
+          "caption": null,
+          "mediaId": 8524
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-2.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen-2",
+          "caption": null,
+          "mediaId": 8526
+        }
+      ],
+      "markdownFile": "pages/gutowski-prothesen.md"
+    },
+    {
+      "kind": "page",
+      "id": 7935,
+      "slug": "cerec",
+      "title": "CEREC",
+      "url": "https://www.zahnarzt-wanderup.de/cerec/",
+      "published": "2022-03-31T16:23:17",
+      "modified": "2024-08-27T12:32:12",
+      "excerpt": "CEREC – SOFORTVERSORGUNG IN EINER SITZUNG Dank digitaler Zahnmedizin können wir bei dieser Technik auf den Abdruck, auf ein Provisorium und auf einen zweiten Termin mit einer zweiten Betäubung verzichten. Mit einer Kamera, die kaum größer ist als eine Zahnbürste, wird der beschliffene Zahn aufgenommen. So können wir mit diesen Daten dann direkt am Behandlungsstuhl…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "CEREC – SOFORTVERSORGUNG IN EINER SITZUNG"
+        },
+        {
+          "level": 3,
+          "text": "Dank digitaler Zahnmedizin können wir bei dieser Technik auf den Abdruck, auf ein Provisorium und auf einen zweiten Termin mit einer zweiten Betäubung verzichten. Mit einer Kamera, die kaum größer ist als eine Zahnbürste, wird der beschliffene Zahn aufgenommen. So können wir mit diesen Daten dann direkt am Behandlungsstuhl auf 3-D-Modellen die entsprechende Versorgung konstruieren."
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Cerec.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Cerec",
+          "caption": null,
+          "mediaId": 8521
+        }
+      ],
+      "markdownFile": "pages/cerec.md"
+    },
+    {
+      "kind": "page",
+      "id": 7925,
+      "slug": "parodontitis",
+      "title": "PARODONTITIS",
+      "url": "https://www.zahnarzt-wanderup.de/parodontitis/",
+      "published": "2022-03-31T15:22:00",
+      "modified": "2024-08-28T12:01:48",
+      "excerpt": "PARODONTITIS (ZAHNFLEISCHENTZÜNDUNG) Bei der Parodontitis handelt es sich um eine entzündliche Erkrankung des Zahnhalteapparates. “Ein sauberer Zahn wird nicht krank”. Denn Ursachen von entzündlichen Erkrankungen sind fast immer Bakterien. Zusätzlich gibt es viele Faktoren, die eine Rolle spielen. Wie beispielsweise Diabetes, Rauchen, Hormonumstellungen, Schwangerschaft etc. Vor Entstehung einer Parodontitis wandern Bakterien entlang der Zahnwurzel immer…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "PARODONTITIS (ZAHNFLEISCHENTZÜNDUNG)"
+        },
+        {
+          "level": 3,
+          "text": "Bei der Parodontitis handelt es sich um eine entzündliche Erkrankung des Zahnhalteapparates. “Ein sauberer Zahn wird nicht krank”. Denn Ursachen von entzündlichen Erkrankungen sind fast immer Bakterien. Zusätzlich gibt es viele Faktoren, die eine Rolle spielen. Wie beispielsweise Diabetes, Rauchen, Hormonumstellungen, Schwangerschaft etc. Vor Entstehung einer Parodontitis wandern Bakterien entlang der Zahnwurzel immer tiefer in die Zahnfleischtasche und lösen dadurch eine körpereigene Immunabwehr aus. Dadurch versucht der Körper den eigenen Zahn abzustoßen und lockert das Zahnfleisch – es entstehen sogenannte Zahnfleischtaschen. Ab einer Tiefe von etwa 4 mm wird eine Parodontitisbehandlung empfohlen."
+        },
+        {
+          "level": 2,
+          "text": "SYMPTOME EINER ZAHNFLEISCHENTZÜNDUNG"
+        },
+        {
+          "level": 2,
+          "text": "BEHANDLUNG EINER PARODONTITIS"
+        },
+        {
+          "level": 2,
+          "text": "NACHSORGE IST VORSORGE"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-paradontitis.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-paradontitis",
+          "caption": null,
+          "mediaId": 8474
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-Flensburg-Parodontitis-2.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-Parodontitis-2",
+          "caption": null,
+          "mediaId": 7705
+        }
+      ],
+      "markdownFile": "pages/parodontitis.md"
+    },
+    {
+      "kind": "page",
+      "id": 7922,
+      "slug": "leistungen",
+      "title": "LEISTUNGEN",
+      "url": "https://www.zahnarzt-wanderup.de/leistungen/",
+      "published": "2022-03-31T15:08:20",
+      "modified": "2024-08-28T11:41:13",
+      "excerpt": "",
+      "featuredImage": null,
+      "headings": [],
+      "images": [],
+      "markdownFile": "pages/leistungen.md"
+    },
+    {
+      "kind": "page",
+      "id": 7835,
+      "slug": "bleaching",
+      "title": "BLEACHING",
+      "url": "https://www.zahnarzt-wanderup.de/bleaching/",
+      "published": "2022-03-31T11:15:56",
+      "modified": "2024-08-27T12:31:35",
+      "excerpt": "BLEACHING Bei einem Bleaching werden Ihre Zähne mit unserer sanften Methode und in einer Sitzung aufgehellt. Dabei sind Zahnfarbveränderungen von bis zu drei Nuancen möglich. ABLAUF DER BEHANDLUNG Zunächst werden Ihre Zähne von harten und weichen Belägen sowie von Verfärbungen befreit. Diese Verfärbungen entstehen normalerweise durch den Genuss von Tee, Kaffee, Rotwein, Tabak oder Fruchtsaftgetränken.…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 2,
+          "text": "BLEACHING"
+        },
+        {
+          "level": 3,
+          "text": "Bei einem Bleaching werden Ihre Zähne mit unserer sanften Methode und in einer Sitzung aufgehellt. Dabei sind Zahnfarbveränderungen von bis zu drei Nuancen möglich."
+        },
+        {
+          "level": 2,
+          "text": "ABLAUF DER BEHANDLUNG"
+        },
+        {
+          "level": 2,
+          "text": "BLEACHING UND ZAHNERSATZ"
+        },
+        {
+          "level": 2,
+          "text": "MEDIZINISCHE NOTWENDIGKEIT"
+        },
+        {
+          "level": 2,
+          "text": "INTRAKANALÄRES BLEICHEN"
+        },
+        {
+          "level": 2,
+          "text": "NEBENWIRKUNGEN"
+        },
+        {
+          "level": 2,
+          "text": "VERHALTEN NACH DEM BLEICHEN"
+        },
+        {
+          "level": 3,
+          "text": "04606 – 95200"
+        }
+      ],
+      "images": [
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-bleaching.jpg",
+          "alt": "Zahnarzt-Wanderup-Flensburg-bleaching",
+          "caption": null,
+          "mediaId": 8514
+        },
+        {
+          "src": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/Zahnarzt-Wanderup-flensburg-Bleaching-2.jpg",
+          "alt": "Zahnarzt-Wanderup-flensburg-Bleaching-2",
+          "caption": null,
+          "mediaId": 7711
+        }
+      ],
+      "markdownFile": "pages/bleaching.md"
+    },
+    {
+      "kind": "page",
+      "id": 3050,
+      "slug": "impressum",
+      "title": "IMPRESSUM",
+      "url": "https://www.zahnarzt-wanderup.de/impressum/",
+      "published": "2017-06-13T20:24:09",
+      "modified": "2024-08-29T09:51:37",
+      "excerpt": "Impressum Praxis für Zahnheilkunde Dr. Peter Hansen & Partner Spezialist für Endodontologie Süderweg 3 24997 Wanderup Telefon 04606 – 9520 0 Telefax 04606 – 9520 20 Umsatzsteuer-Identnummer: DE258961681 E-Mail info@zahnarzt-wanderup.de Berufsbezeichnung Zahnarzt (Berufsbezeichnung verliehen in der Bundesrepublik Deutschland) Zuständige Kammer Zahnärztekammer Schleswig-Holstein Westring 496 24106 Kiel Internet: https://www.zahnaerzte-sh.de Zuständige Aufsichtsbehörde Kassenzahnärztliche Vereinigung Schleswig-Holstein Westring 498…",
+      "featuredImage": null,
+      "headings": [],
+      "images": [],
+      "markdownFile": "pages/impressum.md"
+    },
+    {
+      "kind": "page",
+      "id": 3037,
+      "slug": "datenschutz",
+      "title": "DATENSCHUTZ",
+      "url": "https://www.zahnarzt-wanderup.de/datenschutz/",
+      "published": "2017-06-13T20:04:36",
+      "modified": "2022-12-09T12:40:32",
+      "excerpt": "Datenschutz­erklärung 1. Datenschutz auf einen Blick Allgemeine Hinweise Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten Datenschutzerklärung. Datenerfassung auf dieser…",
+      "featuredImage": null,
+      "headings": [
+        {
+          "level": 1,
+          "text": "Datenschutz­erklärung"
+        },
+        {
+          "level": 2,
+          "text": "1. Datenschutz auf einen Blick"
+        },
+        {
+          "level": 3,
+          "text": "Allgemeine Hinweise"
+        },
+        {
+          "level": 3,
+          "text": "Datenerfassung auf dieser Website"
+        },
+        {
+          "level": 4,
+          "text": "Wer ist verantwortlich für die Datenerfassung auf dieser Website?"
+        },
+        {
+          "level": 4,
+          "text": "Wie erfassen wir Ihre Daten?"
+        },
+        {
+          "level": 4,
+          "text": "Wofür nutzen wir Ihre Daten?"
+        },
+        {
+          "level": 4,
+          "text": "Welche Rechte haben Sie bezüglich Ihrer Daten?"
+        },
+        {
+          "level": 3,
+          "text": "Analyse-Tools und Tools von Dritt­anbietern"
+        },
+        {
+          "level": 2,
+          "text": "2. Hosting"
+        },
+        {
+          "level": 3,
+          "text": "Externes Hosting"
+        },
+        {
+          "level": 4,
+          "text": "Auftragsverarbeitung"
+        },
+        {
+          "level": 2,
+          "text": "3. Allgemeine Hinweise und Pflicht­informationen"
+        },
+        {
+          "level": 3,
+          "text": "Datenschutz"
+        },
+        {
+          "level": 3,
+          "text": "Hinweis zur verantwortlichen Stelle"
+        },
+        {
+          "level": 3,
+          "text": "Speicherdauer"
+        },
+        {
+          "level": 3,
+          "text": "Allgemeine Hinweise zu den Rechtsgrundlagen der Datenverarbeitung auf dieser Website"
+        },
+        {
+          "level": 3,
+          "text": "Datenschutz­beauftragter"
+        },
+        {
+          "level": 3,
+          "text": "Hinweis zur Datenweitergabe in die USA und sonstige Drittstaaten"
+        },
+        {
+          "level": 3,
+          "text": "Widerruf Ihrer Einwilligung zur Datenverarbeitung"
+        },
+        {
+          "level": 3,
+          "text": "Widerspruchsrecht gegen die Datenerhebung in besonderen Fällen sowie gegen Direktwerbung (Art. 21 DSGVO)"
+        },
+        {
+          "level": 3,
+          "text": "Beschwerde­recht bei der zuständigen Aufsichts­behörde"
+        },
+        {
+          "level": 3,
+          "text": "Recht auf Daten­übertrag­barkeit"
+        },
+        {
+          "level": 3,
+          "text": "Auskunft, Löschung und Berichtigung"
+        },
+        {
+          "level": 3,
+          "text": "Recht auf Einschränkung der Verarbeitung"
+        },
+        {
+          "level": 3,
+          "text": "SSL- bzw. TLS-Verschlüsselung"
+        },
+        {
+          "level": 2,
+          "text": "4. Datenerfassung auf dieser Website"
+        },
+        {
+          "level": 3,
+          "text": "Cookies"
+        },
+        {
+          "level": 3,
+          "text": "Einwilligung mit Usercentrics"
+        },
+        {
+          "level": 4,
+          "text": "Auftragsverarbeitung"
+        },
+        {
+          "level": 3,
+          "text": "Kontaktformular"
+        },
+        {
+          "level": 3,
+          "text": "Anfrage per E-Mail, Telefon oder Telefax"
+        },
+        {
+          "level": 3,
+          "text": "Registrierung mit Facebook Connect"
+        },
+        {
+          "level": 2,
+          "text": "5. Soziale Medien"
+        },
+        {
+          "level": 3,
+          "text": "Facebook"
+        },
+        {
+          "level": 3,
+          "text": "Instagram"
+        },
+        {
+          "level": 2,
+          "text": "6. Analyse-Tools und Werbung"
+        },
+        {
+          "level": 3,
+          "text": "Google Tag Manager"
+        },
+        {
+          "level": 3,
+          "text": "Google Analytics"
+        },
+        {
+          "level": 4,
+          "text": "Browser Plugin"
+        },
+        {
+          "level": 4,
+          "text": "Google-Signale"
+        },
+        {
+          "level": 4,
+          "text": "Auftragsverarbeitung"
+        },
+        {
+          "level": 3,
+          "text": "Google Ads"
+        },
+        {
+          "level": 3,
+          "text": "Google Conversion-Tracking"
+        },
+        {
+          "level": 2,
+          "text": "7. Newsletter"
+        },
+        {
+          "level": 3,
+          "text": "Newsletter­daten"
+        },
+        {
+          "level": 2,
+          "text": "8. Plugins und Tools"
+        },
+        {
+          "level": 3,
+          "text": "YouTube mit erweitertem Datenschutz"
+        },
+        {
+          "level": 3,
+          "text": "Google Maps"
+        }
+      ],
+      "images": [],
+      "markdownFile": "pages/datenschutz.md"
+    }
+  ],
+  "impressum": {
+    "markdownFile": "pages/impressum.md",
+    "text": "Impressum\nPraxis für Zahnheilkunde\nDr. Peter Hansen & Partner\nSpezialist für Endodontologie\nSüderweg 3\n24997 Wanderup\nTelefon 04606 – 9520 0\nTelefax 04606 – 9520 20\nUmsatzsteuer-Identnummer: DE258961681\nE-Mail info@zahnarzt-wanderup.de\nBerufsbezeichnung\nZahnarzt (Berufsbezeichnung verliehen in der Bundesrepublik Deutschland)\nZuständige Kammer\nZahnärztekammer Schleswig-Holstein\nWestring 496\n24106 Kiel\nInternet: https://www.zahnaerzte-sh.de\nZuständige Aufsichtsbehörde\nKassenzahnärztliche Vereinigung Schleswig-Holstein\nWestring 498\n24106 Kiel\nInternet: www.kzv-sh.de\nBerufsrechtliche Regelungen\nEs gelten folgende berufsrechtliche Regelungen:\n• Heilberufe Kammergesetz\n• Zahnheilkundegesetz\n• Berufsordnung\n• Gebührenordnung für Zahnärzte (GOZ)\nDie oben genannten Regelungen sind einsehbar auf der Website der Zahnärztekammer Schleswig-Holstein im Menüpunkt “Wir über uns > Die wichtigsten Berufsrechtlichen Regelungen”\nInhaltlich verantwortlich gemäß § 10 Absatz 3 MDStV:\nDr. Peter Hansen, Tyark Bühring (Anschrift siehe oben)\nWebseiten Relaunch und Optimierung:\nseonlogix – Ralf Czwalinna | Flensburg\nAngaben zur Berufshaftpflicht gemäß § 2 Abs. 1 Nr. 11 DL-InfoV:\nGenerali Versicherung AG, 81731 München\nBildnachweis:\nTorsten Paris Fotografie\nistockphoto.com\nund fotolia.de:\n#22611698 | Urheber: VRD\n#76504703 | Urheber: Kzenon\n#83858042 | Urheber: megaflopp\n#151714352 | Urheber: REDPIXEL\n#164015795 | Urheber: kei907\n#164523164 | Urheber: oatawa\n#170345275 | Urheber: viperagp\n#180665784 | Urheber: amixstudio‘\n#186132525 | Urheber: Jenny Sturm"
+  },
+  "seo": [
+    {
+      "url": "https://www.zahnarzt-wanderup.de/news/",
+      "title": "NEWS - 1 A informativ - Praxis für Zahnheilkunde Dr. Peter Hansen",
+      "description": "News aus unserer Zahnarztpraxis für Zahnheilkunde, Prophylaxe und alle Maßnahmen, die Ihnen ein gesundes Lächeln ermöglichen.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/termine-online-buchen/",
+      "title": "Termine online buchen - Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+      "description": "Termine online buchen Zahnarzt Dr. Hansen Wanderup. Kinder Zahnheilkunde, professionelle Prophylaxe und Behandlung Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/07/Termine-online-buchen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/neuer-sterilisationsraum/",
+      "title": "Neuer Sterilisationsraum - Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+      "description": "Neuer Sterilisationsraum Zahnarzt Dr. Hansen Wanderup. Zahnheilkunde, professionelle Prophylaxe und Behandlung Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/05/Sterilisationsraum-Titel.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/karies-bei-kindern/",
+      "title": "Karies bei Kindern - Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+      "description": "Karies bei Kindern sollte immer behandelt werden. Kinderzahnheilkunde, Kariesprophylaxe und Kariesbehandlung nahe Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/12/Karies-bei-Kindern.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/praxiszeiten-juni-2023/",
+      "title": "Praxiszeiten August 2023 - Dr. Peter Hansen Zahnheilkunde",
+      "description": "Praxiszeiten August 2023 geändert. Ihre Praxis für Zahnheilkunde und Kinderzahnheilkunde im Großraum Flensburg Schleswig.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/05/Oeffnungszeiten-Juni-2023.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/aktuelle-zahnmedizinische-trends/",
+      "title": "Aktuelle zahnmedizinische Trends - Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+      "description": "Aktuelle zahnmedizinische Trends in unserer Praxis. Ästhetische Zahnheilkunde, Digitale Zahnmedizin, Ganzheitliche Zahnmedizin.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/08/Moderne.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/gesunde-mundflora/",
+      "title": "Gesunde Mundflora - Praxis für Zahnheilkunde Dr. Peter Hansen",
+      "description": "Gesunde Mundflora - ein enormer Beitrag zum allgemeinen Wohlfühlen. Neue probiotische Mittel bei Ihrem Zahnarzt in Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/04/Eine-gesunde-Mundflora-Zahnarzt-Dr.-Peter-Hansen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/nachhaltiges-zaehneputzen/",
+      "title": "Nachhaltiges Zähneputzen - Praxis für Zahnheilkunde Dr. Hansen",
+      "description": "Nachhaltiges Zähneputzen stärkt die Mundflora und schützt vor Krankheiten. Das Zahnpflegeprogramm von ApaCare fördern die Gesundheit rundum.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/03/Nachhaltiges-Zaehneputzen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/restauration-ohne-amalgam/",
+      "title": "Restaurationen ohne Amalgam - Praxis für Zahneilkunde",
+      "description": "Restaurationen ohne Amalgam sind bei uns seit über zwanzig Jahren üblich. Ihre Praxis für Zahnheilkunde im Raum Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2023/01/Restaurationen-ohne-Amalgam-Dr.-Hansen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/kinderzahnheilkunde-im-fokus/",
+      "title": "Kinderzahnheilkunde im Fokus - Praxis Dr. Peter Hansen",
+      "description": "Kinderzahnheilkunde im Fokus der Vorsorge. Als Praxis für Zahnheilkunde im Großraum Schleswig Flensburg sind wir für Sie da.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/07/kinderzahnheilkunde-Schleswig-Flensburg.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/unsere-praxiszeiten/",
+      "title": "Unsere Praxiszeiten - Zahnarzt Dr. Peter Hansen & Partner",
+      "description": "Unsere Praxiszeiten Dezember 2022. Wir sind für unsere Patienten zwischen den Feiertagen da. Ihr Zahnarztteam im Raum Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/11/Unsere-Praxiszeiten.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/schnarchen/",
+      "title": "Schnarchen muss nicht sein - Schnarchschienen von Dr. Hansen",
+      "description": "Schnarchen ist ungesund. Schnarchschienen helfen wirkungsvoll. Ihre Zahnarzt Praxis im Raum Schleswig Flensburg berät Sie gerne.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/10/Schnarchen-Schnarch-Schiene-Dr.-Peter-Hansen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/aesthetischer-zahnersatz/",
+      "title": "Ästhetischer Zahnersatz - Schöne und vollständige Zähne",
+      "description": "Ästhetischer Zahnersatz sorgt für bestes Kauverhalten und eine angenehme Ausstrahlung. Ihr Zahnarzt im Kreis Schleswig Flensburg - Dr. Hansen",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/09/Aesthetischer-Zahnersatz-Dr.-Peter-Hansen-Schleswig-Flensburg.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/",
+      "title": "Zahnheilkunde - Zahnarzt Dr. Peter Hansen und Partner",
+      "description": "Dr. Peter Hansen und Partner. Die Zahnärzte setzen neben Diagnostik und Therapie Schwerpunkte auf die umfassende Information und Betreuung.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/team/",
+      "title": "TEAM - Praxis für Zahnheilkunde Dr. Hansen und Partner",
+      "description": "Nur mit einem starken Team können wir unserer Arbeit professionell zur Zufriedenheit der Patienten nachgehen.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/03/Zahnarzt-Wanderup_Gruppenbild.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/zahnaerzte/",
+      "title": "ZAHNÄRZTE - Praxis für Zahnheilkunde Dr. Peter Hansen",
+      "description": "Zahnärzte mit Leidenschaft. Das Team Dr. Peter Hansen und Partner möchte, dass Sie gesund bleiben. Die Zähne gehören unbedingt dazu.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-60.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/praxisraeume/",
+      "title": "PRAXISRÄUME - Zahnheilkunde für Schleswig Flensburg",
+      "description": "Die Vorteile hochmoderner Praxisräume und eines intensiv fortgebildeten Teams. Zufriedene Patienten über Generationen hinaus.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250220_Zahnarzt_Wanderup_1920px-24.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/unsere-zahntechnik/",
+      "title": "UNSERE ZAHNTECHNIK - Praxis für Zahnheilkunde",
+      "description": "Unsere Zahntechnik - Unsere Zahntechniker im eigenen Labor legen höchsten Wert auf Präzision. Kurze Wege ermöglichen beste Ergebnisse.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/250522_Zahnarzt_Wanderup_Labor-7.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/50-jahre-praxis/",
+      "title": "50 Jahre Praxis - Praxis für Zahnheilkunde in Wanderup • Dr. Peter Hansen & Partner",
+      "description": "50 Jahre Praxis für Zahnheilkunde. Treue Patienten aus dem Raum Schleswig Flensburg. Zahnärzte seit Generationen.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2026/01/Zahnarzt_Wanderup-63.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/kontakt/",
+      "title": "KONTAKT - Praxis für Zahnheilkunde",
+      "description": "Ihre Gesundheit ist unsere Profession. Wir möchten, das Sie mit einem gesunden Lächeln leben. Wir freuen uns auf Ihren Kontakt.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/10/POST-IT-NEU-Okt-2024.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/termine-online/",
+      "title": "TERMINE ONLINE Zahnarzt Dr. Peter Hansen",
+      "description": "Termine online buchen. Suchen Sie sich Ihren Termin auf unserer Webseite einfach aus. Schnell und unkompliziert. Praxis Dr. Hansen.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/06/Online-Termine.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/service/",
+      "title": "SERVICE - Praxis für Zahnheilkunde Dr. Hansen und Partner",
+      "description": "Unser Service ist Ihnen bei allen Fragen im Zusammenhang mit dem Behandlungsablauf und den Behandlungskosten behilflich.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2024/08/Service-Zahnarzt-Praxis.png"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/e-mail-kontakt/",
+      "title": "E-MAIL KONTAKT - Praxis für Zahnheilkunde Dr. Hansen",
+      "description": "E-Mail Kontakt zu unserer Zahnarzt Praxis. Wir freuen uns auf Ihre Nachricht. Sie können uns auch jederzeit telefonische erreichen.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/impressum/",
+      "title": "IMPRESSUM - Dr. Peter Hansen und Partner",
+      "description": "Impressum für unsere Praxis südlich von Flensburg und nördlich von Schleswig. Hier finden Sie alle Angaben zu unserer Zahnarztpraxis.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/zahnimplantat/",
+      "title": "ZAHNIMPLANTAT 5 Vorteile - Praxis für Zahnheilkunde",
+      "description": "Zahnimplantat als Lösung für fehlende Zähne. Für eine bessere Lebensqualität sowie ein gesundes Kaufverhalten. Wir beraten Sie gern.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnimplantat.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/zahnersatz/",
+      "title": "ZAHNERSATZ - Dr. Peter Hansen und Partner",
+      "description": "Zahnersatz hilft, die Funktionen des Kiefers zu erhalten. Gesichtskonturen bleiben straff und jung. Ihr Zahnarzt im Raum Schleswig Flensburg.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Zahnersatz.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/wurzelbehandlung/",
+      "title": "WURZELBEHANDLUNG - Praxis für Zahnheilkunde",
+      "description": "Wurzelbehandlung - unser Können und Wissen für die Gesundheit Ihrer Zähne. Schmerzfreie Behandlung durch kompetente Endo-Spezialisten.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-wurzelbehandlung.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/prophylaxe/",
+      "title": "PROPHYLAXE - Praxis für Zahnheilkunde Dr. Hansen",
+      "description": "Patienten, die regelmäßig eine professionelle Prophylaxe in Anspruch nehmen, tragen ein deutlich geringeres Risiko",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Prohylaxe.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/praxis/",
+      "title": "PRAXIS - Zahnheilkunde für Schleswig Flensburg",
+      "description": "Die Vorteile einer hochmodernen Praxis und eines intensiv fortgebildeten Teams. Zufriedene Patienten über Generationen hinaus.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Praxis-1800.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/parodontitis/",
+      "title": "PARODONTITIS - Praxis für Zahnheilkunde - Dr. Hansen & Partner",
+      "description": "Wenn Sie Fragen rund um das Thema Parodontitis haben oder möchten mehr über das Thema Vorsorge erfahren. Wir sind gerne für Sie da.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-paradontitis.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/mikroskop/",
+      "title": "Das Dentale Mikroskop - Praxis für Zahnheilkunde",
+      "description": "Das Dentale Mikroskop - eine erfolgreiche Wurzelkanalbehandlung steht in unmittelbarem Zusammenhang mit den Sichtverhältnissen.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/leistungen/",
+      "title": "LEISTUNGEN - Praxis für Zahnheilkunde Dr. Peter Hansen",
+      "description": "Leistungen im Bereich der Zahnheilkunde. Unsere Zahnarzt Praxis bietet umfangreiche, innovative Lösungen für ein gesundes Lächeln.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/kinderzahnheilkunde/",
+      "title": "KINDERZAHNHEILKUNDE - Zahnheilkunde Dr. Peter Hansen",
+      "description": "Kinderzahnheilkunde heißt Prävention und konservierende Behandlung, also den Zahnerhalt, um Zähne langfristig gesund zu halten.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kinderzahnheilkunde.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/kiefergelenkproblem/",
+      "title": "KIEFERGELENKPROBLEM - Zahnarzt Schleswig Flensburg",
+      "description": "Kiefergelenkproblem als Grund für die vielfältigen und oft chronischen Beschwerden. T-Scan Funktionsdiagnostik für Ihr Wohlbefinden.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Kieferprobleme.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/keimreduktion/",
+      "title": "KEIMREDUKTION - Praxis für Zahnheilkunde Dr. Hansen",
+      "description": "Keimreduktion - Bei diesem Verfahren werden die Keime um bis zu 99,99% reduziert und das vollkommen schmerzlos.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/zahnarzt-wanderup-flensburg-keimreduktion-mikroskop.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/gutowski-prothesen/",
+      "title": "GUTOWSKI-PROTHESEN - Dr. Peter Hansen und Partner",
+      "description": "Gutowski-Prothesen stellen bei einem zahnlosen Kiefer oftmals die optimale Lösung dar. Mit Sicherheit Kauen und Sprechen.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Gutowski-Prothesen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/fuellungen/",
+      "title": "FÜLLUNGEN - Dr. Peter Hansen und Partner",
+      "description": "Füllungen: Wir haben uns bereits 1995 dazu entschieden, ein amalgamfreies Behandlungskonzept zu verfolgen. Für Ihre Gesundheit.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Fuellungen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/digitales-roentgen/",
+      "title": "DIGITALES RÖNTGEN - Praxis für Zahnheilkunde",
+      "description": "Digitales Röntgen ist auch in der Zahnheilkunde ein äußerst effektives Instrument. Dr. Peter Hansen und Partner geben gerne Auskunft.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2021/12/zahnarzt-wanderup-flensburg-digitales-roentgen.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/cerec/",
+      "title": "CEREC - Dr. Peter Hansen Wanderup",
+      "description": "Cerec - Sofortversorgung in einer Sitzung. Ästhetische Keramikversorgung, die wir selbstverständlich umfassend garantieren.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-Cerec.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/bleaching/",
+      "title": "BLEACHING Zahnarzt Dr. Peter Hansen",
+      "description": "Bei einem Bleaching werden Ihre Zähne mit unserer sanften Methode und in einer Sitzung aufgehellt. Vereinbaren Sie einen Termin.",
+      "ogImage": "https://www.zahnarzt-wanderup.de/wp-content/uploads/2022/04/Zahnarzt-Wanderup-Flensburg-bleaching.jpg"
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/datenschutz/",
+      "title": "DATENSCHUTZ - Praxis für Zahnheilkunde Dr. Peter Hansen",
+      "description": "Datenschutz gehört zu einer Webseite wie Zähne zu einem wunderschönen Lächeln. Ihr Zahnarzt für Schleswig Flensburg und Umgebung.",
+      "ogImage": null
+    },
+    {
+      "url": "https://www.zahnarzt-wanderup.de/cookie-richtlinie-eu/",
+      "title": "Cookie-Richtlinie (EU) - Zahnarztpraxis Dr. Peter Hansen",
+      "description": "Cookie Richtlinien halten wir vor, um der DSGVO zu entsprechen. Ihre Zahnarztpraxis für Zahnheilkunde, Vorsorge und Beratung.",
+      "ogImage": null
+    }
+  ],
+  "taxonomies": {
+    "categories": [
+      {
+        "id": 1,
+        "slug": "allgemein",
+        "name": "Allgemein",
+        "count": 12
+      },
+      {
+        "id": 74,
+        "slug": "auszubildende",
+        "name": "Auszubildende",
+        "count": 0
+      },
+      {
+        "id": 89,
+        "slug": "bleaching",
+        "name": "Bleaching",
+        "count": 0
+      },
+      {
+        "id": 91,
+        "slug": "cerec",
+        "name": "Cerec",
+        "count": 0
+      },
+      {
+        "id": 111,
+        "slug": "corona",
+        "name": "Corona",
+        "count": 0
+      },
+      {
+        "id": 96,
+        "slug": "digitales-roentgen",
+        "name": "digitales Röntgen",
+        "count": 0
+      },
+      {
+        "id": 78,
+        "slug": "fortbildung",
+        "name": "Fortbildung",
+        "count": 0
+      },
+      {
+        "id": 90,
+        "slug": "fuellungen",
+        "name": "Füllungen",
+        "count": 0
+      },
+      {
+        "id": 92,
+        "slug": "gutowskiprothese",
+        "name": "Gutowskiprothese",
+        "count": 0
+      },
+      {
+        "id": 95,
+        "slug": "keimreduktion",
+        "name": "Keimreduktion",
+        "count": 0
+      },
+      {
+        "id": 87,
+        "slug": "kiefergelenkproblem",
+        "name": "Kiefergelenkproblem",
+        "count": 0
+      },
+      {
+        "id": 94,
+        "slug": "kinderzahnheilkunde",
+        "name": "Kinderzahnheilkunde",
+        "count": 0
+      },
+      {
+        "id": 97,
+        "slug": "mikroskop",
+        "name": "Mikroskop",
+        "count": 0
+      },
+      {
+        "id": 71,
+        "slug": "notdienst",
+        "name": "Notdienst",
+        "count": 0
+      },
+      {
+        "id": 85,
+        "slug": "parodontitis",
+        "name": "Parodontitis",
+        "count": 0
+      },
+      {
+        "id": 88,
+        "slug": "prophylaxe",
+        "name": "Prophylaxe",
+        "count": 0
+      },
+      {
+        "id": 79,
+        "slug": "weihnachtsdorf",
+        "name": "Weihnachtsdorf",
+        "count": 0
+      },
+      {
+        "id": 86,
+        "slug": "wurzelbehandlung",
+        "name": "Wurzelbehandlung",
+        "count": 0
+      },
+      {
+        "id": 98,
+        "slug": "zahnaerzte",
+        "name": "Zahnärzte",
+        "count": 0
+      },
+      {
+        "id": 110,
+        "slug": "zahnaerztlichen-notdienst",
+        "name": "zahnärztlichen Notdienst",
+        "count": 0
+      },
+      {
+        "id": 100,
+        "slug": "zahnarztpraxis",
+        "name": "Zahnarztpraxis",
+        "count": 0
+      },
+      {
+        "id": 76,
+        "slug": "zahnersatz",
+        "name": "Zahnersatz",
+        "count": 0
+      },
+      {
+        "id": 93,
+        "slug": "zahnimplantat",
+        "name": "Zahnimplantat",
+        "count": 0
+      },
+      {
+        "id": 99,
+        "slug": "zahntechnik",
+        "name": "Zahntechnik",
+        "count": 0
+      }
+    ],
+    "tags": [
+      {
+        "id": 120,
+        "slug": "advent",
+        "name": "Advent",
+        "count": 0
+      },
+      {
+        "id": 82,
+        "slug": "adventskalender",
+        "name": "Adventskalender",
+        "count": 0
+      },
+      {
+        "id": 118,
+        "slug": "aesthetik",
+        "name": "Ästhetik",
+        "count": 0
+      },
+      {
+        "id": 73,
+        "slug": "ausbildung",
+        "name": "Ausbildung",
+        "count": 0
+      },
+      {
+        "id": 75,
+        "slug": "ausbildungsplatz",
+        "name": "Ausbildungsplatz",
+        "count": 0
+      },
+      {
+        "id": 152,
+        "slug": "azubi",
+        "name": "Azubi",
+        "count": 0
+      },
+      {
+        "id": 109,
+        "slug": "bestellung",
+        "name": "Bestellung",
+        "count": 0
+      },
+      {
+        "id": 141,
+        "slug": "birthday",
+        "name": "Birthday",
+        "count": 0
+      },
+      {
+        "id": 68,
+        "slug": "bonus",
+        "name": "Bonus",
+        "count": 0
+      },
+      {
+        "id": 69,
+        "slug": "bonusheft",
+        "name": "Bonusheft",
+        "count": 0
+      },
+      {
+        "id": 129,
+        "slug": "corona",
+        "name": "Corona",
+        "count": 0
+      },
+      {
+        "id": 138,
+        "slug": "easter",
+        "name": "Easter",
+        "count": 0
+      },
+      {
+        "id": 139,
+        "slug": "eiersuche",
+        "name": "Eiersuche",
+        "count": 0
+      },
+      {
+        "id": 125,
+        "slug": "f",
+        "name": "f",
+        "count": 0
+      },
+      {
+        "id": 77,
+        "slug": "fortbildung",
+        "name": "Fortbildung",
+        "count": 0
+      },
+      {
+        "id": 146,
+        "slug": "frei",
+        "name": "Frei",
+        "count": 0
+      },
+      {
+        "id": 114,
+        "slug": "fruehstueck",
+        "name": "Frühstück",
+        "count": 0
+      },
+      {
+        "id": 102,
+        "slug": "fruehzeitige-kariesbehandlung",
+        "name": "frühzeitige Kariesbehandlung",
+        "count": 0
+      },
+      {
+        "id": 131,
+        "slug": "geburstag",
+        "name": "Geburstag",
+        "count": 0
+      },
+      {
+        "id": 132,
+        "slug": "geburtstag",
+        "name": "Geburtstag",
+        "count": 0
+      },
+      {
+        "id": 147,
+        "slug": "geburtstagskind",
+        "name": "Geburtstagskind",
+        "count": 0
+      },
+      {
+        "id": 126,
+        "slug": "geschenke",
+        "name": "Geschenke",
+        "count": 0
+      },
+      {
+        "id": 84,
+        "slug": "gesundheitskarte",
+        "name": "Gesundheitskarte",
+        "count": 0
+      },
+      {
+        "id": 122,
+        "slug": "heilig-abend",
+        "name": "Heilig Abend",
+        "count": 0
+      },
+      {
+        "id": 145,
+        "slug": "himmelfahrt",
+        "name": "Himmelfahrt",
+        "count": 0
+      },
+      {
+        "id": 130,
+        "slug": "impfen",
+        "name": "Impfen",
+        "count": 0
+      },
+      {
+        "id": 150,
+        "slug": "implantatentzuendungen",
+        "name": "Implantatentzündungen",
+        "count": 0
+      },
+      {
+        "id": 149,
+        "slug": "kariesbehandlung",
+        "name": "Kariesbehandlung",
+        "count": 0
+      },
+      {
+        "id": 101,
+        "slug": "knirschen",
+        "name": "Knirschen",
+        "count": 0
+      },
+      {
+        "id": 142,
+        "slug": "kuchen",
+        "name": "Kuchen",
+        "count": 0
+      },
+      {
+        "id": 117,
+        "slug": "kunststofffuellung",
+        "name": "Kunststofffüllung",
+        "count": 0
+      },
+      {
+        "id": 133,
+        "slug": "labor",
+        "name": "Labor",
+        "count": 0
+      },
+      {
+        "id": 137,
+        "slug": "lebensjahr",
+        "name": "Lebensjahr",
+        "count": 0
+      },
+      {
+        "id": 108,
+        "slug": "material",
+        "name": "Material",
+        "count": 0
+      },
+      {
+        "id": 144,
+        "slug": "mutter",
+        "name": "Mutter",
+        "count": 0
+      },
+      {
+        "id": 143,
+        "slug": "muttertag",
+        "name": "Muttertag",
+        "count": 0
+      },
+      {
+        "id": 135,
+        "slug": "neu",
+        "name": "neu",
+        "count": 0
+      },
+      {
+        "id": 124,
+        "slug": "neues-jahr",
+        "name": "neues Jahr",
+        "count": 0
+      },
+      {
+        "id": 72,
+        "slug": "notdienst",
+        "name": "Notdienst",
+        "count": 0
+      },
+      {
+        "id": 136,
+        "slug": "ostern",
+        "name": "Ostern",
+        "count": 0
+      },
+      {
+        "id": 151,
+        "slug": "parodontitisbehandlung",
+        "name": "Parodontitisbehandlung",
+        "count": 0
+      },
+      {
+        "id": 134,
+        "slug": "renovierung",
+        "name": "Renovierung",
+        "count": 0
+      },
+      {
+        "id": 128,
+        "slug": "schoenes-wetter",
+        "name": "schönes Wetter",
+        "count": 0
+      },
+      {
+        "id": 123,
+        "slug": "sprechzeiten",
+        "name": "Sprechzeiten",
+        "count": 0
+      },
+      {
+        "id": 153,
+        "slug": "suche",
+        "name": "Suche",
+        "count": 0
+      },
+      {
+        "id": 113,
+        "slug": "team",
+        "name": "Team",
+        "count": 0
+      },
+      {
+        "id": 140,
+        "slug": "urlaub",
+        "name": "Urlaub",
+        "count": 0
+      },
+      {
+        "id": 121,
+        "slug": "weihnachten",
+        "name": "Weihnachten",
+        "count": 0
+      },
+      {
+        "id": 80,
+        "slug": "weihnachtsdorf-wanderup",
+        "name": "Weihnachtsdorf Wanderup",
+        "count": 0
+      },
+      {
+        "id": 127,
+        "slug": "winter",
+        "name": "Winter",
+        "count": 0
+      },
+      {
+        "id": 148,
+        "slug": "wurzelkanalbehandlung",
+        "name": "Wurzelkanalbehandlung",
+        "count": 0
+      },
+      {
+        "id": 116,
+        "slug": "zahnbuerste",
+        "name": "Zahnbürste",
+        "count": 0
+      },
+      {
+        "id": 115,
+        "slug": "zaehne-putzen",
+        "name": "Zähne putzen",
+        "count": 0
+      },
+      {
+        "id": 119,
+        "slug": "zahnpasta",
+        "name": "Zahnpasta",
+        "count": 0
+      }
+    ]
+  },
+  "authors": [
+    {
+      "id": 1,
+      "slug": "admin",
+      "name": "admin"
+    },
+    {
+      "id": 7,
+      "slug": "finn",
+      "name": "Finn Hansen"
+    },
+    {
+      "id": 6,
+      "slug": "linse",
+      "name": "Ralf Czwalinna"
+    },
+    {
+      "id": 5,
+      "slug": "sven",
+      "name": "Sven Hausdorf"
+    }
+  ],
+  "stats": {
+    "pages": 30,
+    "posts": 12,
+    "mediaLibrary": 340,
+    "mediaUsed": 121,
+    "urlsInSitemap": 42
+  }
+}

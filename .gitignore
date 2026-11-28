@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.astro/
+.next/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Payload local data
+apps/cms/*.db
+apps/cms/*.db-*
+apps/cms/media/
+# Crawler cache (raw HTML is reproducible)
+tools/crawler/.cache/
+# Playwright / QA output
+qa/output/

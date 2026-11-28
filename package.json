@@ -1,0 +1,9 @@
+{
+  "name": "wanderup",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*", "tools/*"],
+  "scripts": {
+    "crawl": "bun run --cwd tools/crawler crawl"
+  }
+}

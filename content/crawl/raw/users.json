@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "admin",
+    "url": "",
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/author/admin/",
+    "slug": "admin",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "name": "Finn Hansen",
+    "url": "",
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/author/finn/",
+    "slug": "finn",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users/7",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Ralf Czwalinna",
+    "url": "",
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/author/linse/",
+    "slug": "linse",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users/6",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Sven Hausdorf",
+    "url": "",
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/author/sven/",
+    "slug": "sven",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users/5",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/users"
+        }
+      ]
+    }
+  }
+]

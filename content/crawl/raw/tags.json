@@ -1,0 +1,2378 @@
+[
+  {
+    "id": 120,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/advent/",
+    "name": "Advent",
+    "slug": "advent",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/120",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=120"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 82,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/adventskalender/",
+    "name": "Adventskalender",
+    "slug": "adventskalender",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/82",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=82"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 118,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/aesthetik/",
+    "name": "Ästhetik",
+    "slug": "aesthetik",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/118",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=118"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 73,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/ausbildung/",
+    "name": "Ausbildung",
+    "slug": "ausbildung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/73",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=73"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 75,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/ausbildungsplatz/",
+    "name": "Ausbildungsplatz",
+    "slug": "ausbildungsplatz",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/75",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=75"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 152,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/azubi/",
+    "name": "Azubi",
+    "slug": "azubi",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/152",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=152"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 109,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/bestellung/",
+    "name": "Bestellung",
+    "slug": "bestellung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/109",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=109"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 141,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/birthday/",
+    "name": "Birthday",
+    "slug": "birthday",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/141",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=141"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 68,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/bonus/",
+    "name": "Bonus",
+    "slug": "bonus",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/68",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=68"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 69,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/bonusheft/",
+    "name": "Bonusheft",
+    "slug": "bonusheft",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/69",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=69"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 129,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/corona/",
+    "name": "Corona",
+    "slug": "corona",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/129",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=129"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 138,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/easter/",
+    "name": "Easter",
+    "slug": "easter",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/138",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=138"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 139,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/eiersuche/",
+    "name": "Eiersuche",
+    "slug": "eiersuche",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/139",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=139"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 125,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/f/",
+    "name": "f",
+    "slug": "f",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/125",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=125"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 77,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/fortbildung/",
+    "name": "Fortbildung",
+    "slug": "fortbildung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/77",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=77"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 146,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/frei/",
+    "name": "Frei",
+    "slug": "frei",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/146",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=146"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 114,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/fruehstueck/",
+    "name": "Frühstück",
+    "slug": "fruehstueck",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/114",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=114"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 102,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/fruehzeitige-kariesbehandlung/",
+    "name": "frühzeitige Kariesbehandlung",
+    "slug": "fruehzeitige-kariesbehandlung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/102",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=102"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 131,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/geburstag/",
+    "name": "Geburstag",
+    "slug": "geburstag",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/131",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=131"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 132,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/geburtstag/",
+    "name": "Geburtstag",
+    "slug": "geburtstag",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/132",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=132"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 147,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/geburtstagskind/",
+    "name": "Geburtstagskind",
+    "slug": "geburtstagskind",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/147",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=147"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 126,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/geschenke/",
+    "name": "Geschenke",
+    "slug": "geschenke",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/126",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=126"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 84,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/gesundheitskarte/",
+    "name": "Gesundheitskarte",
+    "slug": "gesundheitskarte",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/84",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=84"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 122,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/heilig-abend/",
+    "name": "Heilig Abend",
+    "slug": "heilig-abend",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/122",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=122"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 145,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/himmelfahrt/",
+    "name": "Himmelfahrt",
+    "slug": "himmelfahrt",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/145",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=145"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 130,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/impfen/",
+    "name": "Impfen",
+    "slug": "impfen",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/130",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=130"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 150,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/implantatentzuendungen/",
+    "name": "Implantatentzündungen",
+    "slug": "implantatentzuendungen",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/150",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=150"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 149,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/kariesbehandlung/",
+    "name": "Kariesbehandlung",
+    "slug": "kariesbehandlung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/149",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=149"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 101,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/knirschen/",
+    "name": "Knirschen",
+    "slug": "knirschen",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/101",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=101"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 142,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/kuchen/",
+    "name": "Kuchen",
+    "slug": "kuchen",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/142",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=142"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 117,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/kunststofffuellung/",
+    "name": "Kunststofffüllung",
+    "slug": "kunststofffuellung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/117",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=117"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 133,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/labor/",
+    "name": "Labor",
+    "slug": "labor",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/133",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=133"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 137,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/lebensjahr/",
+    "name": "Lebensjahr",
+    "slug": "lebensjahr",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/137",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=137"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 108,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/material/",
+    "name": "Material",
+    "slug": "material",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/108",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=108"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 144,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/mutter/",
+    "name": "Mutter",
+    "slug": "mutter",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/144",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=144"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 143,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/muttertag/",
+    "name": "Muttertag",
+    "slug": "muttertag",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/143",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=143"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 135,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/neu/",
+    "name": "neu",
+    "slug": "neu",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/135",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=135"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 124,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/neues-jahr/",
+    "name": "neues Jahr",
+    "slug": "neues-jahr",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/124",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=124"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 72,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/notdienst/",
+    "name": "Notdienst",
+    "slug": "notdienst",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/72",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=72"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 136,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/ostern/",
+    "name": "Ostern",
+    "slug": "ostern",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/136",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=136"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 151,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/parodontitisbehandlung/",
+    "name": "Parodontitisbehandlung",
+    "slug": "parodontitisbehandlung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/151",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=151"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 134,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/renovierung/",
+    "name": "Renovierung",
+    "slug": "renovierung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/134",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=134"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 128,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/schoenes-wetter/",
+    "name": "schönes Wetter",
+    "slug": "schoenes-wetter",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/128",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=128"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 123,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/sprechzeiten/",
+    "name": "Sprechzeiten",
+    "slug": "sprechzeiten",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/123",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=123"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 153,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/suche/",
+    "name": "Suche",
+    "slug": "suche",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/153",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=153"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 113,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/team/",
+    "name": "Team",
+    "slug": "team",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/113",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=113"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 140,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/urlaub/",
+    "name": "Urlaub",
+    "slug": "urlaub",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/140",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=140"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 121,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/weihnachten/",
+    "name": "Weihnachten",
+    "slug": "weihnachten",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/121",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=121"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 80,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/weihnachtsdorf-wanderup/",
+    "name": "Weihnachtsdorf Wanderup",
+    "slug": "weihnachtsdorf-wanderup",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/80",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=80"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 127,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/winter/",
+    "name": "Winter",
+    "slug": "winter",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/127",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=127"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 148,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/wurzelkanalbehandlung/",
+    "name": "Wurzelkanalbehandlung",
+    "slug": "wurzelkanalbehandlung",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/148",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=148"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 116,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/zahnbuerste/",
+    "name": "Zahnbürste",
+    "slug": "zahnbuerste",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/116",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=116"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 115,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/zaehne-putzen/",
+    "name": "Zähne putzen",
+    "slug": "zaehne-putzen",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/115",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=115"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 119,
+    "count": 0,
+    "description": "",
+    "link": "https://www.zahnarzt-wanderup.de/tag/zahnpasta/",
+    "name": "Zahnpasta",
+    "slug": "zahnpasta",
+    "taxonomy": "post_tag",
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags/119",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/tags"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/taxonomies/post_tag"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://www.zahnarzt-wanderup.de/wp-json/wp/v2/posts?tags=119"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
