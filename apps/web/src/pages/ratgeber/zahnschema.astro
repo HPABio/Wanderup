@@ -1,0 +1,72 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import ToothChart from '@/islands/ToothChart'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const { practice, emergency } = content.site
+---
+
+<Base
+  content={content}
+  title="Wo tut’s weh? Interaktives Zahnschema"
+  description="Zeigen Sie im Zahnschema, wo Sie Beschwerden haben: häufige Ursachen, Dringlichkeit und der direkte Weg zum Termin. Läuft vollständig in Ihrem Browser."
+>
+  <PageHeader
+    title="Wo tut’s weh?"
+    intro="Tippen Sie auf einen Zahn, das Zahnfleisch oder ein Kiefergelenk. Sie sehen häufige Ursachen, können einschätzen, wie dringend es ist, und kommen direkt zum passenden Termin."
+    crumbs={[
+      { label: 'Ratgeber', href: '/ratgeber' },
+      { label: 'Zahnschema', href: '/ratgeber/zahnschema' },
+    ]}
+  />
+
+  <section class="section-y">
+    <div class="container-page">
+      <ToothChart
+        client:load
+        regions={content.toothRegions}
+        urgencyRules={content.urgencyRules}
+        services={content.services.map((s) => ({ slug: s.slug, title: s.menuTitle }))}
+        phone={practice.phone}
+        emergency={emergency}
+      />
+    </div>
+  </section>
+
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="hinweise-titel">
+    <div class="container-page grid gap-10 md:grid-cols-3">
+      <h2 id="hinweise-titel" class="sr-only">Hinweise zum Zahnschema</h2>
+      <div>
+        <h3 class="text-lg">Spiegel oder Zahnarzt-Ansicht?</h3>
+        <p class="mt-2 text-watt">
+          In der Spiegel-Ansicht liegt Ihre rechte Seite auch rechts im Bild. Zahnärztinnen und Zahnärzte schauen Sie von
+          vorn an – dort ist es genau umgekehrt.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-lg">Was bedeuten die Zahnnummern?</h3>
+        <p class="mt-2 text-watt">
+          Die erste Ziffer steht für den Kieferbereich (1 oben rechts, 2 oben links, 3 unten links, 4 unten rechts), die
+          zweite zählt von der Mitte nach hinten. Zahn 36 ist also der erste große Backenzahn unten links.
+        </p>
+      </div>
+      <div>
+        <h3 class="text-lg">Ohne Maus bedienen</h3>
+        <p class="mt-2 text-watt">
+          Mit der Tab-Taste gelangen Sie ins Zahnschema, mit den Pfeiltasten von Zahn zu Zahn, mit Eingabe wählen Sie aus.
+          Die Liste unter dem Schema bietet dieselbe Auswahl ohne Grafik.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    title="Lieber gleich mit uns sprechen?"
+    text="Bei Schmerzen finden wir in der Regel kurzfristig einen Termin. Rufen Sie an oder buchen Sie online."
+    reason="schmerzen"
+    phone={practice.phone}
+  />
+</Base>

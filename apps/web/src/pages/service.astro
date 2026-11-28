@@ -1,0 +1,87 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import { getContent } from '@/lib/content'
+import { iconFor } from '@/lib/icons'
+import { Download, FileText } from 'lucide-react'
+
+const content = await getContent()
+const { practice } = content.site
+---
+
+<Base
+  content={content}
+  title="Patientenservice"
+  description="Online-Terminbuchung, Formulare für neue Patienten, Recall-Erinnerungen, Kostenberatung und Beratung auf Dänisch, Schwedisch, Norwegisch und Englisch."
+>
+  <PageHeader
+    title="Unser Service für Sie"
+    intro="Damit Ihr Besuch so einfach wie möglich ist – vom ersten Termin bis zur Rechnung."
+    crumbs={[{ label: 'Praxis', href: '/praxis' }, { label: 'Patientenservice', href: '/service' }]}
+  />
+
+  <section class="section-y">
+    <ul class="container-page grid gap-x-12 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
+      {
+        content.patientServices.map((s) => {
+          const Icon = iconFor(s.icon)
+          return (
+            <li>
+              <span class="inline-flex size-11 items-center justify-center rounded-full bg-duene text-kittel" aria-hidden="true">
+                <Icon className="size-5" />
+              </span>
+              <h2 class="mt-4 text-lg">{s.title}</h2>
+              <p class="mt-2 text-watt">{s.text}</p>
+            </li>
+          )
+        })
+      }
+    </ul>
+  </section>
+
+  <section id="formulare" class="scroll-mt-28 border-t border-linie bg-nebel section-y" aria-labelledby="formulare-titel">
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.2fr]">
+      <div>
+        <h2 id="formulare-titel" class="text-2xl">Formulare für neue Patienten</h2>
+        <p class="mt-3 max-w-prose text-watt">
+          Füllen Sie die Bögen gern schon zu Hause aus und bringen Sie sie zum ersten Termin mit. Wenn Ihnen das schwerfällt,
+          helfen wir Ihnen in der Praxis.
+        </p>
+      </div>
+      <ul class="flex flex-col gap-3">
+        {
+          content.documents.map((d) => (
+            <li>
+              <a href={d.href} download class="group flex items-start gap-4 rounded-xl border border-linie bg-papier p-5 no-underline hover:border-kittel/50">
+                <FileText className="mt-0.5 size-6 shrink-0 text-kittel" aria-hidden="true" />
+                <span class="flex-1">
+                  <span class="block font-semibold text-tiefsee group-hover:underline group-hover:underline-offset-4">{d.title}</span>
+                  {d.description && <span class="mt-1 block text-sm text-watt">{d.description}</span>}
+                </span>
+                <span class="inline-flex items-center gap-1.5 text-sm font-semibold text-kittel">
+                  <Download className="size-4" aria-hidden="true" />
+                  {d.meta}
+                </span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-y" aria-labelledby="bonus-titel">
+    <div class="container-page max-w-4xl">
+      <h2 id="bonus-titel" class="text-2xl">Bonusheft und Festzuschuss</h2>
+      <p class="mt-3 text-watt">
+        Wer regelmäßig zur Kontrolle kommt, erhält beim Zahnersatz einen höheren Zuschuss der Krankenkasse. Für
+        Behandlungspläne, die ab dem 1. Januar 2027 genehmigt werden, sinken die Zuschüsse. Im Festzuschuss-Check sehen Sie, was
+        das für Sie bedeutet.
+      </p>
+      <a href="/ratgeber/festzuschuss" class="mt-4 inline-block font-semibold text-kittel">Zum Festzuschuss-Check</a>
+    </div>
+  </section>
+
+  <CtaBand phone={practice.phone} />
+</Base>

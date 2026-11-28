@@ -1,0 +1,103 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const { home, practice } = content.site
+const lab = content.team.filter((m) => m.group === 'labor').sort((a, b) => a.order - b.order)
+const advantages = [
+  'Oft kürzere Herstellungszeiten als mit einem externen Labor.',
+  'Kleinere Versorgungen wie Einzelkronen, Veneers, Teilkronen und Inlays fertigen wir mit CEREC in kurzer Zeit.',
+  'Die Qualität Ihres Zahnersatzes liegt vollständig in unseren Händen.',
+  'Die Zahnfarbe bestimmen wir direkt vor Ort gemeinsam mit Ihnen.',
+  'Farbwünsche und individuelle Charakterisierung setzen wir am Behandlungsstuhl um – ohne lange Wartezeit.',
+  'Reparaturen am Zahnersatz erledigen wir in der Regel noch am selben Tag.',
+]
+const products = [
+  'Kronen', 'Brücken', 'Veneers', 'Teilkronen', 'Inlays', 'Vollprothesen', 'Gutowski-Prothesen', 'Teilprothesen',
+  'Teleskopprothesen', 'Modellgussprothesen', 'Interims- und Immediatprothesen', 'Implantatgetragene Arbeiten',
+  'Aufbissschienen', 'Schnarchschienen', 'Sportschutzschienen', 'Reparaturen aller Art',
+]
+const devices = [
+  { title: 'Fünf-Achs-Fräsmaschine (inLab MC X5)', text: 'Das Herzstück des Labors: fräst Kronen, Inlays und Brücken aus Keramik, Wachs, Komposit, Nichtedelmetall und Titan direkt vor Ort.' },
+  { title: '3D-Scanner', text: 'Erfasst Modelle und Präparationsgrenzen digital und übergibt die Daten an die Fräse.' },
+  { title: 'Arbeiten unter dem Mikroskop', text: 'Die starke Vergrößerung hilft, Form und Farbe so zu gestalten, dass sich der Zahnersatz natürlich in Ihr Lächeln einfügt.' },
+  { title: 'CEREC', text: 'Eine kleine Kamera nimmt die Zähne dreidimensional auf – bei kleineren Versorgungen ganz ohne Abdrucklöffel.' },
+]
+---
+
+<Base
+  content={content}
+  title="Eigenes Dentallabor"
+  description="Zahnersatz aus dem eigenen Labor: Kronen, Brücken, Veneers und Prothesen entstehen in der Praxis in Wanderup – Reparaturen meist am selben Tag."
+>
+  <PageHeader title={home.labTitle} intro={home.labText} crumbs={[{ label: 'Praxis', href: '/praxis' }, { label: 'Labor', href: '/labor' }]}>
+    <Picture slot="aside" img={home.labImage} sizes="(min-width: 1024px) 26rem, 100vw" class="aspect-[4/3] w-full rounded-2xl object-cover" priority />
+  </PageHeader>
+
+  <section class="section-y" aria-labelledby="vorteile">
+    <div class="container-page grid gap-12 lg:grid-cols-2">
+      <div>
+        <h2 id="vorteile" class="text-2xl">Ihre Vorteile</h2>
+        <ul class="mt-6 flex flex-col gap-4">
+          {
+            advantages.map((a) => (
+              <li class="flex gap-4 border-b border-linie pb-4">
+                <span class="mt-2 size-2 shrink-0 rounded-full bg-backstein" aria-hidden="true" />
+                <span>{a}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-2xl">Das fertigen wir für Sie</h2>
+        <ul class="mt-6 flex flex-wrap gap-2">
+          {products.map((p) => <li class="rounded-full border border-kittel/25 px-3.5 py-1.5 text-sm text-kittel">{p}</li>)}
+        </ul>
+        <h2 class="mt-12 text-2xl">Ihre Zahntechniker</h2>
+        <ul class="mt-6 grid grid-cols-2 gap-5">
+          {
+            lab.map((m) => (
+              <li>
+                <Picture img={m.photo} sizes="(min-width: 1024px) 16rem, 45vw" class="aspect-square w-full rounded-2xl object-cover object-top" />
+                <p class="mt-3 font-semibold">{m.name}</p>
+                <p class="text-sm text-watt">{m.role}{m.since ? `, seit ${m.since}` : ''}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="geraete">
+    <div class="container-page">
+      <h2 id="geraete" class="text-2xl">Moderne Labortechnik</h2>
+      <dl class="mt-8 grid gap-x-12 gap-y-8 md:grid-cols-2">
+        {
+          devices.map((d) => (
+            <div>
+              <dt class="font-display text-lg font-semibold">{d.title}</dt>
+              <dd class="mt-1 text-watt">{d.text}</dd>
+            </div>
+          ))
+        }
+      </dl>
+      <ul class="mt-12 grid grid-cols-2 gap-3 md:grid-cols-3">
+        {
+          content.labGallery.map((img) => (
+            <li>
+              <Picture img={img} sizes="(min-width: 768px) 33vw, 50vw" class="aspect-[4/3] w-full rounded-xl object-cover" />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <CtaBand phone={practice.phone} title="Fragen zu Ihrem Zahnersatz?" text="Wir beraten Sie gern – auch zu den Kosten und zum Festzuschuss Ihrer Krankenkasse." />
+</Base>

@@ -4,6 +4,7 @@ import Picture from '@/components/site/Picture.astro'
 import ReasonGrid from '@/components/sections/ReasonGrid.astro'
 import ServiceDirectory from '@/components/sections/ServiceDirectory.astro'
 import VisitSection from '@/components/sections/VisitSection.astro'
+import ToothChart from '@/islands/ToothChart'
 import { buttonVariants } from '@/components/ui/button'
 import { getContent, currentPosts, formatDate } from '@/lib/content'
 import { cn } from '@/lib/utils'
@@ -85,24 +86,31 @@ const longestServing = content.team.filter((m) => m.since && m.group !== 'zahnae
     </div>
   </section>
 
-  <!-- Tooth chart teaser (the chart itself is an island on /ratgeber/zahnschema and below) -->
+  <!-- "Wo tut's weh?" tooth chart, on the slate "wall" -->
   <section class="on-dark bg-schiefer text-papier section-y" aria-labelledby="zahnschema-titel" id="zahnschema">
-    <div class="container-page grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
-      <div>
-        <h2 id="zahnschema-titel" class="text-2xl text-papier sm:text-3xl">Wo tut’s weh?</h2>
-        <p class="mt-4 max-w-prose text-papier/85">
-          Tippen Sie auf die Stelle, die Ihnen Beschwerden macht. Sie sehen häufige Ursachen, erfahren, wie dringend es
-          ist, und gelangen direkt zur passenden Behandlung oder zum Termin.
-        </p>
-        <p class="mt-4 max-w-prose text-sm text-papier/70">
-          Das Zahnschema ersetzt keine Untersuchung. Ihre Auswahl bleibt in Ihrem Browser und wird nicht gespeichert.
-        </p>
-        <slot name="toothchart-cta" />
-        <a href="/ratgeber/zahnschema" class={cn(buttonVariants({ variant: 'inverse', size: 'lg' }), 'mt-8 no-underline')}>
-          Zahnschema öffnen
-        </a>
+    <div class="container-page">
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+        <div class="max-w-2xl">
+          <h2 id="zahnschema-titel" class="text-2xl text-papier sm:text-3xl">Wo tut’s weh?</h2>
+          <p class="mt-4 text-papier/85">
+            Tippen Sie auf die Stelle, die Ihnen Beschwerden macht. Sie sehen häufige Ursachen und gelangen direkt zur
+            passenden Behandlung oder zum Termin.
+          </p>
+        </div>
+        <a href="/ratgeber/zahnschema" class="font-semibold text-duene">Zahnschema mit Dringlichkeits-Check</a>
       </div>
-      <div data-toothchart-slot class="min-h-80"></div>
+      <div class="mt-10">
+        <ToothChart
+          client:visible
+          tone="dark"
+          compact
+          regions={content.toothRegions}
+          urgencyRules={content.urgencyRules}
+          services={content.services.map((s) => ({ slug: s.slug, title: s.menuTitle }))}
+          phone={practice.phone}
+          emergency={content.site.emergency}
+        />
+      </div>
     </div>
   </section>
 

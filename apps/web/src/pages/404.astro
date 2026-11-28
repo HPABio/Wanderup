@@ -1,0 +1,36 @@
+---
+import Base from '@/layouts/Base.astro'
+import ToothMark from '@/components/site/ToothMark.astro'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const links = [
+  { href: '/termin', label: 'Termin vereinbaren' },
+  { href: '/leistungen', label: 'Unsere Leistungen' },
+  { href: '/team', label: 'Zahnärzte & Team' },
+  { href: '/kontakt', label: 'Kontakt & Anfahrt' },
+]
+---
+
+<Base content={content} title="Seite nicht gefunden" noindex>
+  <section class="container-page grid min-h-[60vh] items-center gap-10 py-16 md:grid-cols-[auto_1fr]">
+    <ToothMark class="h-40 w-auto text-duene-tief md:h-56" />
+    <div>
+      <h1 class="text-3xl">Diese Seite gibt es nicht (mehr).</h1>
+      <p class="mt-4 max-w-prose text-lg text-watt">
+        Vielleicht hat sich die Adresse mit der neuen Website geändert. Hier geht es weiter:
+      </p>
+      <ul class="mt-6 flex flex-wrap gap-3">
+        {
+          links.map((l) => (
+            <li>
+              <a href={l.href} class="inline-flex h-11 items-center rounded-lg border border-kittel/30 px-5 font-semibold text-kittel no-underline hover:bg-nebel">
+                {l.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>

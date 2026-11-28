@@ -1,0 +1,109 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const { home, practice } = content.site
+const tech = [
+  { href: '/leistungen/mikroskop', title: 'Dentales Mikroskop', text: 'Bis zu 30-fache Vergrößerung für Wurzelbehandlungen.' },
+  { href: '/leistungen/cerec', title: 'CEREC', text: 'Keramikversorgungen oft in einer Sitzung – ohne Abdruckmasse.' },
+  { href: '/leistungen/digitales-roentgen', title: 'Digitales Röntgen', text: 'Weniger Strahlung, Bilder sofort am Bildschirm.' },
+  { href: '/labor', title: 'Eigenes Dentallabor', text: 'Fräsmaschine, 3D-Scanner und Zahntechnik im Haus.' },
+  { href: '/aktuelles/neuer-sterilisationsraum', title: 'Hygiene', text: 'Ein neu geplanter Sterilisationsraum für die Aufbereitung.' },
+]
+---
+
+<Base
+  content={content}
+  title="Über uns & Geschichte"
+  description="Seit 1973 in Familienhand: die Geschichte der Zahnarztpraxis Dr. Hansen & Partner in Wanderup, unsere Räume und unsere Ausstattung."
+>
+  <PageHeader title="Über uns" intro={home.storyText} crumbs={[{ label: 'Praxis', href: '/praxis' }]}>
+    <Picture slot="aside" img={content.roomGallery[0]} sizes="(min-width: 1024px) 26rem, 100vw" class="aspect-[4/3] w-full rounded-2xl object-cover" priority />
+  </PageHeader>
+
+  <section id="geschichte" class="scroll-mt-28 section-y" aria-labelledby="geschichte-titel">
+    <div class="container-page grid gap-12 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
+      <div class="lg:sticky lg:top-28 lg:self-start">
+        <h2 id="geschichte-titel" class="text-2xl sm:text-3xl">{home.storyTitle}</h2>
+        <div class="prose-praxis mt-5">
+          <p>
+            Als Dr. Peter Hansen 1993 die Praxis von seinem Vater Dr. Hans A. Hansen übernahm, waren die Würfel längst
+            gefallen: „Da mein Vater Zahnarzt war, bin ich mit dem Thema Zahnmedizin groß geworden.“
+          </p>
+          <p>
+            Drei Generationen der Familie haben in Greifswald promoviert – im selben großen Hörsaal. In der Praxis scherzt man
+            inzwischen, wann es Jesper Grünberg als „Nummer 4“ dorthin verschlägt.
+          </p>
+          <p>
+            Heute arbeiten Dr. Peter Hansen, Tyark Bühring und Jesper Grünberg als Trio. Mit {practice.employees} Mitarbeiterinnen
+            und Mitarbeitern, einem eigenen Labor und einer voll digitalisierten Praxis decken wir den größten Teil der modernen
+            Zahnheilkunde ab. Solarzellen auf dem Dach versorgen die Praxis mit Strom.
+          </p>
+        </div>
+        <Picture img={home.storyImage} sizes="(min-width: 1024px) 40vw, 100vw" class="mt-8 aspect-[3/2] w-full rounded-2xl object-cover" />
+      </div>
+      <ol class="relative border-l-2 border-kittel/20 pl-8" aria-label="Zeitleiste der Praxisgeschichte">
+        {
+          home.timeline.map((t) => (
+            <li class="relative pb-10 last:pb-0">
+              <span class="absolute -left-[calc(2rem+7px)] top-2 size-3 rounded-full border-2 border-kittel bg-papier" aria-hidden="true" />
+              <p class="font-display text-3xl font-semibold leading-none text-kittel tabular">{t.year}</p>
+              <h3 class="mt-2 text-lg">{t.title}</h3>
+              <p class="mt-1 text-watt">{t.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section id="raeume" class="scroll-mt-28 border-t border-linie bg-nebel section-y" aria-labelledby="raeume-titel">
+    <div class="container-page">
+      <h2 id="raeume-titel" class="text-2xl sm:text-3xl">Unsere Räume</h2>
+      <p class="mt-3 max-w-prose text-watt">
+        Ländliche Umgebung, moderne Ausstattung: Die Praxis liegt ebenerdig in einem Bungalow am Süderweg, mit Parkplätzen
+        direkt vor der Tür und einem Garten hinter dem Haus.
+      </p>
+      <ul class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4">
+        {
+          content.roomGallery.map((img, i) => (
+            <li class:list={[i === 0 && 'col-span-2 row-span-2']}>
+              <Picture
+                img={img}
+                sizes={i === 0 ? '(min-width: 768px) 50vw, 100vw' : '(min-width: 768px) 25vw, 50vw'}
+                class="h-full w-full rounded-xl object-cover"
+              />
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section-y" aria-labelledby="technik-titel">
+    <div class="container-page">
+      <h2 id="technik-titel" class="text-2xl sm:text-3xl">Ausstattung</h2>
+      <ul class="mt-8 grid gap-x-10 gap-y-2 border-t border-linie md:grid-cols-2">
+        {
+          tech.map((t) => (
+            <li class="border-b border-linie">
+              <a href={t.href} class="group block py-5 no-underline">
+                <span class="block font-display text-lg font-semibold text-tiefsee group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">
+                  {t.title}
+                </span>
+                <span class="text-watt">{t.text}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      {practice.certification && <p class="mt-8 text-watt">{practice.certification}.</p>}
+    </div>
+  </section>
+
+  <CtaBand phone={practice.phone} />
+</Base>

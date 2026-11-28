@@ -1,0 +1,100 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import BookingAssistant from '@/islands/BookingAssistant'
+import OpenStatus from '@/islands/OpenStatus'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const { practice, hours, emergency } = content.site
+const initialReason = Astro.url.searchParams.get('anliegen') ?? undefined
+const faq = [
+  {
+    q: 'Muss ich mich registrieren?',
+    a: 'Nein. Sie geben nur die Daten ein, die wir für den Termin brauchen, und bestätigen ihn mit einem Code, den Sie per SMS erhalten.',
+  },
+  {
+    q: 'Wie sage ich einen Termin ab?',
+    a: `Über den Link in Ihrer Bestätigung oder telefonisch unter ${practice.phone.display}. Bitte sagen Sie spätestens 24 Stunden vorher ab – gerade Termine für die Zahnreinigung sind gefragt.`,
+  },
+  {
+    q: 'Ich finde keinen passenden Termin.',
+    a: 'Rufen Sie uns an. Gerade bei Schmerzen finden wir fast immer kurzfristig eine Lösung, auch wenn der Online-Kalender voll aussieht.',
+  },
+  {
+    q: 'Muss ich online buchen?',
+    a: 'Nein. Telefonisch und persönlich am Empfang vereinbaren Sie Termine wie gewohnt.',
+  },
+]
+---
+
+<Base
+  content={content}
+  title="Termin vereinbaren"
+  description="Termin beim Zahnarzt in Wanderup online buchen oder telefonisch vereinbaren – mit Hinweisen, was Sie mitbringen sollten."
+>
+  <PageHeader
+    title="Termin vereinbaren"
+    intro="In drei kurzen Schritten zum passenden Termin. Oder ganz klassisch per Telefon – wie es Ihnen lieber ist."
+    crumbs={[{ label: 'Termin', href: '/termin' }]}
+  >
+    <div slot="aside" class="rounded-2xl border border-linie bg-papier p-6">
+      <p class="font-display text-lg font-semibold">Telefonisch</p>
+      <a href={`tel:${practice.phone.e164}`} class="mt-1 block font-display text-2xl font-semibold text-kittel no-underline">
+        {practice.phone.display}
+      </a>
+      <OpenStatus client:idle hours={hours} emergency={emergency} variant="panel" className="mt-4" />
+    </div>
+  </PageHeader>
+
+  <section class="section-y">
+    <div class="container-page grid gap-12 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      <BookingAssistant
+        client:load
+        reasons={content.bookingReasons}
+        booking={practice.booking}
+        phone={practice.phone}
+        emergency={emergency}
+        hours={hours}
+        initialReason={initialReason}
+      />
+      <aside class="flex flex-col gap-8">
+        <div>
+          <h2 class="text-lg">Ohne JavaScript oder lieber direkt?</h2>
+          <p class="mt-2 text-sm text-watt">Hier geht es ohne Zwischenschritt zum Buchungskalender von Dr. Flex.</p>
+          <a href={practice.booking.profileUrl} target="_blank" rel="noopener" class="mt-2 inline-block font-semibold text-kittel">
+            Dr. Flex öffnen<span class="sr-only"> (öffnet in neuem Fenster)</span>
+          </a>
+        </div>
+        <div>
+          <h2 class="text-lg">Neu bei uns?</h2>
+          <p class="mt-2 text-sm text-watt">
+            Den Anamnesebogen können Sie schon zu Hause ausfüllen. Das spart Zeit beim ersten Besuch.
+          </p>
+          <a href="/service#formulare" class="mt-2 inline-block font-semibold text-kittel">Formulare herunterladen</a>
+        </div>
+        <div>
+          <h2 class="text-lg">Unsicher, was Sie brauchen?</h2>
+          <p class="mt-2 text-sm text-watt">Zeigen Sie im Zahnschema, wo es weh tut – wir sagen Ihnen, wie dringend es ist.</p>
+          <a href="/ratgeber/zahnschema" class="mt-2 inline-block font-semibold text-kittel">Zum Zahnschema</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="faq-titel">
+    <div class="container-page max-w-4xl">
+      <h2 id="faq-titel" class="text-2xl">Häufige Fragen zur Terminbuchung</h2>
+      <dl class="mt-8 divide-y divide-linie border-y border-linie">
+        {
+          faq.map((f) => (
+            <div class="grid gap-2 py-5 md:grid-cols-[18rem_1fr] md:gap-8">
+              <dt class="font-semibold text-tiefsee">{f.q}</dt>
+              <dd class="text-watt">{f.a}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+</Base>

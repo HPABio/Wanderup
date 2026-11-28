@@ -1,0 +1,171 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent } from '@/lib/content'
+import { serviceCategories } from '@wanderup/content/types'
+import { ChevronRight } from 'lucide-react'
+
+const content = await getContent()
+const service = content.services.find((s) => s.slug === Astro.params.slug)
+if (!service) return Astro.rewrite('/404')
+
+const related = service.related
+  .map((slug) => content.services.find((s) => s.slug === slug))
+  .filter((s): s is NonNullable<typeof s> => Boolean(s))
+const category = serviceCategories[service.category]
+const siblings = content.services
+  .filter((s) => s.category === service.category)
+  .sort((a, b) => a.order - b.order)
+const faqLd = service.faq.length
+  ? [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: service.faq.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a.replace(/<[^>]+>/g, '') },
+        })),
+      },
+    ]
+  : []
+---
+
+<Base content={content} title={service.title} description={service.seo?.description ?? service.summary} image={service.image?.src} jsonLd={faqLd}>
+  <PageHeader
+    title={service.title}
+    intro={service.intro}
+    crumbs={[
+      { label: 'Leistungen', href: '/leistungen' },
+      { label: service.menuTitle, href: `/leistungen/${service.slug}` },
+    ]}
+  >
+    {
+      service.image && (
+        <Picture
+          slot="aside"
+          img={service.image}
+          sizes="(min-width: 1024px) 26rem, 100vw"
+          class="aspect-[4/3] w-full rounded-2xl object-cover"
+          priority
+        />
+      )
+    }
+  </PageHeader>
+
+  <div class="container-page grid gap-12 py-14 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-16 lg:py-20">
+    <article class="prose-praxis" set:html={service.bodyHtml} />
+
+    <aside class="flex flex-col gap-8 lg:sticky lg:top-28 lg:self-start">
+      {
+        service.facts.length > 0 && (
+          <section aria-labelledby="fakten" class="rounded-2xl bg-duene p-6">
+            <h2 id="fakten" class="text-lg">
+              Auf einen Blick
+            </h2>
+            <dl class="mt-4 flex flex-col gap-4">
+              {service.facts.map((f) => (
+                <div>
+                  <dt class="text-sm text-watt">{f.label}</dt>
+                  <dd class="font-semibold text-tiefsee">{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )
+      }
+      <section aria-labelledby="termin-aside" class="rounded-2xl border border-linie p-6">
+        <h2 id="termin-aside" class="text-lg">Termin vereinbaren</h2>
+        <p class="mt-2 text-sm text-watt">Online in wenigen Schritten oder telefonisch.</p>
+        <a
+          href={`/termin${service.bookingReason ? `?anliegen=${service.bookingReason}` : ''}`}
+          class="mt-4 inline-flex h-11 w-full items-center justify-center rounded-lg bg-kittel px-5 font-semibold text-papier no-underline hover:bg-kittel-hell"
+        >
+          Termin online buchen
+        </a>
+        <a
+          href={`tel:${content.site.practice.phone.e164}`}
+          class="mt-2 inline-flex h-11 w-full items-center justify-center rounded-lg border border-kittel/30 px-5 font-semibold text-kittel no-underline hover:bg-nebel"
+        >
+          {content.site.practice.phone.display}
+        </a>
+      </section>
+      <nav aria-labelledby="kategorie-nav">
+        <h2 id="kategorie-nav" class="text-base">{category.label}</h2>
+        <ul class="mt-3 border-t border-linie">
+          {
+            siblings.map((s) => (
+              <li class="border-b border-linie">
+                <a
+                  href={`/leistungen/${s.slug}`}
+                  aria-current={s.slug === service.slug ? 'page' : undefined}
+                  class="flex items-center justify-between py-2.5 text-sm text-tiefsee no-underline hover:text-kittel aria-[current=page]:font-semibold aria-[current=page]:text-kittel"
+                >
+                  {s.menuTitle}
+                  <ChevronRight className="size-4 text-watt" aria-hidden="true" />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  {
+    service.faq.length > 0 && (
+      <section class="border-t border-linie bg-nebel section-y" aria-labelledby="faq-titel">
+        <div class="container-page max-w-4xl">
+          <h2 id="faq-titel" class="text-2xl">
+            Häufige Fragen
+          </h2>
+          <div class="mt-8 divide-y divide-linie border-y border-linie">
+            {service.faq.map((f) => (
+              <details class="group py-1">
+                <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-4 font-semibold text-tiefsee [&::-webkit-details-marker]:hidden">
+                  {f.q}
+                  <span
+                    aria-hidden="true"
+                    class="inline-flex size-8 shrink-0 items-center justify-center rounded-full bg-papier text-kittel transition-transform duration-150 group-open:rotate-45"
+                  >
+                    +
+                  </span>
+                </summary>
+                <div class="prose-praxis pb-5 text-watt" set:html={f.a} />
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    related.length > 0 && (
+      <section class="section-y" aria-labelledby="verwandt-titel">
+        <div class="container-page">
+          <h2 id="verwandt-titel" class="text-2xl">
+            Das könnte Sie auch interessieren
+          </h2>
+          <ul class="mt-8 grid gap-6 md:grid-cols-3">
+            {related.map((r) => (
+              <li>
+                <a href={`/leistungen/${r.slug}`} class="group block no-underline">
+                  <Picture img={r.image} sizes="(min-width: 768px) 30vw, 100vw" class="aspect-[3/2] w-full rounded-xl object-cover" />
+                  <p class="mt-4 font-display text-lg font-semibold text-tiefsee group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">
+                    {r.title}
+                  </p>
+                  <p class="mt-1 line-clamp-2 text-sm text-watt">{r.summary}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <CtaBand phone={content.site.practice.phone} reason={service.bookingReason} />
+</Base>

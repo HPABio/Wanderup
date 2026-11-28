@@ -1,0 +1,18 @@
+---
+/** Generic CMS pages: Impressum, Datenschutz, Barrierefreiheit and any page editors add in the CMS. */
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import { getContent, formatDate } from '@/lib/content'
+
+const content = await getContent()
+const page = content.pages.find((p) => p.slug === Astro.params.page)
+if (!page) return Astro.rewrite('/404')
+---
+
+<Base content={content} title={page.title} description={page.seo?.description ?? page.intro}>
+  <PageHeader title={page.title} intro={page.intro} crumbs={[{ label: page.title, href: `/${page.slug}` }]} />
+  <div class="container-page py-12 lg:py-16">
+    <div class="prose-praxis" set:html={page.bodyHtml} />
+    {page.updatedAt && <p class="mt-12 text-sm text-watt">Stand: {formatDate(page.updatedAt)}</p>}
+  </div>
+</Base>

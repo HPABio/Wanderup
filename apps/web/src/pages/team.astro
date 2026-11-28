@@ -1,0 +1,140 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent, teamByGroup } from '@/lib/content'
+
+const content = await getContent()
+const groups = teamByGroup(content.team)
+const dentists = groups.find((g) => g.key === 'zahnaerzte')?.members ?? []
+const staff = groups.filter((g) => g.key !== 'zahnaerzte')
+const thisYear = new Date().getFullYear()
+---
+
+<Base
+  content={content}
+  title="Zahnärzte & Team"
+  description="Dr. Peter Hansen, Tyark Bühring, Jesper Grünberg und das Team der Zahnarztpraxis in Wanderup – viele seit über 20 Jahren dabei."
+>
+  <PageHeader
+    title="Zahnärzte & Team"
+    intro={content.site.home.teamText}
+    crumbs={[{ label: 'Team', href: '/team' }]}
+  >
+    <Picture
+      slot="aside"
+      img={content.site.home.teamImage}
+      sizes="(min-width: 1024px) 26rem, 100vw"
+      class="aspect-[16/10] w-full rounded-2xl object-cover"
+      priority
+    />
+  </PageHeader>
+
+  <section class="section-y" aria-labelledby="zahnaerzte">
+    <div class="container-page">
+      <h2 id="zahnaerzte" class="text-2xl sm:text-3xl">Unsere Zahnärzte</h2>
+      <div class="mt-12 flex flex-col gap-20">
+        {
+          dentists.map((d) => (
+            <article id={d.slug} class="grid scroll-mt-32 gap-8 lg:grid-cols-[22rem_1fr] lg:gap-14" aria-labelledby={`${d.slug}-name`}>
+              <div>
+                <Picture img={d.photo} sizes="(min-width: 1024px) 22rem, 100vw" class="aspect-[4/5] w-full rounded-2xl object-cover object-top" />
+              </div>
+              <div>
+                <h3 id={`${d.slug}-name`} class="text-2xl">
+                  {d.name}
+                </h3>
+                <p class="mt-1 text-watt">{d.role}</p>
+                {d.bio && <p class="mt-5 max-w-prose text-lg">{d.bio}</p>}
+                {d.why && (
+                  <figure class="mt-6 max-w-prose border-l-2 border-backstein/60 pl-5">
+                    <figcaption class="font-display text-base font-semibold">Warum bin ich Zahnarzt?</figcaption>
+                    <blockquote class="mt-2 text-watt">„{d.why}“</blockquote>
+                  </figure>
+                )}
+                <div class="mt-8 grid gap-8 md:grid-cols-2">
+                  {d.cv && d.cv.length > 0 && (
+                    <div>
+                      <h4 class="font-display text-base font-semibold">Werdegang</h4>
+                      <ol class="mt-3 flex flex-col gap-2 text-sm">
+                        {d.cv.map((c) => (
+                          <li class="grid grid-cols-[6.5rem_1fr] gap-3">
+                            <span class="font-semibold text-kittel tabular">{c.year}</span>
+                            <span>{c.text}</span>
+                          </li>
+                        ))}
+                      </ol>
+                    </div>
+                  )}
+                  <div class="flex flex-col gap-6">
+                    {d.focus && d.focus.length > 0 && (
+                      <div>
+                        <h4 class="font-display text-base font-semibold">Schwerpunkte</h4>
+                        <ul class="mt-3 flex flex-wrap gap-2">
+                          {d.focus.map((f) => (
+                            <li class="rounded-full bg-duene px-3 py-1 text-sm text-kittel">{f}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                    {d.memberships && d.memberships.length > 0 && (
+                      <div>
+                        <h4 class="font-display text-base font-semibold">Mitgliedschaften</h4>
+                        <ul class="mt-3 flex flex-col gap-1.5 text-sm text-watt">
+                          {d.memberships.map((m) => (
+                            <li>{m}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="team-titel">
+    <div class="container-page">
+      <h2 id="team-titel" class="text-2xl sm:text-3xl">Das Praxisteam</h2>
+      <p class="mt-3 max-w-prose text-watt">
+        Am Empfang, in der Prophylaxe, an Ihrer Seite bei der Behandlung und im eigenen Labor.
+      </p>
+      {
+        staff.map((g) => (
+          <div class="mt-12">
+            <h3 class="text-lg">{g.label}</h3>
+            <ul class="mt-5 grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-3 lg:grid-cols-4">
+              {g.members.map((m) => (
+                <li>
+                  <Picture
+                    img={m.photo}
+                    sizes="(min-width: 1024px) 18rem, (min-width: 640px) 30vw, 45vw"
+                    class="aspect-square w-full rounded-2xl object-cover object-top"
+                  />
+                  <p class="mt-3 font-semibold text-tiefsee">{m.name}</p>
+                  <p class="text-sm text-watt">{m.role}</p>
+                  {m.since && (
+                    <p class="text-sm text-watt">
+                      {m.since >= thisYear - 1 ? `Neu im Team seit ${m.since}` : `Seit ${m.since} bei uns`}
+                    </p>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+      <p class="mt-14 max-w-prose text-watt">
+        Sie suchen einen Ausbildungsplatz als Zahnmedizinische Fachangestellte? Wir freuen uns über Initiativbewerbungen
+        an <a href={`mailto:${content.site.practice.email}`} class="font-semibold text-kittel">{content.site.practice.email}</a>.
+      </p>
+    </div>
+  </section>
+
+  <CtaBand phone={content.site.practice.phone} title="Lernen Sie uns kennen" />
+</Base>

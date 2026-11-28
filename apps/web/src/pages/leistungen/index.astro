@@ -1,0 +1,32 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import ServiceDirectory from '@/components/sections/ServiceDirectory.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+---
+
+<Base
+  content={content}
+  title="Leistungen"
+  description="Vorsorge, Füllungen, Wurzelbehandlung unter dem Mikroskop, Parodontitis, Zahnersatz aus dem eigenen Labor, Implantate und Kinderzahnheilkunde in Wanderup."
+>
+  <PageHeader
+    title="Unsere Leistungen"
+    intro={content.site.home.servicesIntro}
+    crumbs={[{ label: 'Leistungen', href: '/leistungen' }]}
+  >
+    <p class="mt-6 text-watt">
+      Sie wissen nicht genau, was Sie brauchen?
+      <a href="/ratgeber/zahnschema" class="font-semibold text-kittel">Zeigen Sie uns im Zahnschema, wo es weh tut.</a>
+    </p>
+  </PageHeader>
+  <section class="section-y">
+    <div class="container-page">
+      <ServiceDirectory services={content.services} level="h2" />
+    </div>
+  </section>
+  <CtaBand phone={content.site.practice.phone} />
+</Base>

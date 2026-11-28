@@ -1,0 +1,73 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import OpenStatus from '@/islands/OpenStatus'
+import { getContent } from '@/lib/content'
+import { Phone, Siren } from 'lucide-react'
+
+const content = await getContent()
+const { practice, emergency, hours } = content.site
+const firstAid = [
+  { t: 'Zahn ausgeschlagen oder abgebrochen', d: 'Zahn oder Bruchstück nur an der Krone anfassen, nicht abwischen und feucht aufbewahren – am besten in kalter Milch oder einer Zahnrettungsbox. Sofort zahnärztliche Hilfe suchen.' },
+  { t: 'Schwellung', d: 'Von außen kühlen (nicht direkt mit Eis), nicht wärmen. Bei Fieber, Atem- oder Schluckbeschwerden sofort 112 wählen.' },
+  { t: 'Blutung nach einer Behandlung', d: 'Auf ein sauberes, gefaltetes Stofftaschentuch oder eine Kompresse beißen, etwa 30 Minuten. Nicht spülen.' },
+  { t: 'Starke Zahnschmerzen', d: 'Ein frei verkäufliches Schmerzmittel nach Packungsbeilage kann überbrücken. Kein Aspirin bei Blutungen oder vor einem Eingriff.' },
+]
+---
+
+<Base
+  content={content}
+  title="Zahnärztlicher Notdienst"
+  description="Notdienst am Wochenende und an Feiertagen in Schleswig-Holstein: einheitliche Rufnummer, Erste Hilfe bei Zahnunfällen und wann Sie 112 wählen sollten."
+>
+  <PageHeader
+    title="Zahnschmerzen außerhalb der Sprechzeiten?"
+    intro={emergency.description}
+    crumbs={[{ label: 'Notdienst', href: '/notdienst' }]}
+  >
+    <div slot="aside" class="rounded-2xl border border-leuchtfeuer/35 bg-leuchtfeuer-hell p-6">
+      <p class="flex items-center gap-2 font-display text-lg font-semibold">
+        <Siren className="size-5 text-leuchtfeuer" aria-hidden="true" />
+        {emergency.title}
+      </p>
+      <a
+        href={`tel:${emergency.phone.e164}`}
+        class="mt-4 inline-flex h-13 w-full items-center justify-center gap-2 rounded-lg bg-leuchtfeuer px-6 text-lg font-semibold text-papier no-underline hover:bg-[#8f3f00]"
+      >
+        <Phone className="size-5" aria-hidden="true" />
+        {emergency.phone.display}
+      </a>
+      <p class="mt-4 text-sm text-tiefsee">{emergency.lifeThreatening}</p>
+    </div>
+  </PageHeader>
+
+  <section class="section-y">
+    <div class="container-page grid gap-12 lg:grid-cols-[1fr_22rem]">
+      <div>
+        <h2 class="text-2xl">Erste Hilfe bis zum Termin</h2>
+        <dl class="mt-6 divide-y divide-linie border-y border-linie">
+          {
+            firstAid.map((f) => (
+              <div class="py-5">
+                <dt class="font-semibold text-tiefsee">{f.t}</dt>
+                <dd class="mt-1 text-watt">{f.d}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <p class="mt-6 text-sm text-watt">
+          Diese Hinweise ersetzen keine Untersuchung. Mehr zum Notdienst bei der
+          <a href={emergency.url} target="_blank" rel="noopener" class="text-kittel">Zahnärztekammer Schleswig-Holstein</a>.
+        </p>
+      </div>
+      <aside class="rounded-2xl border border-linie p-6 lg:self-start">
+        <h2 class="text-lg">Während unserer Sprechzeiten</h2>
+        <p class="mt-2 text-sm text-watt">Bei Schmerzen rufen Sie uns bitte direkt an – möglichst früh am Tag.</p>
+        <a href={`tel:${practice.phone.e164}`} class="mt-3 block font-display text-2xl font-semibold text-kittel no-underline">
+          {practice.phone.display}
+        </a>
+        <OpenStatus client:idle hours={hours} variant="panel" className="mt-4" />
+      </aside>
+    </div>
+  </section>
+</Base>

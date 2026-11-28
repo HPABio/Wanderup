@@ -1,0 +1,40 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import VisitSection from '@/components/sections/VisitSection.astro'
+import ContactForm from '@/islands/ContactForm'
+import { getContent } from '@/lib/content'
+
+const content = await getContent()
+const { practice } = content.site
+---
+
+<Base
+  content={content}
+  title="Kontakt & Anfahrt"
+  description={`Zahnarztpraxis Dr. Hansen & Partner, ${practice.address.street}, ${practice.address.postalCode} ${practice.address.city}. Telefon ${practice.phone.display}, Sprechzeiten, Anfahrt und Kontaktformular.`}
+>
+  <PageHeader
+    title="Kontakt & Anfahrt"
+    intro="Rufen Sie uns an, schreiben Sie uns oder kommen Sie vorbei. Parkplätze gibt es direkt vor der Praxis."
+    crumbs={[{ label: 'Kontakt', href: '/kontakt' }]}
+  />
+  <VisitSection content={content} title="Sprechzeiten und Anfahrt" />
+  <section id="nachricht" class="scroll-mt-28 border-t border-linie bg-nebel section-y" aria-labelledby="nachricht-titel">
+    <div class="container-page grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
+      <div>
+        <h2 id="nachricht-titel" class="text-2xl sm:text-3xl">Schreiben Sie uns</h2>
+        <p class="mt-3 max-w-prose text-watt">
+          Für allgemeine Fragen, Kosten oder Rückmeldungen. Termine buchen Sie am schnellsten
+          <a href="/termin" class="font-semibold text-kittel">online</a> oder telefonisch.
+        </p>
+        <p class="mt-6 text-watt">
+          E-Mail: <a href={`mailto:${practice.email}`} class="font-semibold text-kittel">{practice.email}</a>
+        </p>
+      </div>
+      <div class="rounded-2xl border border-linie bg-papier p-6 sm:p-8">
+        <ContactForm client:visible phone={practice.phone} />
+      </div>
+    </div>
+  </section>
+</Base>

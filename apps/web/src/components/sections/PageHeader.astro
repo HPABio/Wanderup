@@ -41,7 +41,7 @@ const hasAside = Astro.slots.has('aside')
         </nav>
       )
     }
-    <div class:list={['grid gap-8', hasAside && 'lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-end']}>
+    <div class:list={['grid gap-8', hasAside && 'lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:items-start lg:gap-16']}>
       <div>
         <h1 class="text-2xl sm:text-3xl lg:text-[3.25rem] lg:leading-[1.06]">{title}</h1>
         {intro && <p class="mt-5 max-w-prose text-lg text-watt">{intro}</p>}

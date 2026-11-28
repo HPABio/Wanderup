@@ -1,0 +1,51 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent, formatDate } from '@/lib/content'
+import { Alert, AlertDescription } from '@/components/ui/alert'
+
+const content = await getContent()
+const post = content.posts.find((p) => p.slug === Astro.params.slug)
+if (!post) return Astro.rewrite('/404')
+const siteUrl = (Astro.site?.toString() ?? '').replace(/\/$/, '')
+const articleLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  datePublished: post.date,
+  description: post.excerpt,
+  image: post.cover ? new URL(post.cover.src, siteUrl || 'https://www.zahnarzt-wanderup.de').toString() : undefined,
+  author: { '@type': 'Organization', name: content.site.practice.name },
+}
+---
+
+<Base content={content} title={post.title} description={post.excerpt} image={post.cover?.src} jsonLd={[articleLd]}>
+  <PageHeader title={post.title} crumbs={[{ label: 'Aktuelles', href: '/aktuelles' }, { label: post.title, href: `/aktuelles/${post.slug}` }]}>
+    <p class="mt-4 text-watt">
+      <time datetime={post.date}>{formatDate(post.date)}</time>
+      {post.category === 'praxis' ? ' – Aus der Praxis' : ' – Ratgeber'}
+    </p>
+  </PageHeader>
+  <article class="container-page py-12 lg:py-16">
+    <div class="mx-auto max-w-[68ch]">
+      {
+        post.outdated && (
+          <Alert className="mb-8 border-leuchtfeuer/35 bg-leuchtfeuer-hell">
+            <AlertDescription className="text-tiefsee">
+              Dieser Beitrag ist älter und nicht mehr aktuell. Die aktuellen Sprechzeiten finden Sie unter{' '}
+              <a href="/kontakt" class="font-semibold text-kittel">Kontakt</a>.
+            </AlertDescription>
+          </Alert>
+        )
+      }
+      <Picture img={post.cover} sizes="(min-width: 768px) 68ch, 100vw" class="mb-10 aspect-[3/2] w-full rounded-2xl object-cover" priority />
+      <div class="prose-praxis" set:html={post.bodyHtml} />
+      <p class="mt-12">
+        <a href="/aktuelles" class="font-semibold text-kittel">Alle Beiträge</a>
+      </p>
+    </div>
+  </article>
+  <CtaBand phone={content.site.practice.phone} />
+</Base>

@@ -1,0 +1,72 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import Picture from '@/components/site/Picture.astro'
+import { getContent, formatDate } from '@/lib/content'
+
+const content = await getContent()
+const posts = [...content.posts].sort((a, b) => b.date.localeCompare(a.date))
+const current = posts.filter((p) => !p.outdated)
+const archive = posts.filter((p) => p.outdated)
+const [lead, ...rest] = current
+---
+
+<Base content={content} title="Aktuelles" description="Neuigkeiten aus der Zahnarztpraxis in Wanderup und Ratgeber-Beiträge rund um gesunde Zähne.">
+  <PageHeader
+    title="Aktuelles"
+    intro="Neues aus der Praxis und Beiträge rund um gesunde Zähne – von der Kinderzahnheilkunde bis zum Zähneputzen."
+    crumbs={[{ label: 'Aktuelles', href: '/aktuelles' }]}
+  />
+  <section class="section-y">
+    <div class="container-page">
+      {
+        lead && (
+          <a href={`/aktuelles/${lead.slug}`} class="group grid gap-8 no-underline lg:grid-cols-2 lg:items-center">
+            <Picture img={lead.cover} sizes="(min-width: 1024px) 50vw, 100vw" class="aspect-[3/2] w-full rounded-2xl object-cover" priority />
+            <div>
+              <p class="text-sm text-watt">
+                <time datetime={lead.date}>{formatDate(lead.date)}</time>
+                {lead.category === 'praxis' ? ' – Aus der Praxis' : ' – Ratgeber'}
+              </p>
+              <h2 class="mt-2 text-2xl group-hover:text-kittel group-hover:underline group-hover:underline-offset-4 sm:text-3xl">{lead.title}</h2>
+              <p class="mt-4 text-lg text-watt">{lead.excerpt}</p>
+            </div>
+          </a>
+        )
+      }
+      <ul class="mt-16 grid gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+        {
+          rest.map((p) => (
+            <li>
+              <a href={`/aktuelles/${p.slug}`} class="group block no-underline">
+                <Picture img={p.cover} sizes="(min-width: 1024px) 30vw, (min-width: 768px) 45vw, 100vw" class="aspect-[3/2] w-full rounded-xl object-cover" />
+                <p class="mt-4 text-sm text-watt">
+                  <time datetime={p.date}>{formatDate(p.date)}</time>
+                </p>
+                <h2 class="mt-1 text-lg group-hover:text-kittel group-hover:underline group-hover:underline-offset-4">{p.title}</h2>
+                <p class="mt-2 line-clamp-3 text-sm text-watt">{p.excerpt}</p>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      {
+        archive.length > 0 && (
+          <details class="mt-16 rounded-xl border border-linie p-5">
+            <summary class="cursor-pointer font-semibold text-tiefsee">Archiv: ältere Hinweise ({archive.length})</summary>
+            <ul class="mt-4 flex flex-col gap-2">
+              {archive.map((p) => (
+                <li>
+                  <a href={`/aktuelles/${p.slug}`} class="text-kittel">
+                    {p.title}
+                  </a>{' '}
+                  <span class="text-sm text-watt">({formatDate(p.date)})</span>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )
+      }
+    </div>
+  </section>
+</Base>
