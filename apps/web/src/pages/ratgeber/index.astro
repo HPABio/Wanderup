@@ -1,0 +1,62 @@
+---
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import { getContent } from '@/lib/content'
+import { ArrowRight } from 'lucide-react'
+
+const content = await getContent()
+const ratgeber = content.site.navigation.main.find((n) => n.href === '/ratgeber')?.children ?? []
+const articles = content.posts.filter((p) => p.category === 'ratgeber' && !p.outdated).slice(0, 6)
+---
+
+<Base content={content} title="Ratgeber" description="Interaktive Ratgeber der Zahnarztpraxis Wanderup: Zahnschema, Festzuschuss-Check, Zahnersatz erklärt, Angst-Check und Putzuhr.">
+  <PageHeader
+    title="Ratgeber"
+    intro="Kleine Werkzeuge, die Ihnen Fragen beantworten, bevor Sie zu uns kommen. Alle laufen nur in Ihrem Browser – nichts wird gespeichert oder übertragen."
+    crumbs={[{ label: 'Ratgeber', href: '/ratgeber' }]}
+  />
+  <section class="section-y">
+    <ul class="container-page grid gap-4 md:grid-cols-2">
+      {
+        ratgeber.map((r, i) => (
+          <li class:list={[i === 0 && 'md:col-span-2']}>
+            <a
+              href={r.href}
+              class:list={[
+                'group flex h-full items-center justify-between gap-6 rounded-2xl border p-6 no-underline transition-colors duration-150 sm:p-8',
+                i === 0 ? 'on-dark border-schiefer bg-schiefer text-papier hover:bg-schiefer-tief' : 'border-linie hover:border-kittel/50 hover:bg-nebel',
+              ]}
+            >
+              <span>
+                <span class:list={['block font-display text-xl font-semibold sm:text-2xl', i === 0 ? 'text-papier' : 'text-tiefsee']}>{r.label}</span>
+                <span class:list={['mt-1 block', i === 0 ? 'text-papier/80' : 'text-watt']}>{r.description}</span>
+              </span>
+              <ArrowRight className="size-6 shrink-0 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true" />
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+  {
+    articles.length > 0 && (
+      <section class="border-t border-linie bg-nebel section-y" aria-labelledby="artikel-titel">
+        <div class="container-page">
+          <h2 id="artikel-titel" class="text-2xl">
+            Zum Nachlesen
+          </h2>
+          <ul class="mt-6 grid gap-x-10 border-t border-linie md:grid-cols-2">
+            {articles.map((a) => (
+              <li class="border-b border-linie">
+                <a href={`/aktuelles/${a.slug}`} class="block py-4 no-underline">
+                  <span class="block font-semibold text-tiefsee">{a.title}</span>
+                  <span class="line-clamp-1 text-sm text-watt">{a.excerpt}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+</Base>

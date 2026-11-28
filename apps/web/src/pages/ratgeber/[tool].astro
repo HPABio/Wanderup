@@ -1,0 +1,96 @@
+---
+/** The four browser-only Ratgeber tools. (The tooth chart has its own page: zahnschema.astro.) */
+import Base from '@/layouts/Base.astro'
+import PageHeader from '@/components/sections/PageHeader.astro'
+import CtaBand from '@/components/sections/CtaBand.astro'
+import FestzuschussCheck from '@/islands/FestzuschussCheck'
+import DentureExplainer from '@/islands/DentureExplainer'
+import AnxietyCheck from '@/islands/AnxietyCheck'
+import BrushTimer from '@/islands/BrushTimer'
+import { getContent } from '@/lib/content'
+import type { BookingReasonSlug } from '@wanderup/content/types'
+
+const tools: Record<
+  string,
+  { title: string; intro: string; description: string; tips: { t: string; d: string }[]; reason?: BookingReasonSlug; cta?: string }
+> = {
+  festzuschuss: {
+    title: 'Festzuschuss-Check',
+    intro: 'Wie viel zahlt Ihre gesetzliche Krankenkasse beim Zahnersatz – und was ändert sich für Behandlungspläne, die ab dem 1. Januar 2027 genehmigt werden?',
+    description: 'Bonusheft und Festzuschuss beim Zahnersatz: Zuschuss 2026 und ab 2027 im Vergleich, mit Rechenbeispiel.',
+    tips: [
+      { t: 'Was ist die Regelversorgung?', d: 'Die einfache, medizinisch ausreichende Versorgung für Ihren Befund. Nach ihren Kosten richtet sich der Zuschuss – auch wenn Sie eine aufwendigere Lösung wählen.' },
+      { t: 'Warum das Bonusheft zählt', d: 'Wer jedes Jahr zur Kontrolle geht und sich das eintragen lässt, bekommt nach 5 und nach 10 Jahren einen höheren Zuschuss.' },
+      { t: 'Was am Ende gilt', d: 'Verbindlich ist der Heil- und Kostenplan, den wir vor der Behandlung erstellen und Ihre Krankenkasse genehmigt. Wir beraten Sie gern dazu.' },
+    ],
+    reason: 'kontrolle',
+    cta: 'Zahnersatz geplant? Wir erstellen Ihren Heil- und Kostenplan und erklären jede Position.',
+  },
+  zahnersatz: {
+    title: 'Zahnersatz erklärt',
+    intro: 'Krone, Brücke, Implantat oder Prothese? Hier sehen Sie Schritt für Schritt, wie die Behandlung abläuft.',
+    description: 'Krone, Brücke, Implantat und Prothese Schritt für Schritt erklärt – mit Zahnersatz aus dem eigenen Labor in Wanderup.',
+    tips: [
+      { t: 'Aus unserem eigenen Labor', d: 'Ihr Zahnersatz entsteht in der Praxis. Farbe und Form stimmen wir direkt mit Ihnen ab, Reparaturen meist am selben Tag.' },
+      { t: 'Welche Lösung passt?', d: 'Das hängt vom Befund, vom Knochen und von Ihren Wünschen ab. Wir zeigen Ihnen die Möglichkeiten und ihre Kosten.' },
+      { t: 'Kosten und Zuschuss', d: 'Für viele Versorgungen zahlt die Krankenkasse einen Festzuschuss. Im Festzuschuss-Check sehen Sie, wie hoch er ist.' },
+    ],
+    reason: 'kontrolle',
+  },
+  'angst-check': {
+    title: 'Angst vor dem Zahnarzt?',
+    intro: 'Sieben kurze Fragen helfen Ihnen, Ihr Gefühl einzuordnen. Anonym und ohne dass etwas gespeichert wird.',
+    description: 'Anonymer Selbsttest zur Zahnarztangst mit Hinweisen, was die Praxis in Wanderup Ihnen anbieten kann.',
+    tips: [
+      { t: 'Sie sind nicht allein', d: 'Viele Menschen gehen mit einem mulmigen Gefühl zum Zahnarzt. Darüber zu sprechen ist der erste Schritt.' },
+      { t: 'Sagen Sie es uns', d: 'Wenn wir wissen, was Ihnen Sorgen macht, können wir uns darauf einstellen – mit Zeit, Erklärungen und Pausen.' },
+      { t: 'Klein anfangen', d: 'Ein erstes Gespräch ohne Behandlung kann helfen, die Praxis und uns kennenzulernen.' },
+    ],
+    reason: 'neu',
+  },
+  putzuhr: {
+    title: 'Putzuhr für Kinder',
+    intro: 'Zwei Minuten Zähneputzen, vier Bereiche, je 30 Sekunden. Die Uhr zeigt, wo als Nächstes geputzt wird.',
+    description: 'Zwei-Minuten-Putzuhr für Kinder mit Anleitung für Eltern.',
+    tips: [
+      { t: 'Nachputzen bis zur Schulzeit', d: 'Bis Kinder flüssig schreiben können, sollten Eltern abends nachputzen.' },
+      { t: 'Zahnpasta mit Fluorid', d: 'Für Kinder eine erbsengroße Menge Kinderzahnpasta. Nach dem Putzen nur ausspucken, nicht ausspülen.' },
+      { t: 'Früh zur Vorsorge', d: 'Regelmäßige Besuche ab dem ersten Zahn machen die Praxis vertraut.' },
+    ],
+    reason: 'kinder',
+  },
+}
+
+const slug = Astro.params.tool!
+const tool = tools[slug]
+if (!tool) return Astro.rewrite('/404')
+const content = await getContent()
+---
+
+<Base content={content} title={tool.title} description={tool.description}>
+  <PageHeader title={tool.title} intro={tool.intro} crumbs={[{ label: 'Ratgeber', href: '/ratgeber' }, { label: tool.title, href: `/ratgeber/${slug}` }]} />
+  <section class="section-y">
+    <div class="container-page">
+      {slug === 'festzuschuss' && <FestzuschussCheck client:visible settings={content.festzuschuss} />}
+      {slug === 'zahnersatz' && <DentureExplainer client:visible />}
+      {slug === 'angst-check' && <div class="mx-auto max-w-3xl"><AnxietyCheck client:visible /></div>}
+      {slug === 'putzuhr' && <BrushTimer client:visible />}
+    </div>
+  </section>
+  <section class="border-t border-linie bg-nebel section-y" aria-labelledby="tipps-titel">
+    <div class="container-page">
+      <h2 id="tipps-titel" class="text-2xl">Gut zu wissen</h2>
+      <dl class="mt-8 grid gap-8 md:grid-cols-3">
+        {
+          tool.tips.map((t) => (
+            <div>
+              <dt class="font-display text-lg font-semibold">{t.t}</dt>
+              <dd class="mt-2 text-watt">{t.d}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </div>
+  </section>
+  <CtaBand phone={content.site.practice.phone} reason={tool.reason} text={tool.cta} />
+</Base>
