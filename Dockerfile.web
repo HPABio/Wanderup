@@ -1,0 +1,23 @@
+# Wanderup website (Astro 7, @astrojs/node standalone). Build context: repository root.
+FROM oven/bun:1-debian
+
+WORKDIR /app
+COPY . .
+RUN bun install --frozen-lockfile
+
+# PUBLIC_* values are baked in at build time. Coolify passes env vars as build args
+# when "Available at Buildtime" is ticked.
+ARG PUBLIC_SITE_URL
+ARG PUBLIC_CMS_URL
+ARG CMS_URL
+ENV PUBLIC_SITE_URL=$PUBLIC_SITE_URL \
+    PUBLIC_CMS_URL=$PUBLIC_CMS_URL \
+    CMS_URL=$CMS_URL
+
+# packages/content build (WebP media, site-data.json), then astro build.
+RUN bun run build
+
+ENV HOST=0.0.0.0 PORT=4321 NODE_ENV=production
+EXPOSE 4321
+# Runtime needs CMS_URL and REVALIDATE_SECRET (set in Coolify).
+CMD ["bun", "apps/web/dist/server/entry.mjs"]
