@@ -1,0 +1,22 @@
+# Wanderup CMS (Payload 3 on Next.js 16, SQLite). Build context: repository root.
+# Note: the build script reserves up to 6 GB heap (--max-old-space-size=6000).
+FROM oven/bun:1-debian
+
+WORKDIR /app
+COPY . .
+RUN bun install --frozen-lockfile
+
+# Payload needs a secret at build time; the real one is set at runtime in Coolify.
+ARG PAYLOAD_SECRET=build-time-placeholder
+ENV PAYLOAD_SECRET=$PAYLOAD_SECRET \
+    DATABASE_URL=file:/data/wanderup.db
+
+RUN mkdir -p /data apps/cms/media && bun run build:cms
+
+ENV NODE_ENV=production
+EXPOSE 3001
+# Persistent volumes in Coolify:
+#   /data                 -> SQLite database (DATABASE_URL)
+#   /app/apps/cms/media   -> uploaded images
+# The start script runs `next start --port 3001`.
+CMD ["bun", "run", "--cwd", "apps/cms", "start"]
